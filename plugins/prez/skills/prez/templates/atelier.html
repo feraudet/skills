@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --bg: #1C2128; --bg-2: #232A33; --bg-3: #2B333E; --line: #3A4450;
+    --ink: #E8ECF0; --ink-2: #A9B4C0; --ink-3: #6F7B88;
+    --sage: #9DB88A; --sage-ink: #1C2128; --rose: #D9A5A2; --amber: #E3C27A; --lav: #C2B8DA;
+    --paper: #FDF6E3; --focus: #C9E0B8;
+    --font-display: "Bricolage Grotesque", "Avenir Next", "Helvetica Neue", sans-serif;
+    --font-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body);
+    font-size: 15px; line-height: 1.5; padding-inline: 16px; padding-block: 0 24px; min-height: 100vh;
+  }
+  code { font-family: var(--font-mono); font-size: 0.92em; }
+  button {
+    font: inherit; color: inherit; background: var(--bg-3); border: 1px solid var(--line);
+    border-radius: 6px; padding: 6px 12px; cursor: pointer;
+  }
+  button:hover { border-color: var(--ink-3); }
+  button:focus-visible, [contenteditable]:focus-visible, textarea:focus-visible, .thumb:focus-visible {
+    outline: 2px solid var(--focus); outline-offset: 2px;
+  }
+  button.primary { background: var(--sage); color: var(--sage-ink); border-color: var(--sage); font-weight: 600; }
+  button.primary:hover { filter: brightness(1.05); }
+
+  header {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    padding-block: 18px 14px; border-bottom: 1px solid var(--line); margin-bottom: 18px;
+  }
+  header h1 { font-family: var(--font-display); font-weight: 700; font-size: 26px; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+  header h1 span { color: var(--ink-3); font-weight: 500; }
+  .head-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .save-state { font-size: 13px; color: var(--ink-3); min-width: 12ch; }
+  .save-state.dirty { color: var(--amber); }
+  .save-state.saved { color: var(--sage); }
+
+  .bench { display: grid; grid-template-columns: 148px minmax(0, 1fr) minmax(300px, 420px); gap: 20px; align-items: start; }
+  @media (max-width: 1100px) { .bench { grid-template-columns: 120px minmax(0, 1fr); } .bench > .side { grid-column: 1 / -1; } }
+  @media (max-width: 640px) { .bench { grid-template-columns: 1fr; } .strip { display: flex; overflow-x: auto; } .thumb { min-width: 150px; } }
+
+  .strip { display: grid; gap: 10px; }
+  .thumb { display: block; width: 100%; padding: 0; background: var(--bg-2); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; text-align: left; cursor: pointer; }
+  .thumb img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+  .thumb .lab { display: flex; justify-content: space-between; gap: 6px; padding: 6px 8px; font-size: 12px; color: var(--ink-2); }
+  .thumb .lab b { font-family: var(--font-mono); font-weight: 500; color: var(--ink-3); }
+  .thumb[aria-current="true"] { border-color: var(--sage); box-shadow: 0 0 0 1px var(--sage); }
+  .thumb[aria-current="true"] .lab { color: var(--ink); }
+
+  .stage { min-width: 0; }
+  .stage-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+  .stage-top h2 { font-family: var(--font-display); font-size: 20px; font-weight: 700; margin: 0; }
+  .stage-top .eyebrow { font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); letter-spacing: 0.06em; text-transform: uppercase; }
+  .variants { display: flex; gap: 6px; }
+  .variants button { padding: 4px 10px; font-size: 13px; }
+  .variants button[aria-pressed="true"] { background: var(--sage); color: var(--sage-ink); border-color: var(--sage); }
+  .frame { background: var(--paper); border-radius: 8px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,0.45); }
+  .frame img { display: block; width: 100%; max-width: 100%; height: auto; }
+  .stage-nav { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 12px; }
+  .stage-nav .hint { font-size: 13px; color: var(--ink-3); }
+  kbd { font-family: var(--font-mono); font-size: 11px; background: var(--bg-3); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 1px 5px; color: var(--ink-2); }
+
+  details { margin-top: 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-2); }
+  details summary { cursor: pointer; padding: 8px 12px; color: var(--ink-2); font-size: 13px; }
+  details pre { margin: 0; padding: 12px; border-top: 1px solid var(--line); white-space: pre-wrap; font-family: var(--font-mono); font-size: 12px; line-height: 1.5; color: var(--ink-2); max-height: 380px; overflow: auto; }
+
+  .side { display: grid; gap: 16px; }
+  .panel { background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .panel h3 { font-family: var(--font-display); font-size: 15px; font-weight: 700; margin: 0 0 8px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .panel h3 small { font-family: var(--font-body); font-weight: 400; font-size: 12px; color: var(--ink-3); }
+  .notes { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 6px; font-size: 15px; line-height: 1.5; }
+  .notes li { position: relative; padding-left: 18px; padding-block: 2px; border-radius: 4px; min-height: 1.5em; }
+  .notes li::before { content: ""; position: absolute; left: 4px; top: 0.72em; width: 6px; height: 6px; border-radius: 50%; background: var(--sage); }
+  .notes li:focus { background: var(--bg-3); outline: none; }
+  .notes li:empty::after { content: "…"; color: var(--ink-3); }
+  .notes code { background: var(--bg-3); padding: 0 4px; border-radius: 3px; color: var(--amber); }
+  .panel .hintline { font-size: 12px; color: var(--ink-3); margin-top: 10px; }
+  .said { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 13px; color: var(--ink-2); }
+  .said li { display: grid; grid-template-columns: 8ch 1fr; gap: 8px; }
+  .said li b { font-family: var(--font-mono); font-weight: 500; color: var(--ink-3); font-size: 11px; padding-top: 3px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .said li span { font-family: var(--font-mono); font-size: 12.5px; }
+  textarea { width: 100%; min-height: 84px; resize: vertical; font: inherit; font-size: 14px; color: var(--ink); background: var(--bg-3); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  textarea::placeholder { color: var(--ink-3); }
+
+  .prez { position: fixed; inset: 0; background: #0F1316; z-index: 50; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+  .prez .pimg { display: grid; place-items: center; min-height: 0; padding: 14px 16px 0; }
+  .prez .pimg img { max-width: 100%; max-height: 100%; height: auto; border-radius: 6px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); }
+  .prez .pnotes { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: start; padding: 12px 24px 16px; border-top: 1px solid var(--line); background: var(--bg); max-height: 34vh; overflow: auto; }
+  .prez .pnotes .notes { font-size: clamp(14px, 1.5vw, 19px); }
+  .prez .pmeta { text-align: right; font-family: var(--font-mono); font-size: 13px; color: var(--ink-3); display: grid; gap: 6px; white-space: nowrap; }
+  .prez .pmeta .clock { font-size: 26px; color: var(--ink); font-variant-numeric: tabular-nums; font-weight: 500; }
+  .prez .pmeta .step { font-size: 18px; color: var(--sage); }
+  .prez .pmeta button { font-size: 12px; padding: 4px 8px; }
+  .prez.nonotes .pnotes { display: none; }
+  @media (max-width: 640px) { .prez .pnotes { grid-template-columns: 1fr; } .prez .pmeta { text-align: left; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 id="deckTitle"></h1>
+  <div class="head-right">
+    <span class="save-state" id="saveState">brouillon local</span>
+    <button id="btnReset" title="Revenir aux notes de notes.json pour cette slide">Notes du fichier</button>
+    <button id="btnCopy" title="Copier notes.json avec tes modifications">Copier notes.json</button>
+    <button id="btnDownload" title="Télécharger notes.json avec tes modifications">Télécharger notes.json</button>
+    <button class="primary" id="btnPrez">Présenter <kbd>P</kbd></button>
+  </div>
+</header>
+
+<main class="bench">
+  <nav class="strip" id="strip" aria-label="Slides"></nav>
+
+  <section class="stage">
+    <div class="stage-top">
+      <div>
+        <div class="eyebrow" id="eyebrow"></div>
+        <h2 id="stageTitle"></h2>
+      </div>
+      <div class="variants" id="variants" hidden></div>
+    </div>
+    <div class="frame"><img id="stageImg" alt=""></div>
+    <div class="stage-nav">
+      <button id="btnPrev">← Précédente</button>
+      <span class="hint"><kbd>←</kbd> <kbd>→</kbd> pour naviguer, <kbd>P</kbd> pour présenter</span>
+      <button id="btnNext">Suivante →</button>
+    </div>
+    <details>
+      <summary>Prompt envoyé au modèle d'image</summary>
+      <pre id="prompt"></pre>
+    </details>
+  </section>
+
+  <aside class="side">
+    <div class="panel">
+      <h3>Notes d'orateur <small>cliquer pour éditer, Entrée pour une nouvelle puce</small></h3>
+      <ul class="notes" id="notes"></ul>
+      <div class="hintline">Brouillon gardé dans ce navigateur. Pour le rendre définitif : « Télécharger notes.json » et remplacer le fichier du deck.</div>
+    </div>
+    <div class="panel">
+      <h3>Ce que dit la slide <small>à relire contre l'image</small></h3>
+      <ul class="said" id="said"></ul>
+    </div>
+    <div class="panel">
+      <h3>Retouches à demander <small>ce que tu veux changer sur l'image</small></h3>
+      <textarea id="retouches" placeholder="Ex. : la carte 4 en vert plutôt qu'en lavande, un titre plus court…"></textarea>
+    </div>
+  </aside>
+</main>
+
+<div class="prez" id="prez" hidden>
+  <div class="pimg"><img id="prezImg" alt=""></div>
+  <div class="pnotes">
+    <ul class="notes" id="prezNotes"></ul>
+    <div class="pmeta">
+      <div class="clock" id="clock">00:00</div>
+      <div class="step" id="prezStep"></div>
+      <div><kbd>←</kbd> <kbd>→</kbd> · <kbd>N</kbd> notes · <kbd>Échap</kbd> quitter</div>
+      <div><button id="btnExit">Quitter</button></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  // Injecte par build.py : { title, subtitle, slug, slides: [{id, eyebrow, title, file, alternatives?, prompt, said, notes, retouches}] }
+  const DECK = __DECK_JSON__;
+  const SLIDES = DECK.slides;
+  const LS_KEY = 'prez-atelier:' + (DECK.slug || DECK.title);
+
+  const state = { idx: 0, edits: {} };
+  const $ = (id) => document.getElementById(id);
+
+  function current() { return SLIDES[state.idx]; }
+  function edit(id) {
+    if (!state.edits[id]) {
+      const s = SLIDES.find((x) => x.id === id);
+      state.edits[id] = { notes: s.notes.slice(), retouches: s.retouches || '', file: s.file };
+    }
+    return state.edits[id];
+  }
+
+  // ---- brouillon local : perdu si le navigateur vide ses donnees, d'ou le bouton Telecharger ----
+  function loadDraft() {
+    try {
+      const raw = localStorage.getItem(LS_KEY); if (!raw) return;
+      const d = JSON.parse(raw);
+      if (d.builtAt !== DECK.builtAt) return; // notes.json a change depuis : le fichier gagne
+      Object.assign(state.edits, d.edits || {});
+    } catch (_) {}
+  }
+  function saveDraft() {
+    try { localStorage.setItem(LS_KEY, JSON.stringify({ builtAt: DECK.builtAt, edits: state.edits })); } catch (_) {}
+  }
+  function setSaveState(cls, text) { const el = $('saveState'); el.className = 'save-state ' + cls; el.textContent = text; }
+  let dirtyTimer = null;
+  function markDirty() {
+    setSaveState('dirty', 'modifié…');
+    clearTimeout(dirtyTimer);
+    dirtyTimer = setTimeout(() => { flushNotes(); saveDraft(); setSaveState('saved', 'brouillon gardé'); }, 500);
+  }
+
+  // ---- export : notes.json complet, avec les modifications ----
+  function exportJson() {
+    flushNotes();
+    const out = {
+      title: DECK.title, subtitle: DECK.subtitle, slug: DECK.slug,
+      slides: SLIDES.map((s) => {
+        const e = edit(s.id);
+        const o = { id: s.id, eyebrow: s.eyebrow, title: s.title, file: e.file, prompt: s.promptFile, said: s.said, notes: e.notes, retouches: e.retouches };
+        if (s.alternatives && s.alternatives.length) o.alternatives = s.alternatives;
+        return o;
+      }),
+    };
+    return JSON.stringify(out, null, 2) + '\n';
+  }
+  $('btnCopy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(exportJson()); setSaveState('saved', 'copié'); }
+    catch (_) { setSaveState('dirty', 'copie refusée'); }
+  });
+  $('btnDownload').addEventListener('click', () => {
+    const blob = new Blob([exportJson()], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = 'notes.json';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    setSaveState('saved', 'téléchargé');
+  });
+
+  // ---- rendu ----
+  function renderStrip() {
+    const strip = $('strip'); strip.innerHTML = '';
+    SLIDES.forEach((s, i) => {
+      const b = document.createElement('button');
+      b.className = 'thumb';
+      b.setAttribute('aria-current', i === state.idx ? 'true' : 'false');
+      const img = document.createElement('img'); img.alt = ''; img.src = edit(s.id).file;
+      const lab = document.createElement('span'); lab.className = 'lab';
+      const l1 = document.createElement('span'); l1.textContent = s.eyebrow.split(' · ')[0];
+      const l2 = document.createElement('b'); l2.textContent = s.id;
+      lab.append(l1, l2); b.append(img, lab);
+      b.addEventListener('click', () => go(i));
+      strip.appendChild(b);
+    });
+  }
+  function renderNotesInto(ul, notes, editable) {
+    ul.innerHTML = '';
+    notes.forEach((html) => {
+      const li = document.createElement('li'); li.innerHTML = html;
+      if (editable) li.contentEditable = 'true';
+      ul.appendChild(li);
+    });
+  }
+  function renderStage() {
+    const s = current(); const e = edit(s.id);
+    $('eyebrow').textContent = s.eyebrow;
+    $('stageTitle').textContent = s.title;
+    const img = $('stageImg'); img.src = e.file; img.alt = s.title;
+    const vs = $('variants'); vs.innerHTML = '';
+    const alts = [{ file: s.file, label: 'retenue' }].concat(s.alternatives || []);
+    vs.hidden = alts.length < 2;
+    alts.forEach((v) => {
+      const b = document.createElement('button'); b.textContent = v.label;
+      b.setAttribute('aria-pressed', v.file === e.file ? 'true' : 'false');
+      b.addEventListener('click', () => { e.file = v.file; markDirty(); renderStage(); renderStrip(); });
+      vs.appendChild(b);
+    });
+    renderNotesInto($('notes'), e.notes, true);
+    $('retouches').value = e.retouches;
+    const said = $('said'); said.innerHTML = '';
+    (s.said || []).forEach(([k, v]) => {
+      const li = document.createElement('li');
+      const b = document.createElement('b'); b.textContent = k;
+      const sp = document.createElement('span'); sp.textContent = v;
+      li.append(b, sp); said.appendChild(li);
+    });
+    $('prompt').textContent = s.prompt || 'Aucun prompt pour cette slide.';
+    $('btnPrev').disabled = state.idx === 0;
+    $('btnNext').disabled = state.idx === SLIDES.length - 1;
+    document.querySelectorAll('.thumb').forEach((t, i) => t.setAttribute('aria-current', i === state.idx ? 'true' : 'false'));
+    if (!$('prez').hidden) renderPrez();
+  }
+  function renderPrez() {
+    const s = current(); const e = edit(s.id);
+    const img = $('prezImg'); img.src = e.file; img.alt = s.title;
+    renderNotesInto($('prezNotes'), e.notes, false);
+    $('prezStep').textContent = (state.idx + 1) + ' / ' + SLIDES.length + '  ·  ' + s.eyebrow;
+  }
+  function go(i) { if (i < 0 || i >= SLIDES.length) return; flushNotes(); state.idx = i; renderStage(); }
+
+  // ---- edition ----
+  function readNotesFromDom() {
+    return Array.from($('notes').children).map((li) => li.innerHTML.trim()).filter((h) => h !== '' && h !== '<br>');
+  }
+  function flushNotes() {
+    const e = edit(current().id);
+    const fromDom = readNotesFromDom();
+    if (fromDom.length) e.notes = fromDom;
+    e.retouches = $('retouches').value;
+  }
+  function placeCaretEnd(el) {
+    const r = document.createRange(); r.selectNodeContents(el); r.collapse(false);
+    const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+  }
+  $('notes').addEventListener('input', markDirty);
+  $('notes').addEventListener('keydown', (ev) => {
+    const li = ev.target.closest('li'); if (!li) return;
+    if (ev.key === 'Enter' && !ev.shiftKey) {
+      ev.preventDefault();
+      const n = document.createElement('li'); n.contentEditable = 'true';
+      li.after(n); n.focus(); markDirty();
+    } else if (ev.key === 'Backspace' && li.textContent === '' && $('notes').children.length > 1) {
+      ev.preventDefault();
+      const prev = li.previousElementSibling || li.nextElementSibling;
+      li.remove(); if (prev) { prev.focus(); placeCaretEnd(prev); } markDirty();
+    }
+  });
+  $('retouches').addEventListener('input', markDirty);
+  $('btnReset').addEventListener('click', () => {
+    const s = current(); const e = edit(s.id);
+    e.notes = s.notes.slice();
+    renderNotesInto($('notes'), e.notes, true);
+    markDirty();
+  });
+
+  // ---- presentation ----
+  let clockStart = null, clockTimer = null;
+  function tick() {
+    const s = Math.floor((Date.now() - clockStart) / 1000);
+    $('clock').textContent = String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+  }
+  function enterPrez() {
+    flushNotes();
+    $('prez').hidden = false; renderPrez();
+    if (!clockStart) clockStart = Date.now();
+    clearInterval(clockTimer); clockTimer = setInterval(tick, 1000); tick();
+    if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {});
+  }
+  function exitPrez() {
+    $('prez').hidden = true; clearInterval(clockTimer);
+    if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+  }
+  $('btnPrez').addEventListener('click', enterPrez);
+  $('btnExit').addEventListener('click', exitPrez);
+  $('btnPrev').addEventListener('click', () => go(state.idx - 1));
+  $('btnNext').addEventListener('click', () => go(state.idx + 1));
+  document.addEventListener('keydown', (ev) => {
+    const editing = ev.target.closest && (ev.target.closest('[contenteditable]') || ev.target.tagName === 'TEXTAREA');
+    if (editing) return;
+    const inPrez = !$('prez').hidden;
+    if (ev.key === 'ArrowRight' || ev.key === 'PageDown' || (inPrez && ev.key === ' ')) { ev.preventDefault(); go(state.idx + 1); }
+    else if (ev.key === 'ArrowLeft' || ev.key === 'PageUp') { ev.preventDefault(); go(state.idx - 1); }
+    else if (ev.key === 'p' || ev.key === 'P') { inPrez ? exitPrez() : enterPrez(); }
+    else if (ev.key === 'Escape' && inPrez) exitPrez();
+    else if ((ev.key === 'n' || ev.key === 'N') && inPrez) $('prez').classList.toggle('nonotes');
+    else if (ev.key === 'Home') go(0);
+    else if (ev.key === 'End') go(SLIDES.length - 1);
+  });
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && !$('prez').hidden) { $('prez').hidden = true; clearInterval(clockTimer); } });
+
+  // ---- demarrage ----
+  $('deckTitle').textContent = DECK.title;
+  if (DECK.subtitle) { const sp = document.createElement('span'); sp.textContent = ' · ' + DECK.subtitle; $('deckTitle').appendChild(sp); }
+  loadDraft();
+  renderStrip();
+  renderStage();
+})();
+</script>
+</body>
+</html>

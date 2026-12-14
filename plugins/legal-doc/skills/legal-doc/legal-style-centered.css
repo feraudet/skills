@@ -1,0 +1,265 @@
+/* Legal Document Styling - A4 Centered and Properly Sized */
+
+/* Box sizing pour tous les éléments - PREVENTS OVERFLOW */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-size: 12pt;
+  line-height: 1.8;
+  color: #000000;
+  background-color: #ffffff;
+  max-width: 21cm;           /* A4 width */
+  margin: 0 auto;             /* Centers content */
+  padding: 1.5cm 2cm;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Title Block */
+#title-block-header {
+  text-align: center;
+  border-top: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  padding: 1.5cm 0;
+  margin-bottom: 2cm;
+  margin-left: -2cm;
+  margin-right: -2cm;
+  padding-left: 2cm;
+  padding-right: 2cm;
+}
+
+.title {
+  font-size: 18pt;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.5cm;
+}
+
+.subtitle {
+  font-size: 13pt;
+  font-weight: normal;
+  letter-spacing: 1px;
+  margin-bottom: 0.3cm;
+}
+
+.date {
+  font-size: 11pt;
+  font-style: italic;
+  margin-top: 0.5cm;
+}
+
+/* Table of Contents */
+#TOC {
+  border: 1px solid #000000;
+  padding: 1.5cm;
+  margin: 2cm 0;
+  background-color: #fafafa;
+}
+
+#TOC::before {
+  content: "TABLE OF CONTENTS";
+  display: block;
+  font-size: 14pt;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 1cm;
+  border-bottom: 1px solid #000000;
+  padding-bottom: 0.5cm;
+}
+
+#TOC ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+#TOC li {
+  margin: 0.3cm 0;
+}
+
+#TOC a {
+  text-decoration: none;
+  color: #000000;
+  border-bottom: 1px dotted #666666;
+}
+
+#TOC a:hover {
+  border-bottom: 1px solid #000000;
+}
+
+/* Headings */
+h1 {
+  font-size: 16pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 0.3cm;
+  margin-top: 1.5cm;
+  margin-bottom: 0.8cm;
+  page-break-after: avoid;
+}
+
+h2 {
+  font-size: 14pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 1.2cm;
+  margin-bottom: 0.6cm;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-size: 12pt;
+  font-weight: bold;
+  margin-top: 1cm;
+  margin-bottom: 0.5cm;
+  page-break-after: avoid;
+}
+
+h4 {
+  font-size: 12pt;
+  font-weight: bold;
+  font-style: italic;
+  margin-top: 0.8cm;
+  margin-bottom: 0.4cm;
+  page-break-after: avoid;
+}
+
+/* Paragraphs */
+p {
+  margin: 0.5cm 0;
+  text-indent: 0;
+}
+
+/* Lists */
+ul, ol {
+  margin: 0.5cm 0;
+  padding-left: 1.5cm;
+}
+
+li {
+  margin: 0.3cm 0;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1cm 0;
+  font-size: 11pt;
+}
+
+th {
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 0.5cm;
+  border: 1px solid #000000;
+  text-align: left;
+}
+
+td {
+  padding: 0.4cm 0.5cm;
+  border: 1px solid #000000;
+}
+
+tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+/* Strong/Bold */
+strong {
+  font-weight: bold;
+}
+
+/* Emphasis */
+em {
+  font-style: italic;
+}
+
+/* Horizontal Rules */
+hr {
+  border: none;
+  border-top: 1px solid #000000;
+  margin: 1.5cm 0;
+}
+
+/* Images and Figures - CRITICAL FOR DIAGRAM SIZING */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1cm auto;
+}
+
+figure {
+  margin: 1.5cm 0;
+  text-align: center;
+  page-break-inside: avoid;
+}
+
+figure img {
+  max-width: 16cm;    /* Constrain diagrams to prevent overflow */
+  max-height: 16cm;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+figcaption {
+  font-size: 10pt;
+  font-style: italic;
+  margin-top: 0.5cm;
+  text-align: center;
+}
+
+/* Print Styles - CRITICAL FOR PDF GENERATION */
+@media print {
+  html {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    max-width: 100%;
+    margin: 0;
+    padding: 1.5cm 2cm;
+  }
+
+  @page {
+    margin: 1.5cm 2cm;
+    size: A4;
+  }
+
+  #title-block-header {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  h1, h2, h3, h4 {
+    page-break-after: avoid;
+  }
+
+  figure, table {
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: #000000;
+  }
+}

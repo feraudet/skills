@@ -1,0 +1,9 @@
+STYLE: hand-drawn notebook infographic, warm cream paper background (#FDF6E3), soft
+rounded panels with thin dark outlines, friendly marker-pen lettering, gentle pastel
+fills (sage green, dusty rose, soft amber, pale lavender), small hand-sketched icons,
+subtle drop shadows, no photorealism, no 3D, no gradient meshes.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+LAYOUT: a bold hand-lettered title across the top with a hand-drawn underline; the body
+organised in clearly separated panels; a highlighted summary banner across the bottom.
+TEXT: Spell every label EXACTLY as written above, including the long explanatory notes.
+Do not invent extra text, do not add lorem ipsum, do not add a watermark or a signature.

@@ -1,0 +1,19 @@
+{
+  "reask": "Annule une réponse donnée à une question AskUserQuestion, repose la même question et défait ce que l'ancienne réponse a déclenché si le choix change.",
+  "wrong-window": "Retrouve un message envoyé dans la mauvaise session Claude Code, le transmet à la bonne session par SendMessage, puis l'oublie et reprend la tâche en cours.",
+  "go-to-home": "Met en pause proprement toutes les sessions Claude Code locales avant la fermeture du laptop (/go-to-home), puis les relance à leur point de reprise au retour (/back-to-home).",
+  "parallel": "Inventorie les tâches en cours et à venir, calcule leurs dépendances et lance en vagues tous les flux indépendants, un sous-agent et un worktree par flux.",
+  "optimize": "Mesure où est passé le temps d'un travail récent (commits, tests, CI, sous-agents, attentes), classe les postes par minutes perdues et applique les remèdes choisis.",
+  "autonomous": "Liste ce qui manque à Claude (autorisations, secrets, connexions, décisions) pour finir l'objectif en cours seul, fait lever ces blocages en une fois et enregistre les autorisations accordées.",
+  "anti-vibecode": "Repère et corrige les 43 signes d'un site web fait par l'IA, avec un scanner de motifs et une grille de relecture visuelle.",
+  "serena": "Trois skills pour Serena : diagnostic de l'installation, premier passage sur un projet et entretien des mémoires.",
+  "ux-humain": "Parcourt une app mobile écran par écran à la place de trois personas contraints, relève chaque friction avec sa preuve et propose des corrections classées.",
+  "deck-explorable": "Construit un deck HTML autonome qu'on présente aux flèches et qu'on explore en cliquant sur des pages de détail, avec fil d'Ariane et plan.",
+  "prez": "Prépare une présentation orale courte : des slides générées en image, leurs notes d'orateur et un atelier HTML pour les relire et les projeter.",
+  "visuel": "Huit raccourcis qui rendent une idée visible (flowchart, blueprint, timeline, avant/après, annotation, storyboard, BD, amélioration de prompt) par génération d'image.",
+  "infographie": "Génère et retouche des infographies et des jeux de slides : génération d'image (Azure MAI ou OpenAI), voie hybride au texte SVG exact, ou moteur YAML sans modèle.",
+  "to-pdf": "Convertit un fichier Markdown, HTML ou texte en PDF avec un style au choix (professionnel, technique, minimal, rapport) et garde les préférences par fichier.",
+  "legal-doc": "Transforme un document Markdown en HTML de style juridique (A4 centré, table des matières numérotée, Times New Roman) prêt à imprimer en PDF depuis le navigateur.",
+  "ip-risk-analysis": "Évalue les risques de propriété intellectuelle d'un nom de projet, de produit ou de marque par recherches web, puis écrit un rapport risques-ip.md avec niveaux de risque, sources et options.",
+  "tableau-de-bord": "Tableau de bord d'un repo publié en Artifacts privés claude.ai (avancement des specs, documents, fil des actions), avec vue client et vue live en option, mis à jour à la demande par /tdb."
+}

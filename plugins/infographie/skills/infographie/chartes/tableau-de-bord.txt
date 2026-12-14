@@ -1,0 +1,35 @@
+STYLE: observability dashboard, dark slate tiles, big numbers, status dots, crisp UI look.
+
+PAGE: flat dark slate #111827 everywhere.
+
+TITLE: top left, one line, semibold sans in white #F9FAFB.
+
+CARDS: each step is a dashboard TILE: a rounded rectangle filled #1F2937 with a thin border
+#374151. Top left of the tile: the step number, large, in white. Top right: a small round status
+dot in green #22C55E. Then a small line icon in cyan #38BDF8, the label in white semibold and
+the note in grey #9CA3AF. A tiny flat sparkline in cyan may sit at the bottom of the tile,
+without any axis text.
+
+ARROWS: thin grey #6B7280 arrows between tiles, each touching both tiles.
+
+BOTTOM: a full-width tile like the others, with a green status dot on its left, holding the
+summary in white.
+
+PALETTE: slate #111827, tile #1F2937, border #374151, white #F9FAFB, grey #9CA3AF, cyan
+#38BDF8, green #22C55E. Nothing else.
+
+TYPE: a clean UI sans with tabular figures. Light text on dark, never dark text.
+
+No photorealism, no 3D, no charts with axis numbers, no fake metrics, no percentages that were
+not asked for, no gradients, no glow.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

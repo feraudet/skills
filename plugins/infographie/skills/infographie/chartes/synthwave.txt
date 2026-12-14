@@ -1,0 +1,33 @@
+STYLE: 80s synthwave, deep purple night, neon pink and cyan outlines, perspective grid floor.
+
+PAGE: deep night purple #1A0B2E, with a neon pink perspective grid floor in the lower third
+fading into the horizon, and a large half-set sun with horizontal stripes behind the steps,
+in a pink to orange tone. Keep these subtle so text stays readable.
+
+TITLE: top left, one line, bold chrome-free sans in neon cyan #2DE2E6 with a soft glow.
+
+CARDS: each step is a rounded rectangle filled dark purple #2B1650 with a thin neon pink
+#FF3CAC glowing outline, holding a neon cyan line icon, the label in white #FFFFFF bold and the
+note in light lavender #D6C7FF.
+
+ARROWS: neon cyan arrows with a soft glow, each touching both cards.
+
+BOTTOM: a full-width band filled #2B1650 with a neon cyan outline, holding the summary in white.
+
+PALETTE: night #1A0B2E, card #2B1650, pink #FF3CAC, cyan #2DE2E6, white #FFFFFF, lavender
+#D6C7FF, sunset orange #FF8A3D for the sun only. Nothing else.
+
+TYPE: a bold geometric sans. Labels must stay crisp: the glow is on outlines, never on text.
+
+No cars, no palm trees, no mountains, no chrome lettering, no people.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

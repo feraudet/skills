@@ -1,0 +1,36 @@
+STYLE: developer terminal screen, near-black background, phosphor green and amber monospace, box-drawing frames.
+
+PAGE: near-black #0D1117 everywhere, flat. No monitor bezel, no window chrome, no scan lines,
+no glow, no curvature.
+
+TITLE: top left, one line, starting with a green prompt sign "$ " followed by the title in
+bold phosphor green #3FB950 monospace. The "$ " is the only text added to the listed labels.
+
+CARDS: rectangles drawn with thin box-drawing lines in dim grey #484F58, sharp corners, NO
+fill. Each holds a small pixel-simple icon in green, and the label in light grey #C9D1D9
+monospace. Numbers appear as "[1]", "[2]"... in amber #D29922.
+
+ARROWS: thin green lines with a small arrowhead, only horizontal or vertical. Every arrow
+starts on the edge of one box and ends touching the edge of another. No arrow crosses a box
+or a label.
+
+ACCENT: amber #D29922, used ONLY for the step numbers and the outline of the bottom box.
+Nothing else is amber.
+
+BOTTOM: a wide box outlined in amber, holding the summary in green monospace.
+
+PALETTE: background #0D1117, green #3FB950, light grey #C9D1D9, dim grey #484F58, amber
+#D29922. Nothing else.
+
+TYPE: one monospace family only, regular and bold. Light text on the dark background, never
+dark text.
+
+No photorealism, no 3D, no neon glow, no matrix rain, no code lines that were not asked for, no
+people, no robot, no hacker hoodie.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

@@ -1,0 +1,6 @@
+[
+  { "en": "Parallel sessions", "fr": "Sessions parallèles", "plugins": ["reask", "wrong-window", "go-to-home", "parallel", "optimize", "autonomous"] },
+  { "en": "Quality", "fr": "Qualité", "plugins": ["anti-vibecode", "serena", "ux-humain"] },
+  { "en": "Visual", "fr": "Visuel", "plugins": ["deck-explorable", "prez", "visuel", "infographie"] },
+  { "en": "Documents", "fr": "Documents", "plugins": ["to-pdf", "legal-doc", "ip-risk-analysis", "tableau-de-bord"] }
+]

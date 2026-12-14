@@ -1,0 +1,10 @@
+{
+  "name": "optimize",
+  "description": "Measures where the time of a recent piece of work went (commits, tests, CI, subagents, waits), ranks the items by minutes lost and applies the chosen fixes.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/optimize/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["performance", "workflow", "measurement", "tests", "ci", "subagents"]
+}

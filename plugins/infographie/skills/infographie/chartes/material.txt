@@ -1,0 +1,34 @@
+STYLE: clean material design, white page, rounded cards with soft elevation shadows, one primary blue, filled icons.
+
+PAGE: white #FFFFFF everywhere, flat, generous margins.
+
+TITLE: top left, one line, medium-weight neo-grotesque sans in near-black #202124.
+
+CARDS: white cards with 12 pixel rounded corners and a soft, diffuse elevation shadow below
+them, no stroke. Each holds a filled icon in primary blue #1A73E8 inside a pale blue #E8F0FE
+circle, then a bold label in #202124 and a smaller note in grey #5F6368. Numbers sit in a small
+solid blue circle with a white digit.
+
+ARROWS: medium-weight blue #1A73E8 arrows with a small solid head. Every arrow starts on the
+edge of one card and ends touching the edge of another. No arrow crosses a card or a label.
+
+BOTTOM: a full-width rounded rectangle filled pale blue #E8F0FE, holding the summary in
+#202124 medium sans, with a small blue info icon on its left.
+
+PALETTE: white #FFFFFF, near-black #202124, grey #5F6368, primary blue #1A73E8, pale blue
+#E8F0FE. Nothing else.
+
+TYPE: a neo-grotesque sans, regular and bold. Dark text on light surfaces.
+
+No photorealism, no 3D, no gradients, no textures, no hand-drawn lines.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

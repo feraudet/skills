@@ -1,0 +1,32 @@
+STYLE: 1950s technical manual, cream paper, halftone shading, two-colour print in orange and blue.
+
+PAGE: aged cream paper #F1E6CF, flat, with a faint print texture. No stains, no torn edges.
+
+TITLE: top left, one line, bold condensed slab serif in dark navy #1F3A5F, with a thin double
+rule under it.
+
+CARDS: each step is a rectangular panel with a thin navy outline, holding a precise retro
+technical illustration of an object in navy line work with halftone dot shading in burnt
+orange #D9692B. Label in bold navy condensed type, note in regular navy. Numbers sit in a
+small navy circle, like a figure callout.
+
+ARROWS: thin navy arrows with a solid head, each touching both panels.
+
+BOTTOM: a full-width burnt orange band holding the summary in cream bold condensed type.
+
+PALETTE: cream #F1E6CF, navy #1F3A5F, burnt orange #D9692B. Nothing else.
+
+TYPE: condensed slab serif for headings, a plain grotesque for notes. Dark on cream.
+
+No photorealism, no 3D, no gradients, no pin-up, no advertising slogans.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

@@ -1,0 +1,35 @@
+STYLE: 1980s Memphis design, bold geometric shapes, confetti, zigzags, bright playful colours.
+
+PAGE: off-white #FFFBF2, scattered with small Memphis shapes in the margins only: squiggles,
+triangles, dots, zigzags, half-circles, in the palette colours. Nothing decorative behind the
+text.
+
+TITLE: top left, one line, heavy rounded sans in black #111111 on a flat turquoise #3FC1C9
+rectangle.
+
+CARDS: flat rectangles with a thick black outline, filled in turn with pink #FC5185, yellow
+#FFD93D and turquoise #3FC1C9, one card with a black-and-white dot pattern border. Each holds a
+bold black line icon, the label in heavy black sans and the note in black regular. Numbers sit
+in a black circle with a white digit.
+
+ARROWS: thick black zigzag-free straight arrows, each touching both cards.
+
+BOTTOM: a full-width black band holding the summary in white heavy sans.
+
+PALETTE: off-white #FFFBF2, black #111111, pink #FC5185, yellow #FFD93D, turquoise #3FC1C9.
+Nothing else.
+
+TYPE: a heavy rounded sans, black on colour, white only on black.
+
+No photorealism, no 3D, no gradients, no shapes behind or over any label.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

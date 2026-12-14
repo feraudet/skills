@@ -1,0 +1,38 @@
+STYLE: origami, folded paper objects with crisp facets, soft light, plain background.
+
+PAGE: plain flat light grey-blue #E9EEF2, with soft shadows under the objects only.
+
+TITLE: top left, one line, bold clean sans in dark slate #243447, flat.
+
+CARDS: each step is a folded paper card with a visible diagonal fold and crisp faceted
+shading, in turn coral #FF7A59, teal #1FA2A6, mustard #F2B134 and indigo #4F5BD5. On or above
+each card sits ONE small origami object that illustrates the step, folded from paper of the
+same colour. The label and note are printed flat on the page BELOW the card in dark slate,
+never on the folded paper.
+
+ARROWS: each arrow is a REAL origami arrow, folded from one long strip of dark slate #243447
+paper: a straight shaft made of a paper strip folded lengthwise, ending in a pointed head made
+of two folded flaps. The central crease is clearly visible, one side of every fold is lighter
+and the other darker, as light falls on real folded paper, and a soft shadow lies under the
+arrow. Never a flat chevron, never a solid triangle. Each arrow touches both elements it links.
+
+BOTTOM: a long flat paper strip in dark slate with one folded corner, holding the summary in
+white bold sans.
+
+PALETTE: page #E9EEF2, slate #243447, coral #FF7A59, teal #1FA2A6, mustard #F2B134, indigo
+#4F5BD5, white. Nothing else.
+
+TYPE: a bold clean sans, flat, never folded.
+
+No hands, no cranes unless asked, no photorealistic table, no plants, no animals.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

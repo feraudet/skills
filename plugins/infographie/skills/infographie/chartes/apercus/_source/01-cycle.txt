@@ -1,0 +1,18 @@
+Create an infographic showing the four steps of updating a software component, as a chain.
+
+OVERALL LAYOUT: three horizontal bands stacked from top to bottom, each spanning the full width:
+  band 1: the title
+  band 2: FOUR steps side by side, left to right, of equal width, linked by arrows from 1 to 4
+  band 3: one wide summary banner
+
+TITLE, exactly: "Le cycle d'une mise à jour"
+
+STEP 1, numbered "1", title "Détection", note "Une nouvelle version est publiée", icon: a bell.
+STEP 2, numbered "2", title "Analyse", note "Le périmètre du changement est lu", icon: a magnifier.
+STEP 3, numbered "3", title "Correction", note "La PR est préparée et vérifiée", icon: a wrench.
+STEP 4, numbered "4", title "Livraison", note "La PR est mergée après revue", icon: a check mark.
+
+SUMMARY BANNER, exactly: "Chaque étape est tracée, rien n'est déployé en silence."
+
+There are exactly four steps. Each step shows its number, its title and its note, and nothing else.
+

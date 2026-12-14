@@ -1,0 +1,34 @@
+STYLE: neo-brutalist UI, bright flat fills, thick black outlines, hard offset black shadows.
+
+PAGE: flat warm off-white #FFF8E7 everywhere. No texture, no gradient.
+
+TITLE: top left, one line, heavy black #000000 sans, very large, sitting on a bright yellow
+#FFD23F highlight rectangle with a thick black outline and a hard black shadow.
+
+CARDS: rectangles with slightly rounded corners, filled with flat bright colours that alternate
+between yellow #FFD23F, lilac #B8A4F4 and mint #7EE0C3, each with a THICK black outline
+(uniform, about 4 pixels) and a HARD black drop shadow offset down and to the right, with no
+blur. Each holds a bold black line icon and a label in heavy black sans. Numbers sit in a small
+white square with a black outline.
+
+ARROWS: thick black arrows with a solid black triangular head. Every arrow starts on the edge
+of one card and ends touching the edge of another. No arrow crosses a card or a label.
+
+BOTTOM: a full-width black #000000 banner with a hard shadow in lilac, holding the summary in
+heavy white sans.
+
+PALETTE: off-white #FFF8E7, black #000000, yellow #FFD23F, lilac #B8A4F4, mint #7EE0C3.
+Nothing else.
+
+TYPE: a heavy grotesque sans, bold everywhere, black on colour, white only on the black
+banner.
+
+No photorealism, no 3D, no soft shadows, no blur, no gradients, no hand-drawn wobble, no people,
+no robot, no mascot.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

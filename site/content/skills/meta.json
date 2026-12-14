@@ -1,0 +1,28 @@
+{
+  "title": "Skills",
+  "root": true,
+  "pages": [
+    "index",
+    "---Parallel sessions---",
+    "reask",
+    "wrong-window",
+    "go-to-home",
+    "parallel",
+    "optimize",
+    "autonomous",
+    "---Quality---",
+    "anti-vibecode",
+    "serena",
+    "ux-humain",
+    "---Visual---",
+    "deck-explorable",
+    "prez",
+    "visuel",
+    "infographie",
+    "---Documents---",
+    "to-pdf",
+    "legal-doc",
+    "ip-risk-analysis",
+    "tableau-de-bord"
+  ]
+}

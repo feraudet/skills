@@ -1,0 +1,32 @@
+STYLE: colourful mind map, curved organic branches, light page, rounded topic bubbles.
+
+PAGE: very light warm grey #F7F7F5 everywhere.
+
+TITLE: the title sits in the CENTRAL node when the content is a map, or at the top when the
+content is a chain: a large rounded bubble filled dark #2D3142 with white bold text.
+
+BRANCHES: thick, smooth, tapering curved branches, each in its own colour: coral #EF8354,
+teal #2A9D8F, gold #E9C46A, violet #7B61FF. They grow out of the previous element and end on
+the next one. Each step is a rounded bubble outlined in its branch colour, filled white,
+holding a small icon in the branch colour, the label in #2D3142 bold and the note below.
+Numbers sit on the branch, in a small circle of its colour.
+
+BOTTOM: a rounded band filled #2D3142 holding the summary in white.
+
+PALETTE: page #F7F7F5, dark #2D3142, coral #EF8354, teal #2A9D8F, gold #E9C46A, violet #7B61FF.
+Nothing else.
+
+TYPE: a friendly rounded sans, dark on white bubbles.
+
+No photorealism, no 3D, no straight rigid connectors, no hand-drawn wobble, no textures.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

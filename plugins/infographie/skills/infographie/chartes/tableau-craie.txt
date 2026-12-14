@@ -1,0 +1,36 @@
+STYLE: classroom chalkboard, slate green board, white chalk lettering, yellow and pink chalk accents.
+
+PAGE: the whole image is a matte slate-green chalkboard #2E3B32, with faint cloudy traces of
+old erased chalk. No wooden frame, no tray, no room around it, no hand, no eraser.
+
+TITLE: top centre, one line, large hand lettering in white chalk #F4F4F0, underlined
+by a single chalk stroke in yellow #F7D774.
+
+CARDS: rounded boxes drawn with a single white chalk outline, slightly irregular like a real
+chalk line, with NO fill. Each holds a simple chalk-drawn icon and a label in neat white chalk
+handwriting, clearly legible. Numbers sit in a yellow chalk circle.
+
+ARROWS: chalk arrows in yellow #F7D774, each drawn as one confident stroke with an open
+arrowhead. Every arrow starts on the edge of one box and ends touching the edge of another.
+No arrow floats in empty space, no arrow crosses a box or a label.
+
+ACCENT: pink chalk #F29CB6 is used ONLY to circle or underline the one most important word,
+and for the outline of the bottom summary box. Nothing else is pink.
+
+BOTTOM: a wide box outlined in pink chalk, holding the summary in white chalk handwriting.
+
+PALETTE: slate green #2E3B32, white chalk #F4F4F0, yellow chalk #F7D774, pink chalk #F29CB6.
+Nothing else.
+
+TYPE: neat, rounded teacher handwriting in chalk, large enough to read from the back of the
+room. Light chalk on the dark board, never dark text.
+
+No photorealism, no 3D, no classroom, no people, no robot, no mascot, no doodles beyond the
+icons requested.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

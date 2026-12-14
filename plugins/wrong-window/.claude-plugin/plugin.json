@@ -1,0 +1,10 @@
+{
+  "name": "wrong-window",
+  "description": "Finds a message sent in the wrong Claude Code session, forwards it to the right session with SendMessage, then forgets it and resumes the current task.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/wrong-window/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["claude-code", "sessions", "multi-session", "sendmessage", "listagents"]
+}

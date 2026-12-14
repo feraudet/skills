@@ -1,0 +1,15 @@
+# Dépendances Python du skill infographie.
+# openai-image.py, deck.sh et galerie.py n'en ont besoin d'aucune (bibliothèque standard).
+#
+#   python3 -m pip install -r requirements.txt
+#
+Pillow>=10          # engine/slice-sheet.py, scripts/detourer-*.py, scripts/deck-planche.py, rognage du moteur
+numpy>=1.26         # scripts/detourer-*.py
+opencv-python>=4.9  # scripts/detourer-propre.py (composantes connexes)
+PyYAML>=6           # engine/render.py
+#
+# Outils hors Python :
+#   rsvg-convert (librsvg)  voie hybride, export PDF et PNG      brew install librsvg / apt install librsvg2-bin
+#   ImageMagick 7 (magick)  zooms, planches contact, détourage  brew install imagemagick
+#   chromium                moteur engine/render.py (headless)  le binaire « chromium » doit être dans le PATH
+#   Upscayl (facultatif)    agrandissement Real-ESRGAN          brew install --cask upscayl

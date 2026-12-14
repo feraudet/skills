@@ -1,0 +1,34 @@
+STYLE: Bauhaus poster, primary red yellow blue, circles squares and triangles, strict geometric composition.
+
+PAGE: warm off-white #F2EDE3, flat.
+
+TITLE: top left, one line, bold geometric sans in black #111111, aligned on a thick black
+horizontal bar.
+
+CARDS: each step is built from ONE primary geometric shape: a red #D62828 circle, a yellow
+#F6BD16 square, a blue #1D4E89 triangle, a black circle, in that order, with the number set
+large inside the shape in white or black for contrast. The label and note sit next to or
+below the shape on the off-white page, in black geometric sans.
+
+ARROWS: thick straight black bars with a solid triangular head, each touching both shapes.
+
+BOTTOM: a full-width solid black band holding the summary in off-white bold geometric sans.
+
+PALETTE: off-white #F2EDE3, black #111111, red #D62828, yellow #F6BD16, blue #1D4E89. Nothing
+else.
+
+TYPE: one geometric sans family, bold and regular, black on off-white.
+
+No photorealism, no 3D, no gradients, no textures, no hand-drawn lines, no icons beyond the
+geometric shapes.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

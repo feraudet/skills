@@ -1,0 +1,30 @@
+A sheet of TWENTY separate small isometric objects, arranged in a strict grid of FIVE columns and FOUR rows. Each object is centred in its own cell and fits comfortably INSIDE it: every object stays within the middle 70 percent of its cell, in width AND in height, so no part of any object reaches into a neighbouring cell. Generous empty space around every object. The WHOLE background is one flat, uniform, pure magenta colour #FF00FF, edge to edge, with no gradient, no shadow and no texture; magenta appears nowhere on the objects themselves.
+
+Row 1, left to right:
+  1. a small friendly service robot head and shoulders, rounded, light grey #D9DEE7 body, blue #2F80ED eyes as two plain dots, a short antenna
+  2. a person shown as a simple bust without facial features, navy #1B2A4A sweater, light grey round head
+  3. a path that splits in two: a flat track forking into two branches, blue #2F80ED track on a white tile
+  4. two flat arrows coming from the left and the bottom that merge into a single arrow pointing right, teal #27C3A8
+  5. a stack of three interlocking building bricks, blue #2F80ED bottom, teal #27C3A8 middle, white top
+Row 2, left to right:
+  6. a price tag with a round hole and a short string, orange #FF9F43, blank
+  7. an open folder with two blank sheets inside, light blue folder with navy #1B2A4A edge
+  8. a closed padlock, navy #1B2A4A body, light grey shackle
+  9. a shield with a plain check mark shape on it, teal #27C3A8 shield, white check
+ 10. a warning triangle sign on a short post, orange #FF9F43 triangle with a plain white exclamation bar and dot
+Row 3, left to right:
+ 11. a stop sign: plain octagon on a short post, red #E5484D, blank face
+ 12. a stopwatch, white face, navy #1B2A4A case, needle pointing up-right
+ 13. a conveyor belt carrying two small boxes, navy #1B2A4A belt, blue #2F80ED boxes
+ 14. a rounded speech bubble, white with a thin navy #1B2A4A edge, blank
+ 15. a small staircase of three steps with a short arrow pointing up the steps, teal #27C3A8 steps, orange #FF9F43 arrow
+Row 4, left to right:
+ 16. two gears side by side that do NOT mesh, a visible gap between their teeth, one blue #2F80ED, one orange #FF9F43
+ 17. a small beetle bug seen from above, navy #1B2A4A shell with two teal #27C3A8 spots
+ 18. a closed envelope, white with a navy #1B2A4A flap edge
+ 19. a small flag on a thin pole planted in a white tile, teal #27C3A8 flag, blank
+ 20. a ruler lying next to a single sheet of paper, orange #FF9F43 ruler with plain tick marks, white sheet, no writing
+
+STYLE: clean flat isometric illustration, true 30 degree isometric projection for every object, flat colours with a slightly lighter top face and a slightly darker right face, no outlines heavier than a hairline, no gradients, no texture. Palette only: navy #1B2A4A, blue #2F80ED, teal #27C3A8, orange #FF9F43 (small highlights), red #E5484D (only on the stop sign), white and light grey #D9DEE7. Same light direction for all twenty objects, from the top left. No ground, no shadow plate, no cast shadow on the magenta, no glow, no halo, no coloured haze around the objects. No hands, no trees, no clouds.
+
+ABSOLUTELY NO TEXT: no letters, no words, no numbers, no labels, no captions, no logos, no watermark, no signature anywhere on the sheet. The objects carry no writing at all.

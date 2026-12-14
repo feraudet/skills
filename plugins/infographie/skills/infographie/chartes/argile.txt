@@ -1,0 +1,34 @@
+STYLE: soft 3D clay render, small plasticine objects, pastel colours, soft studio lighting.
+
+PAGE: flat soft pastel background #F3EDE4, with a very gentle shadow under each object. No
+horizon, no room, no table edge.
+
+TITLE: top left, one line, bold rounded sans in dark brown-grey #3B3030, flat, NOT made of
+clay.
+
+CARDS: each step is a small rounded clay tile, pastel coloured (mint #BFE3D0, peach #F6C6A8,
+sky #BFD7F2, butter #F6E3A1), with a soft matte plasticine texture and visible gentle
+fingerprints. On each tile sits ONE small clay object that illustrates the step. Label and
+note are printed flat on the page BELOW the tile, never on the clay.
+
+ARROWS: chunky rounded clay arrows in dark grey #6B6161, lying between the tiles, each
+touching both.
+
+BOTTOM: a long flat rounded band in #3B3030 holding the summary in white rounded sans.
+
+PALETTE: background #F3EDE4, mint, peach, sky, butter, dark #3B3030. Nothing else.
+
+TYPE: a bold rounded sans, flat and crisp, never modelled in clay.
+
+No photorealism beyond the clay look, no glossy plastic, no hands, no tools.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

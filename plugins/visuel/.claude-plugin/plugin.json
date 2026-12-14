@@ -1,0 +1,19 @@
+{
+  "name": "visuel",
+  "description": "Eight shortcuts that make an idea visible through image generation (flowchart, blueprint, timeline, before/after, annotation, storyboard, comic strip, prompt upgrade).",
+  "version": "1.0.0",
+  "author": {
+    "name": "feraudet",
+    "url": "https://github.com/feraudet"
+  },
+  "homepage": "https://skills.feraudet.com/en/visuel/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": [
+    "diagram",
+    "image-generation",
+    "openai",
+    "visualization",
+    "prompt"
+  ]
+}

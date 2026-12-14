@@ -1,0 +1,10 @@
+{
+  "name": "legal-doc",
+  "description": "Turns a Markdown document into legal-style HTML (centered A4, numbered table of contents, Times New Roman) ready to print to PDF from the browser.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/legal-doc/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["pdf", "legal", "markdown", "pandoc", "css", "documents"]
+}

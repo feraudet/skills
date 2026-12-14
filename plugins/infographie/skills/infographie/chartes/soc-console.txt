@@ -1,0 +1,37 @@
+STYLE: security operations centre console, near-black blue screens, thin cyan frames, red and amber alert lights.
+
+PAGE: very dark navy #0A0F1C everywhere, with a faint fine grid #131B2E. No room, no desks, no
+chairs, no physical monitors: only the screen content itself.
+
+TITLE: top left, one line, bold condensed sans in light grey #E6EDF7, with a small solid red
+#FF3B30 status light on its left.
+
+CARDS: each step is a screen panel: a rectangle with slightly rounded corners, filled #111A2E,
+with a thin cyan #22D3EE border and a thin header bar in #16223B. Inside, a simple line icon in
+cyan, the label in light grey bold and the note in grey #8A99B3. A small round status light sits
+in the top right corner of each panel: green #22C55E by default, amber #F59E0B or red #FF3B30
+where the content implies a problem. Numbers sit in the header bar in cyan.
+
+ARROWS: thin cyan lines with a small solid head, each touching both panels.
+
+BOTTOM: a full-width alert bar in dark red #3B0D12 with a red left edge #FF3B30, holding the
+summary in light grey bold.
+
+PALETTE: navy #0A0F1C, panel #111A2E, cyan #22D3EE, light grey #E6EDF7, grey #8A99B3, green
+#22C55E, amber #F59E0B, red #FF3B30. Nothing else.
+
+TYPE: a condensed technical sans for titles, a clean sans for labels. Light text on dark.
+
+No photorealism, no 3D, no world map, no globe, no padlock clip-art, no binary rain.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot,
+no hooded hacker, no skull.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes, no fake code, no fake
+IP addresses, no fake log lines. The only text on the image is the text listed above.

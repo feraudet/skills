@@ -1,0 +1,37 @@
+STYLE: newspaper editorial graphic, ivory paper, serif headline, thin black rules, one brick-red accent.
+
+PAGE: warm ivory paper #FAF7F0 everywhere, flat, with generous margins. No texture, no fold,
+no vignette, no column of fake body text.
+
+TITLE: top left, a large serif headline in near-black #1A1A1A, set like a quality newspaper
+feature, with a thin black rule running across the full width just under it.
+
+CARDS: NO boxes and NO fills. Each item is a block of text separated from its neighbours by
+thin vertical or horizontal black hairline rules #1A1A1A, like newspaper columns. Each block
+starts with a large brick-red numeral, then a short bold serif heading, then the label in a
+smaller serif. A small, precise black line illustration may sit above the heading.
+
+ARROWS: thin black hairline arrows with a small open head. Every arrow starts at one block and
+ends touching the next. No arrow crosses a text block.
+
+ACCENT: brick red #B5322A, used ONLY for the numerals and for the short pull-quote in the
+bottom band. Nothing else is red.
+
+BOTTOM: a full-width band between two thin black rules, holding the summary as a pull quote in
+large italic serif, in brick red #B5322A.
+
+PALETTE: ivory #FAF7F0, near-black #1A1A1A, brick red #B5322A, mid grey #7A7670 for the smallest
+captions. Nothing else.
+
+TYPE: a classic newspaper serif for everything, bold for headings, italic for the pull quote.
+Dark text on ivory.
+
+No photorealism, no 3D, no drop shadows, no gradients, no rounded boxes, no emoji-style icons,
+no people, no robot, no masthead, no newspaper name, no byline.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

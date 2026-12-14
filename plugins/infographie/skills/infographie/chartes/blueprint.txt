@@ -1,0 +1,36 @@
+STYLE: technical blueprint, deep plan-blue page, thin white lines, faint grid, monospace labels.
+
+PAGE: the whole image is a deep blueprint blue #0B3D91, covered edge to edge by a faint
+square grid in slightly lighter blue #2456A8. No vignette, no paper texture, no stain.
+
+TITLE: top left, one line, in white #FFFFFF bold monospace, underlined by a
+single thin white rule that runs to the right edge of the page.
+
+CARDS: rectangles with sharp corners, NO fill (the grid shows through), outlined by a thin
+crisp white line of constant weight. Each holds a small white line icon drawn like a
+technical symbol, and a label in white monospace. Numbers sit in a small white circle at the
+top left corner of the card, like a drawing callout.
+
+ARROWS: thin straight white lines with a small solid white arrowhead, running only
+horizontally or vertically, with right-angle bends. Every arrow starts on the edge of one card
+and ends touching the edge of another. No arrow crosses a card or a label.
+
+ACCENT: pale cyan #7FDBFF, used ONLY for dimension marks (short ticks at both ends of a thin
+line) along one or two edges, and for the bottom summary box outline. Nothing else is cyan.
+
+BOTTOM: a wide rectangle outlined in cyan #7FDBFF, holding the summary in white monospace,
+like the title block of an engineering drawing.
+
+PALETTE: blueprint blue #0B3D91, grid blue #2456A8, white #FFFFFF, cyan #7FDBFF. Nothing else.
+
+TYPE: a clean monospace, like a technical plotter. White on blue, always legible. Never dark
+text.
+
+No photorealism, no 3D, no shading, no gradients, no hand-drawn wobble, no people, no robot.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

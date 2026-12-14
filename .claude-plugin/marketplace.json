@@ -1,0 +1,276 @@
+{
+  "name": "feraudet",
+  "owner": {
+    "name": "feraudet",
+    "url": "https://github.com/feraudet"
+  },
+  "metadata": {
+    "description": "Claude Code skills by feraudet: parallel sessions, quality, visuals and documents (https://skills.feraudet.com)"
+  },
+  "plugins": [
+    {
+      "name": "reask",
+      "source": "./plugins/reask",
+      "description": "Cancels an answer given to an AskUserQuestion question, asks the same question again and undoes what the old answer triggered if the choice changes.",
+      "version": "1.0.0",
+      "category": "Parallel sessions",
+      "keywords": [
+        "claude-code",
+        "askuserquestion",
+        "undo",
+        "decision",
+        "workflow"
+      ],
+      "homepage": "https://skills.feraudet.com/en/reask/"
+    },
+    {
+      "name": "wrong-window",
+      "source": "./plugins/wrong-window",
+      "description": "Finds a message sent in the wrong Claude Code session, forwards it to the right session with SendMessage, then forgets it and resumes the current task.",
+      "version": "1.0.0",
+      "category": "Parallel sessions",
+      "keywords": [
+        "claude-code",
+        "sessions",
+        "multi-session",
+        "sendmessage",
+        "listagents"
+      ],
+      "homepage": "https://skills.feraudet.com/en/wrong-window/"
+    },
+    {
+      "name": "go-to-home",
+      "source": "./plugins/go-to-home",
+      "description": "Cleanly pauses all the local Claude Code sessions before the laptop is closed (/go-to-home), then restarts them at their resume point on return (/back-to-home).",
+      "version": "1.0.0",
+      "category": "Parallel sessions",
+      "keywords": [
+        "claude-code",
+        "sessions",
+        "multi-session",
+        "pause",
+        "resume",
+        "sendmessage"
+      ],
+      "homepage": "https://skills.feraudet.com/en/go-to-home/"
+    },
+    {
+      "name": "parallel",
+      "source": "./plugins/parallel",
+      "description": "Lists the current and upcoming tasks, works out their dependencies and starts all the independent streams in waves, one subagent and one worktree per stream.",
+      "version": "1.0.0",
+      "category": "Parallel sessions",
+      "keywords": [
+        "parallelism",
+        "subagents",
+        "worktree",
+        "orchestration",
+        "openspec",
+        "productivity"
+      ],
+      "homepage": "https://skills.feraudet.com/en/parallel/"
+    },
+    {
+      "name": "optimize",
+      "source": "./plugins/optimize",
+      "description": "Measures where the time of a recent piece of work went (commits, tests, CI, subagents, waits), ranks the items by minutes lost and applies the chosen fixes.",
+      "version": "1.0.0",
+      "category": "Parallel sessions",
+      "keywords": [
+        "performance",
+        "workflow",
+        "measurement",
+        "tests",
+        "ci",
+        "subagents"
+      ],
+      "homepage": "https://skills.feraudet.com/en/optimize/"
+    },
+    {
+      "name": "autonomous",
+      "source": "./plugins/autonomous",
+      "description": "Lists what Claude is missing (permissions, secrets, connections, decisions) to finish the current goal alone, has these blockers cleared at once and records the permissions granted.",
+      "version": "1.0.0",
+      "category": "Parallel sessions",
+      "keywords": [
+        "autonomy",
+        "authorizations",
+        "permissions",
+        "blockers",
+        "planning"
+      ],
+      "homepage": "https://skills.feraudet.com/en/autonomous/"
+    },
+    {
+      "name": "anti-vibecode",
+      "source": "./plugins/anti-vibecode",
+      "description": "Finds and fixes the 43 signs of an AI-made website, with a pattern scanner and a visual review checklist.",
+      "version": "1.0.0",
+      "category": "Quality",
+      "keywords": [
+        "design",
+        "web",
+        "audit",
+        "frontend",
+        "accessibility",
+        "tailwind"
+      ],
+      "homepage": "https://skills.feraudet.com/en/anti-vibecode/"
+    },
+    {
+      "name": "serena",
+      "source": "./plugins/serena",
+      "description": "Three skills for Serena: installation diagnosis, first pass on a project and memory maintenance.",
+      "version": "1.0.0",
+      "category": "Quality",
+      "keywords": [
+        "serena",
+        "mcp",
+        "lsp",
+        "memories",
+        "diagnostics",
+        "code"
+      ],
+      "homepage": "https://skills.feraudet.com/en/serena/"
+    },
+    {
+      "name": "ux-humain",
+      "source": "./plugins/ux-humain",
+      "description": "Walks through a mobile app screen by screen as three constrained personas, records each friction point with its evidence and proposes ranked fixes.",
+      "version": "1.0.0",
+      "category": "Quality",
+      "keywords": [
+        "ux",
+        "mobile",
+        "personas",
+        "accessibility",
+        "flutter",
+        "review"
+      ],
+      "homepage": "https://skills.feraudet.com/en/ux-humain/"
+    },
+    {
+      "name": "deck-explorable",
+      "source": "./plugins/deck-explorable",
+      "description": "Builds a self-contained HTML deck that you present with the arrow keys and explore by clicking into detail pages, with a breadcrumb and a plan.",
+      "version": "1.0.0",
+      "category": "Visual",
+      "keywords": [
+        "deck",
+        "presentation",
+        "html",
+        "slides",
+        "artifact"
+      ],
+      "homepage": "https://skills.feraudet.com/en/deck-explorable/"
+    },
+    {
+      "name": "prez",
+      "source": "./plugins/prez",
+      "description": "Prepares a short spoken presentation: slides generated as images, their speaker notes and an HTML workshop to review and project them.",
+      "version": "1.0.0",
+      "category": "Visual",
+      "keywords": [
+        "presentation",
+        "slides",
+        "notes",
+        "image-generation",
+        "infographic"
+      ],
+      "homepage": "https://skills.feraudet.com/en/prez/"
+    },
+    {
+      "name": "visuel",
+      "source": "./plugins/visuel",
+      "description": "Eight shortcuts that make an idea visible through image generation (flowchart, blueprint, timeline, before/after, annotation, storyboard, comic strip, prompt upgrade).",
+      "version": "1.0.0",
+      "category": "Visual",
+      "keywords": [
+        "diagram",
+        "image-generation",
+        "openai",
+        "visualization",
+        "prompt"
+      ],
+      "homepage": "https://skills.feraudet.com/en/visuel/"
+    },
+    {
+      "name": "infographie",
+      "source": "./plugins/infographie",
+      "description": "Generates and edits infographics and slide decks through image generation (Azure MAI or OpenAI), a hybrid path with exact SVG text, or a YAML engine with no model.",
+      "version": "1.0.0",
+      "category": "Visual",
+      "keywords": [
+        "infographic",
+        "image-generation",
+        "svg",
+        "slides",
+        "visual-identity"
+      ],
+      "homepage": "https://skills.feraudet.com/en/infographie/"
+    },
+    {
+      "name": "to-pdf",
+      "source": "./plugins/to-pdf",
+      "description": "Converts a Markdown, HTML or text file to PDF in a chosen style (professional, technical, minimal, report) and keeps the preferences per file.",
+      "version": "1.0.0",
+      "category": "Documents",
+      "keywords": [
+        "pdf",
+        "markdown",
+        "pandoc",
+        "chrome",
+        "export",
+        "documents"
+      ],
+      "homepage": "https://skills.feraudet.com/en/to-pdf/"
+    },
+    {
+      "name": "legal-doc",
+      "source": "./plugins/legal-doc",
+      "description": "Turns a Markdown document into legal-style HTML (centered A4, numbered table of contents, Times New Roman) ready to print to PDF from the browser.",
+      "version": "1.0.0",
+      "category": "Documents",
+      "keywords": [
+        "pdf",
+        "legal",
+        "markdown",
+        "pandoc",
+        "css",
+        "documents"
+      ],
+      "homepage": "https://skills.feraudet.com/en/legal-doc/"
+    },
+    {
+      "name": "ip-risk-analysis",
+      "source": "./plugins/ip-risk-analysis",
+      "description": "Assesses the intellectual property risks of a project, product or brand name through web searches, then writes a risques-ip.md report with risk levels, sources and options.",
+      "version": "1.0.0",
+      "category": "Documents",
+      "keywords": [
+        "trademark",
+        "intellectual property",
+        "naming",
+        "legal",
+        "web search"
+      ],
+      "homepage": "https://skills.feraudet.com/en/ip-risk-analysis/"
+    },
+    {
+      "name": "tableau-de-bord",
+      "source": "./plugins/tableau-de-bord",
+      "description": "Dashboard of a repo published as private claude.ai Artifacts (spec progress, documents, activity feed), with optional client and live views, updated on demand by /tdb.",
+      "version": "1.0.0",
+      "category": "Documents",
+      "keywords": [
+        "dashboard",
+        "artifacts",
+        "specs",
+        "openspec",
+        "project tracking",
+        "claude.ai"
+      ],
+      "homepage": "https://skills.feraudet.com/en/tableau-de-bord/"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITRE__</title>
+<style>
+__CSS_COMMUN__
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><p class="muted">Chargement…</p></div>
+
+<script id="donnees" type="application/json">__DONNEES__</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById('donnees').textContent);
+__JS_COMMUN__
+  const LIBELLE = { 'livrée': 'livrée', 'en cours': 'en cours', 'plan': 'planifiée', 'spec': 'à faire' };
+
+  const head = `
+  <header class="head">
+    <div><div class="label">Avancement</div><h1>${esc(D.projet)}</h1></div>
+    <div class="stamp">Mis à jour le <span class="mono">${esc(D.genere)}</span></div>
+  </header>`;
+
+  // ---------- 01 Où en est le projet ----------
+  const livrees = D.specs.filter(s => s.etat === 'livrée').length;
+  const specLigne = s => `<div class="spec"><span class="t">${esc(s.titre)}</span>${chip(ETAT[s.etat] || 'mute', LIBELLE[s.etat] || s.etat)}<span class="n">${pct(s)} %</span>
+      <div class="bar" role="img" aria-label="${pct(s)} %"><span style="width:${pct(s)}%"></span></div></div>`;
+  add('projet', '01', 'Où en est le projet', D.specs.length ? `
+    <div class="kpis"><div class="kpi focus"><span class="label">Livré</span><span class="v">${livrees} / ${D.specs.length}</span><span class="s">sujets terminés</span></div></div>
+    <div class="specs">${D.specs.map(specLigne).join('')}</div>` : vide('Aucun sujet décrit pour le moment.'));
+
+  // ---------- 02 Ce qui a été fait ----------
+  const FIL = D.fil;
+  const filItem = a => `<li style="--dom:${couleur(a.domaine)}" data-dom="${esc(a.domaine)}"><span class="d">${dfr(a.date)}</span><span class="dom">${esc(a.domaine)}</span><span class="t">${esc(a.titre)}</span><span></span></li>`;
+  add('fait', '02', 'Ce qui a été fait', FIL.length ? `
+    ${filtresDuFil(FIL)}
+    <ul class="fil">${FIL.map(filItem).join('')}</ul>
+    <button type="button" class="fil-plus" hidden></button>` : vide('Rien à afficher pour le moment.'));
+
+  // ---------- 03 Livrables et documents ----------
+  const FAMILLE = { 'doc': 'document', 'artifact': 'page', 'livrable': 'livrable', 'capture': 'capture' };
+  add('documents', '03', 'Livrables et documents', D.documents.length ? `<ul class="lignes">${D.documents.map(d => `<li><span>${urlSure(d.url) ? `<a href="${esc(urlSure(d.url))}" target="_blank" rel="noopener">${esc(d.titre)}</a>` : esc(d.titre)}</span><span class="meta">${chip('mute', FAMILLE[d.famille] || d.famille)}${dfr(d.date)}</span></li>`).join('')}</ul>` : vide('Aucun document partagé pour le moment.'));
+
+  // ---------- 04 Prochaines étapes ----------
+  add('suite', '04', 'Prochaines étapes', D.prochaines.length ? `<ul class="lignes">${D.prochaines.map(p => `<li><span>${esc(p.titre)}</span><span class="meta">${chip(ETAT[p.etat] || 'mute', LIBELLE[p.etat] || p.etat)}</span></li>`).join('')}</ul>` : vide(D.specs.length ? 'Tout ce qui était prévu est livré.' : 'Aucune étape prévue pour le moment.'));
+
+  // ---------- 05 À venir (projets publics du yaml) ----------
+  const AV = D.a_venir || [];
+  if (AV.length) add('avenir', '05', 'À venir', `<ul class="lignes">${AV.map(p => `<li><span>${urlSure(p.lien) ? `<a href="${esc(urlSure(p.lien))}" target="_blank" rel="noopener">${esc(p.titre)}</a>` : esc(p.titre)}${p.resume ? `<br><span class="muted" style="font-size:13px">${esc(p.resume)}</span>` : ''}</span><span class="meta">${chip('mute', p.etat)}</span></li>`).join('')}</ul>`);
+
+  document.getElementById('app').innerHTML = head + sections.join('');
+
+  brancherFiltre();
+})();
+</script>
+</body>
+</html>

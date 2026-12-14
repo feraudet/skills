@@ -1,0 +1,10 @@
+{
+  "name": "reask",
+  "description": "Cancels an answer given to an AskUserQuestion question, asks the same question again and undoes what the old answer triggered if the choice changes.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/reask/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["claude-code", "askuserquestion", "undo", "decision", "workflow"]
+}

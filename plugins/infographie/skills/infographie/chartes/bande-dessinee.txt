@@ -1,0 +1,35 @@
+STYLE: clean comic strip, black-bordered panels, speech bubbles, halftone dots, flat primary colours.
+
+PAGE: white #FFFFFF gutter around the panels. Nothing else on the page.
+
+TITLE: top left, one line, in bold comic lettering, black #111111 with a yellow #FFD600 fill
+box behind it, like the caption box of a comic page.
+
+PANELS: each step is one comic panel, a rectangle with a thick black #111111 border and square
+corners, separated from the next by an even white gutter. Inside, a simple flat-colour scene
+drawn in clean black ink lines shows the step with objects only, and the label sits in a white
+speech bubble or a yellow caption box with a black outline. Backgrounds use a light halftone
+dot pattern in blue #3FA7F5 or red #F05A4F. Numbers sit in the top left corner of the panel in
+a small yellow caption box.
+
+ARROWS: none needed between panels: reading order is left to right. If an arrow is needed, it
+is thick black with a solid head, and never crosses a bubble.
+
+BOTTOM: a wide final panel with a yellow #FFD600 background holding the summary in large black
+comic lettering.
+
+PALETTE: white #FFFFFF, ink black #111111, yellow #FFD600, blue #3FA7F5, red #F05A4F. Nothing
+else.
+
+TYPE: clean comic lettering, keeping the exact letter case of each label, black, always inside a bubble or a caption box, large
+and legible.
+
+No photorealism, no 3D, no gradients, no people, no faces, no characters, no robot, no mascot,
+no sound effects, no onomatopoeia, no "BAM", no "POW".
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

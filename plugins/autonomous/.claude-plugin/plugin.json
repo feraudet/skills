@@ -1,0 +1,10 @@
+{
+  "name": "autonomous",
+  "description": "Lists what Claude is missing (permissions, secrets, connections, decisions) to finish the current goal alone, has these blockers cleared at once and records the permissions granted.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/autonomous/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["autonomy", "authorizations", "permissions", "blockers", "planning"]
+}

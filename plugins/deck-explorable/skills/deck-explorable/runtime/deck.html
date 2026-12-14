@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!--DECK_TITLE--></title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==">
+<!--DECK_FONTS-->
+<style>
+/*DECK_THEME*/
+/*DECK_CSS*/
+</style>
+</head>
+<body>
+<header class="barre">
+<nav class="ariane" aria-label="Fil d'Ariane"></nav>
+<div class="actions">
+<button type="button" class="bouton" data-action="retour" title="Retour (←)">Retour</button>
+<button type="button" class="bouton" data-action="plan" title="Plan (P)">Plan</button>
+<button type="button" class="bouton" data-action="plein-ecran" title="Plein écran (F)">Plein écran</button>
+</div>
+</header>
+<main class="scene">
+<div class="canevas" aria-live="polite"></div>
+</main>
+<footer class="pied"><span class="nav"><button type="button" class="bouton" data-action="precedent" title="Précédent (←)" aria-label="Précédent">←</button><span class="position"></span><button type="button" class="bouton" data-action="suivant" title="Suivant (→)" aria-label="Suivant">→</button></span><span class="aide">← → fil · clic : détail · Échap : retour au fil · P : plan</span></footer>
+<div class="plan" hidden>
+<div class="plan-tete"><h2>Plan</h2><button type="button" class="bouton" data-action="fermer-plan">Fermer</button></div>
+<div class="plan-corps"></div>
+</div>
+<!--DECK_PAGES-->
+<!--DECK_DATA-->
+<script>
+/*DECK_JS*/
+</script>
+</body>
+</html>

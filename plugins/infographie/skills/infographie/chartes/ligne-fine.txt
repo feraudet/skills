@@ -1,0 +1,32 @@
+STYLE: minimal fine-line drawing, black 1 pixel strokes on white, no fills at all.
+
+PAGE: white #FFFFFF everywhere, very generous white space.
+
+TITLE: top left, one line, light-weight elegant sans in black #111111, large.
+
+CARDS: NO boxes. Each step is a fine-line pictogram drawn with a single constant thin black
+stroke, no fill, above its label. Labels are in regular-weight black sans, notes in light grey
+#8A8A8A. Numbers are small, set in a thin circle.
+
+ARROWS: thin black lines with a tiny open arrowhead. Every arrow starts next to one step and
+ends next to the following one. No arrow crosses a label.
+
+BOTTOM: the summary sits between two thin black horizontal rules spanning the width, in
+light-weight black sans.
+
+PALETTE: white #FFFFFF, black #111111, grey #8A8A8A. Nothing else, no colour at all.
+
+TYPE: a light, elegant grotesque sans. Black on white.
+
+No photorealism, no 3D, no shadows, no fills, no gradients, no textures, no thick lines.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

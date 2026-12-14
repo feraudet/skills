@@ -1,0 +1,35 @@
+STYLE: board game, the steps are coloured squares of a winding track, with tokens and dice, seen from above.
+
+PAGE: a flat board surface in light green felt #CFE8C9, seen straight from above. No table,
+no box, no hands.
+
+TITLE: top left, one line, bold rounded sans in dark green #1E4D2B on a cream #FFF6E0 rounded
+label.
+
+STEPS: each step is a large square board space on a winding track, in turn red #E63946, blue
+#457B9D, yellow #F4A261 and green #2A9D8F, with a thick white border. The number is big on the
+space. A small flat illustration of the step sits on the space. The label and note are on a
+cream rounded card next to the space, in dark green, never on the coloured square.
+
+CONNECTIONS: the track itself links the spaces in order, with small white arrow marks along it.
+One simple game token stands on the first space and one die lies near the start.
+
+BOTTOM: a long cream rounded card, like a game rule card, holding the summary in dark green.
+
+PALETTE: felt #CFE8C9, dark green #1E4D2B, cream #FFF6E0, red #E63946, blue #457B9D, yellow
+#F4A261, green #2A9D8F, white. Nothing else.
+
+TYPE: a bold rounded sans, dark on cream.
+
+No photorealism, no people, no money, no cards other than the label cards, no brand of game.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

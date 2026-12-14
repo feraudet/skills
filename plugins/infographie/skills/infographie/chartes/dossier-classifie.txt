@@ -1,0 +1,39 @@
+STYLE: classified dossier, kraft folders and typed sheets, black redaction bars, red rubber stamps.
+
+PAGE: a flat dark desk surface in deep charcoal #2A2A2A seen from above, fully covered by the
+content. No hands, no pen, no coffee cup.
+
+TITLE: top left, typed in a bold typewriter face in near-black #1C1C1C on a white sheet
+#F7F4EC strip pinned with a metal paperclip.
+
+CARDS: each step is a sheet of off-white typed paper #F7F4EC, slightly overlapping a kraft
+manila folder #C9A56B behind it, with a metal paperclip at the top. The label is typed in bold
+typewriter face, the note in regular typewriter face. One or two short solid black redaction
+bars #111111 sit on each sheet as decoration, never covering the label or the note. Numbers
+are typed inside a small rectangle drawn in red ink.
+
+ARROWS: hand-drawn red pencil arrows #B3261E, each touching both sheets.
+
+ACCENT: a red rubber-stamp look #B3261E, slightly uneven ink, used ONLY for the frame of the
+bottom summary. It contains only the summary text given above, no other stamped word.
+
+BOTTOM: a wide typed strip framed by a red stamp border, holding the summary in bold typewriter
+face.
+
+PALETTE: charcoal #2A2A2A, paper #F7F4EC, kraft #C9A56B, ink #1C1C1C, red #B3261E. Nothing else.
+
+TYPE: a typewriter face everywhere, dark on paper, perfectly legible.
+
+No photorealism beyond flat paper, no 3D, no coffee stains, no fingerprints.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot,
+no hooded hacker, no skull.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes, no fake code, no fake
+IP addresses, no fake log lines. The only text on the image is the text listed above.

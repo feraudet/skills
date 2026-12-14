@@ -1,0 +1,35 @@
+STYLE: layered paper-cut art, stacked cut paper sheets with soft drop shadows, gentle depth.
+
+PAGE: a background made of a few large layered sheets of cut paper in soft teal tones #CDE7E3
+and #A7D3CC, with smooth wavy edges and soft shadows between layers.
+
+TITLE: top left, one line, bold rounded sans in deep teal #1D4E4A, printed on a cream paper
+strip #FFF8EC with a soft shadow.
+
+CARDS: each step is a cut-out paper card in cream #FFF8EC, slightly raised with a soft shadow,
+holding a small paper-cut icon made of two or three layered paper shapes in coral #F28C6B and
+teal #2F8F83. Label in deep teal bold, note in deep teal regular. Numbers are cut from coral
+paper.
+
+ARROWS: arrows cut from coral paper, lying flat with a slight shadow. Every arrow starts on the
+edge of one card and ends touching the edge of another.
+
+BOTTOM: a long cream paper strip with a soft shadow, holding the summary in deep teal.
+
+PALETTE: teal #CDE7E3, #A7D3CC, #2F8F83, deep teal #1D4E4A, cream #FFF8EC, coral #F28C6B.
+Nothing else.
+
+TYPE: a bold rounded sans printed flat on the paper, perfectly legible, never cut out itself.
+
+No photorealism, no hands, no scissors, no torn edges, no plants, no animals.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

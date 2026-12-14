@@ -1,0 +1,38 @@
+title: Rendre l'idée visible
+width: 1240
+banner: "Huit façons de voir la structure, plutôt que de la lire"
+
+blocks:
+  - type: radial
+    size: 700
+    radii: [0.34]
+    centre:
+      label: Le schema
+      sub: change la forme du problème
+    rings:
+      - label: ce qu'on a besoin de voir
+        label_at: 200
+        items:
+          - {label: une séquence}
+          - {label: un système}
+          - {label: une dépendance}
+          - {label: un écart}
+          - {label: une décision}
+          - {label: ce qui manque, accent: rose}
+
+  - type: columns
+    of:
+      - type: panel
+        title: Ce que le schéma montre
+        accent: green
+        items:
+          - {card: "La branche que personne n'a tranchée", n: 1}
+          - {card: "L'étape qu'un paragraphe cachait", n: 2}
+          - note: "Fais-le tôt, tant qu'il peut encore contredire le plan."
+      - type: panel
+        title: Ce qu il ne sait pas
+        accent: neutral
+        items:
+          - inconnu: Ce qui reste supposé
+          - inconnu: Ce qui manque encore
+          - note: "Un schéma qui ne montre pas son trou se lit comme une certitude."

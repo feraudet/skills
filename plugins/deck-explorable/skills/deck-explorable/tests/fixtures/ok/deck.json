@@ -1,0 +1,7 @@
+{
+  "titre": "Deck de test",
+  "theme": {"fond": "#F5F7FA", "texte": "#3D4F61", "titres": "#1B2A4A", "accent": "#2F80ED", "accent2": "#27C3A8", "police_titres": "Space Grotesk", "police_texte": "IBM Plex Sans"},
+  "fil": ["cover", "archi", "fin"],
+  "sections": [{"titre": "Début", "debut": "cover"}, {"titre": "Suite", "debut": "archi"}],
+  "artifact": null
+}

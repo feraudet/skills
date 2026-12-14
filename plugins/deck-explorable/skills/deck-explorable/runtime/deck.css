@@ -1,0 +1,131 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--fond-ecran);
+  color: var(--texte);
+  font-family: var(--police-texte), system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+button { font: inherit; }
+
+/* Barre du haut : fil d'Ariane et actions */
+.barre { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 16px; min-height: 52px; }
+.ariane { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 15px; color: var(--texte-doux); }
+.ariane a { color: var(--texte-doux); text-decoration: none; padding: 2px 6px; border-radius: 6px; }
+.ariane a:hover, .ariane a:focus-visible { background: var(--carte); color: var(--titres); }
+.ariane a[aria-current="page"] { color: var(--titres); font-weight: 600; }
+.ariane .sep { opacity: .6; }
+.ariane .brins { flex-basis: 100%; font-size: 13px; color: var(--texte-doux); }
+.ariane .brins a { padding: 1px 4px; }
+.actions { display: flex; gap: 8px; }
+.bouton { background: var(--carte); color: var(--titres); border: 1px solid var(--trait); border-radius: 8px; padding: 6px 12px; font-size: 14px; cursor: pointer; }
+.bouton:hover, .bouton:focus-visible { border-color: var(--accent); }
+.bouton[hidden] { display: none; }
+
+/* Scène : le canevas 1920x1080 mis à l'échelle de la fenêtre */
+.scene { flex: 1; position: relative; overflow: hidden; }
+.canevas { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
+.pied .nav { display: flex; align-items: center; gap: 10px; }
+.pied .nav .bouton { padding: 2px 12px; font-size: 16px; }
+.pied { flex: none; display: flex; justify-content: space-between; align-items: center; padding: 6px 16px; font-size: 14px; color: var(--texte-doux); min-height: 30px; }
+
+/* Une page */
+.page {
+  position: relative; width: 1920px; height: 1080px; overflow: hidden;
+  background: var(--fond); color: var(--texte);
+  padding: 96px 128px 120px; display: flex; flex-direction: column; gap: 32px;
+  font-size: 28px; line-height: 1.4; border-radius: 4px;
+}
+.page h1, .page h2, .page h3 { font-family: var(--police-titres), system-ui, sans-serif; color: var(--titres); margin: 0; line-height: 1.15; }
+.page h1 { font-size: 88px; }
+.page h2 { font-size: 56px; }
+.page h3 { font-size: 34px; }
+.page p, .page ul, .page ol { margin: 0; }
+.page a { color: var(--accent); }
+
+/* Ce qui mène à un détail : flèche visible, pour qu'on sache où cliquer */
+.page a[href^="#"], .page [data-vers] { cursor: pointer; }
+.page a[href^="#"]::after { content: " →"; }
+.page [data-vers] { position: relative; transition: box-shadow .15s, transform .15s; }
+.page [data-vers]::after {
+  content: "Détail →"; position: absolute; right: 16px; bottom: 12px;
+  font-size: 22px; font-weight: 600; color: var(--accent);
+}
+.page [data-vers]:hover, .page [data-vers]:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
+
+/* Briques */
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 24px; }
+.carte { background: var(--carte); border: 1px solid var(--trait); border-top: 6px solid var(--accent); border-radius: 14px; padding: 24px 28px 48px; display: flex; flex-direction: column; gap: 10px; }
+.colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.tableau { width: 100%; border-collapse: collapse; font-size: 26px; }
+.tableau th, .tableau td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--trait); vertical-align: top; }
+.tableau.serre th, .tableau.serre td { padding: 6px 12px; }
+.tableau.serre .pastille { font-size: 20px; padding: 2px 10px; }
+.tableau th { color: var(--titres); font-weight: 700; }
+.tableau tr[data-vers]::after { content: ""; }
+.tableau tr[data-vers] td:last-child::after { content: " →"; color: var(--accent); font-weight: 600; }
+.chiffre { font-family: var(--police-titres), system-ui, sans-serif; font-size: 120px; font-weight: 700; color: var(--accent); line-height: 1; }
+.pastille { display: inline-block; padding: 4px 14px; border-radius: 999px; font-size: 22px; font-weight: 600; color: #fff; background: var(--gris); }
+.pastille.vert { background: var(--vert); }
+.pastille.orange { background: var(--orange); color: #1B2A4A; }
+.pastille.rouge { background: var(--rouge); }
+.pastille.bleu { background: var(--accent); }
+.pastille.gris { background: var(--gris); }
+.page a.pastille { color: #fff; text-decoration: none; }
+.page a.pastille.orange { color: #1B2A4A; }
+.page a.pastille::after { content: " →"; }
+.fleche { align-self: center; font-size: 48px; line-height: 1; color: var(--accent); }
+.legende { display: flex; flex-wrap: wrap; gap: 24px; font-size: 22px; color: var(--texte-doux); }
+.image { max-width: 100%; max-height: 640px; object-fit: contain; border-radius: 8px; }
+.note { font-size: 24px; color: var(--texte-doux); border-left: 4px solid var(--accent2); padding-left: 16px; }
+
+/* Plan */
+.plan { position: fixed; inset: 0; background: var(--fond-ecran); overflow: auto; padding: 24px 32px; z-index: 10; }
+.plan[hidden] { display: none; }
+.plan-tete { display: flex; justify-content: space-between; align-items: center; }
+.plan-tete h2 { margin: 0; color: var(--titres); font-family: var(--police-titres), system-ui, sans-serif; }
+.plan-corps { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; margin-top: 16px; }
+.plan-section h3 { margin: 0 0 8px; font-size: 16px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.plan ul { list-style: none; margin: 0; padding-left: 0; }
+.plan ul ul { padding-left: 18px; border-left: 2px solid var(--trait); margin-left: 6px; }
+.plan a { display: block; padding: 4px 8px; border-radius: 6px; color: var(--titres); text-decoration: none; font-size: 15px; }
+.plan a:hover, .plan a:focus-visible { background: var(--carte); }
+.plan a.vue { color: var(--texte-doux); }
+.plan a[aria-current="page"] { outline: 2px solid var(--accent); }
+
+/* Téléphone : lecture verticale, sans mise à l'échelle */
+@media (max-width: 700px) {
+  body { overflow: auto; }
+  .scene { overflow: visible; }
+  .canevas { position: static; width: auto; height: auto; transform: none !important; }
+  .page { width: auto; height: auto; min-height: 0; padding: 20px 16px !important; font-size: 18px; gap: 16px !important; overflow-wrap: anywhere; }
+  /* Les diapos importées gardent des lignes, des marges et des largeurs pensées pour 1920 px : on les empile. */
+  .page div { grid-template-columns: 1fr !important; flex-direction: column !important; width: auto !important; max-width: 100% !important; min-width: 0 !important; padding: 12px 14px !important; gap: 10px !important; flex: none !important; }
+  /* Tableaux : sur téléphone, chaque ligne devient un bloc, les cellules l'une sous l'autre. */
+  .page table, .page tbody, .page tr { display: block !important; width: auto !important; }
+  .page tr { padding: 10px 0; border-bottom: 1px solid var(--trait); }
+  .page td, .page th { display: block !important; width: auto !important; padding: 2px 0 !important; border: none !important; }
+  .page tr:first-child:has(th) { display: none !important; }
+  .page img { width: 100% !important; height: auto !important; max-height: none !important; }
+  .page p, .page h1, .page h2, .page h3, .page li { letter-spacing: normal !important; line-height: 1.35 !important; }
+  .page .cartes, .page .colonnes { display: grid !important; }
+  /* Les tailles inline sont pensées pour 1920 px : sur téléphone, on les remplace. */
+  .page h1 { font-size: 34px !important; } .page h2 { font-size: 28px !important; } .page h3 { font-size: 22px !important; }
+  .page p, .page li, .page td, .page th, .page span, .page div { font-size: 18px !important; }
+  .actions [data-action="plein-ecran"] { display: none; }
+  .cartes, .colonnes { grid-template-columns: 1fr; }
+  .page .chiffre { font-size: 56px !important; }
+  .page [style] { position: static !important; width: auto !important; }
+  .aide { display: none; }
+  /* Le repère « Détail → » reste sur sa carte : la règle des styles inline la rendait statique. */
+  .page [data-vers] { position: relative !important; padding-bottom: 40px !important; }
+  .page [data-vers]::after { right: 12px; bottom: 8px; font-size: 16px; }
+  .page .fleche { transform: rotate(90deg); align-self: center; font-size: 32px !important; }
+  .barre { flex-wrap: wrap; align-items: flex-start; padding: 8px 12px; gap: 6px; }
+  .actions { order: 1; margin-left: auto; }
+  .ariane { flex: 1 1 100%; order: 2; font-size: 14px; }
+  .ariane .brins { font-size: 12px; }
+  .pied { position: sticky; bottom: 0; background: var(--fond-ecran); padding: 8px 16px; }
+  .pied .nav { width: 100%; justify-content: space-between; }
+  .pied .nav .bouton { padding: 8px 20px; font-size: 20px; }
+}

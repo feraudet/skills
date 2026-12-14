@@ -1,0 +1,37 @@
+STYLE: printed circuit board, deep green solder mask, copper traces, chips and solder pads.
+
+PAGE: a flat printed circuit board in deep green #0B3D2E seen straight from above, covered with
+thin copper traces #C98A3A running only horizontally, vertically or at 45 degrees, and small
+round solder pads. Keep the traces sparse behind the content so the text stays readable.
+
+TITLE: top left, one line, bold sans in white #F2F2F2, like silkscreen printing on the board.
+
+CARDS: each step is a black integrated circuit chip #151515 seen from above, a rectangle with
+small silver pins #BFC4C9 along its two long sides. On the chip, a simple line icon in white
+silkscreen, the label in white bold and the note in light grey #C8D1CC. Numbers are printed in
+white next to the top left pin, like a pin marking.
+
+ARROWS: thick copper traces #C98A3A with a small arrowhead, running between chips, each
+touching both chips.
+
+BOTTOM: a wide black connector strip with gold contact fingers #D4A93A along its lower edge,
+holding the summary in white bold.
+
+PALETTE: board green #0B3D2E, copper #C98A3A, chip black #151515, silver #BFC4C9, white #F2F2F2,
+gold #D4A93A. Nothing else.
+
+TYPE: a clean technical sans, white like silkscreen, perfectly legible.
+
+No photorealism, no 3D perspective, no glow, no neon, no smoke.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot,
+no hooded hacker, no skull.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes, no fake code, no fake
+IP addresses, no fake log lines. The only text on the image is the text listed above.

@@ -1,0 +1,36 @@
+STYLE: Swiss international typographic style, strict grid, grotesque sans, black and one signal red.
+
+PAGE: pure white #FFFFFF, with a strict invisible column grid: every element aligns on it.
+Generous white space. No texture, no gradient, no decoration.
+
+TITLE: top left, very large, bold grotesque sans in black #000000, tight letter
+spacing, set flush left on two lines at most.
+
+CARDS: flat rectangles with sharp corners and NO stroke. The steps alternate between solid
+black #000000 blocks with white text and light grey #EDEDED blocks with black text. Each block
+carries a very large number in the top left, and the label in bold grotesque below it. Icons,
+if any, are simple solid geometric shapes, never illustrations.
+
+ARROWS: short, thick, straight black #000000 bars with a solid square-cut triangular head, only
+horizontal, sitting in the gutter between two blocks and touching both. Nothing curved.
+
+ACCENT: signal red #E30613, used for ONE solid element only: the bottom summary block.
+Nothing else is red.
+
+BOTTOM: a full-width solid red #E30613 rectangle, sharp corners, holding the summary in bold
+white grotesque, flush left.
+
+PALETTE: white #FFFFFF, black #000000, light grey #EDEDED, signal red #E30613. Nothing else.
+
+TYPE: one grotesque sans family only, in bold and regular. Flush left, ragged right, never
+centred, never italic.
+
+No photorealism, no 3D, no shadows, no rounded corners, no hand-drawn lines, no illustrations,
+no people, no robot, no mascot.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

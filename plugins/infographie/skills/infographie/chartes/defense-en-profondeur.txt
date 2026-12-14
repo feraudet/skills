@@ -1,0 +1,34 @@
+STYLE: defence in depth, concentric fortified layers seen from above, deep navy and gold, flat heraldic shields.
+
+PAGE: deep navy #0E1A33 everywhere, with, in the background, very faint concentric rounded
+rectangles #15244A like the layered walls of a fortress seen from above.
+
+TITLE: top left, one line, bold serif in gold #D4A93A, with a thin gold rule under it.
+
+CARDS: each step is a flat heraldic shield shape outlined in gold #D4A93A and filled a slightly
+lighter navy #16284F, holding a simple line icon in gold, the label in off-white #F1EBDD bold
+and the note in muted beige #B8AE98. Numbers sit in a small gold circle at the top of each
+shield. The shields read like successive walls a threat has to cross.
+
+ARROWS: thin gold arrows with a small solid head, each touching both shields.
+
+BOTTOM: a full-width banner in gold #D4A93A holding the summary in deep navy bold serif.
+
+PALETTE: navy #0E1A33, wall navy #15244A, shield navy #16284F, gold #D4A93A, off-white #F1EBDD,
+beige #B8AE98. Nothing else.
+
+TYPE: a sturdy serif for the title and the banner, a clean sans for labels. Light on dark.
+
+No photorealism, no 3D, no castle illustration, no knights, no swords, no dragons.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot,
+no hooded hacker, no skull.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes, no fake code, no fake
+IP addresses, no fake log lines. The only text on the image is the text listed above.

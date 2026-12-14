@@ -1,0 +1,10 @@
+{
+  "name": "parallel",
+  "description": "Lists the current and upcoming tasks, works out their dependencies and starts all the independent streams in waves, one subagent and one worktree per stream.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/parallel/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["parallelism", "subagents", "worktree", "orchestration", "openspec", "productivity"]
+}

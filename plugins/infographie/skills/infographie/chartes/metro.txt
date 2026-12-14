@@ -1,0 +1,35 @@
+STYLE: transit map diagram, thick coloured metro lines, round station markers, white page.
+
+PAGE: white #FFFFFF everywhere, flat.
+
+TITLE: top left, one line, bold rounded sans in dark grey #222222.
+
+STEPS: each step is a STATION: a white circle with a thick dark grey #222222 outline sitting
+on a thick coloured metro line. The label and note sit next to the station, like station names
+on a transit map, never crossing the line. Numbers sit inside the station circles.
+
+CONNECTIONS: the links between steps are drawn as the metro line itself: one thick line in
+line green #00A651, running only horizontally, vertically or at 45 degrees, with rounded bends.
+If an arrow is asked for, it is a small arrowhead at the end of the line. A second line in
+orange #F7941D may run in parallel where the content suggests a branch.
+
+BOTTOM: a full-width rounded band in dark grey #222222 holding the summary in white bold sans,
+like a line information panel.
+
+PALETTE: white #FFFFFF, dark grey #222222, line green #00A651, orange #F7941D, light grey
+#E6E6E6 for secondary lines. Nothing else.
+
+TYPE: a clear rounded transit-signage sans, dark on white.
+
+No photorealism, no 3D, no trains, no city map, no streets, no river, no gradients.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

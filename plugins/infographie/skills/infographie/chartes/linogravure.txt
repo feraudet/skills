@@ -1,0 +1,32 @@
+STYLE: linocut print, bold carved lines, two inks, visible ink texture and carving marks.
+
+PAGE: warm off-white printing paper #F4EFE4 with a slight texture.
+
+TITLE: top left, one line, heavy carved-looking serif in black ink #1B1B1B.
+
+CARDS: each step is a rectangular carved block printed in black ink, with the carving marks
+of a linocut around a bold simplified illustration of the step. A second ink, deep red
+#B23A2B, fills one shape per block. Label and note sit BELOW each block, printed in black on
+the paper, in a clean legible serif, not carved.
+
+ARROWS: bold black carved arrows, each touching both blocks.
+
+BOTTOM: a full-width band printed in deep red #B23A2B, holding the summary in paper-coloured
+#F4EFE4 bold serif.
+
+PALETTE: paper #F4EFE4, black ink #1B1B1B, red ink #B23A2B. Nothing else.
+
+TYPE: a sturdy serif, perfectly legible. Only the illustrations look carved, never the text.
+
+No photorealism, no 3D, no gradients, no colour beyond the two inks.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

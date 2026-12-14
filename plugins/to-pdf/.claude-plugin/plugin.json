@@ -1,0 +1,10 @@
+{
+  "name": "to-pdf",
+  "description": "Converts a Markdown, HTML or text file to PDF in a chosen style (professional, technical, minimal, report) and keeps the preferences per file.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/to-pdf/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["pdf", "markdown", "pandoc", "chrome", "export", "documents"]
+}

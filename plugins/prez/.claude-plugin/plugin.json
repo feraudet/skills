@@ -1,0 +1,19 @@
+{
+  "name": "prez",
+  "description": "Prepares a short spoken presentation: slides generated as images, their speaker notes and an HTML workshop to review and project them.",
+  "version": "1.0.0",
+  "author": {
+    "name": "feraudet",
+    "url": "https://github.com/feraudet"
+  },
+  "homepage": "https://skills.feraudet.com/en/prez/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": [
+    "presentation",
+    "slides",
+    "notes",
+    "image-generation",
+    "infographic"
+  ]
+}

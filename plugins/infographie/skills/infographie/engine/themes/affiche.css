@@ -1,0 +1,190 @@
+/* Theme "affiche" : une manchette imprimee, des annotations a la main.
+ *
+ * Ce que les deux autres themes ne savent pas faire, et qui saute aux yeux sur une
+ * infographie de reseau social : OPPOSER DEUX ECRITURES. Une grasse condensee tres grande
+ * pour la manchette, une manuscrite fine pour ce qui commente. `notebook` ecrit tout de la
+ * meme main, ce qui donne un carnet ; ici on veut une affiche, et une affiche a toujours
+ * deux voix, l'imprimee et l'annotee.
+ *
+ * Deux couleurs et pas une de plus : un marine tres sombre pour le texte, un bleu vif pour
+ * ce qui souligne. Les accents pastel de `notebook` diluent l'attention ; ici l'accent est
+ * rare, donc il porte.
+ *
+ * Aucun script : les bords restent nets, c'est le propre d'un imprime. Le trait irregulier
+ * de `notebook` viendrait contredire la manchette.
+ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #ffffff;
+  color: #0f1e3d;
+  font-family: "Helvetica Neue", "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+.sheet {
+  width: var(--w);
+  padding: 56px 64px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+
+/* La manchette : condensee, capitales, serree, et tres grande. C'est elle qui fait
+   l'affiche, et la diviser par deux la ferait retomber en titre de document. */
+h1 {
+  font-family: "Haettenschweiler", "Impact", "Anton", "Arial Narrow", sans-serif;
+  font-size: 132px;
+  line-height: .88;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  text-align: center;
+  align-self: center;
+  max-width: 15ch;
+  /* Le trait sous la manchette est bleu et epais : c'est le seul endroit ou l'accent
+     occupe de la surface. */
+  border-bottom: 10px solid #1d4ed8;
+  padding-bottom: 10px;
+}
+
+/* Le bandeau : la phrase qu'on lit apres le titre, jamais un second titre. */
+.banner {
+  align-self: center;
+  font-size: 32px;
+  font-weight: 500;
+  color: #33415c;
+  text-align: center;
+}
+.banner b, .banner strong { color: #1d4ed8; }
+
+.columns { display: flex; gap: 32px; align-items: stretch; }
+.columns > * { flex: 1; }
+
+.panel {
+  border: 2px solid #d7dced;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  /* L'ombre portee : ce qui donne l'impression d'etiquettes posees sur la page plutot que
+     de cases dessinees dedans. C'est discret et c'est ce qui manque le plus a un rendu
+     purement filaire. */
+  box-shadow: 0 6px 18px -10px rgba(15, 30, 61, .35);
+}
+.panel-head {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 14px 22px;
+  border-bottom: 2px solid #d7dced;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #0f1e3d;
+}
+.panel-head .prop { height: 48px; width: auto; flex: none; }
+/* Les accents ne colorent qu'un filet a gauche, jamais tout le bandeau : sur fond blanc,
+   un aplat pastel ecrase le texte qu'il porte. */
+.panel-head.lavender { border-left: 8px solid #7c6bd8; }
+.panel-head.green    { border-left: 8px solid #2f9e6b; }
+.panel-head.amber    { border-left: 8px solid #d99a2b; }
+.panel-head.rose     { border-left: 8px solid #d8607a; }
+.panel-head.neutral  { border-left: 8px solid #8a97b5; }
+
+.panel-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 27px;
+  border: 2px solid #1d4ed8;
+  border-radius: 12px;
+  padding: 12px 20px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px -8px rgba(15, 30, 61, .4);
+}
+.card.dashed { border-style: dashed; border-color: #8a97b5; }
+.num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border: 2px solid #1d4ed8; border-radius: 8px;
+  font-size: 20px; font-weight: 700; flex: none; color: #1d4ed8;
+}
+.icon { margin-left: auto; font-size: 26px; }
+.chip .prop { height: 60px; width: auto; }
+
+.gate { display: flex; align-items: center; gap: 16px; margin: 2px 0; }
+.gate::before, .gate::after { content: ""; flex: 1; border-top: 2px dashed #8a97b5; }
+.gate span {
+  font-size: 22px; white-space: nowrap; text-transform: uppercase;
+  letter-spacing: .08em; color: #33415c;
+}
+
+/* Ce qu'on ne sait pas : la seule chose ecrite a la main dans un imprime, parce qu'une
+   incertitude est une note en marge, pas une donnee. */
+.inconnu {
+  display: flex; align-items: center; gap: 14px; margin: 2px 0; padding: 12px 18px;
+  border: 2px dashed #a8b2c8; border-radius: 12px;
+  font-family: "Bradley Hand", "Chalkboard SE", "Comic Sans MS", cursive;
+}
+.inconnu .marque {
+  flex: none; width: 38px; height: 38px; border: 2px solid #a8b2c8; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px; font-weight: 700; color: #6b7794;
+}
+.inconnu .label { font-size: 26px; color: #4a5673; }
+
+/* Les notes et les zones passent a la main : ce sont les annotations de l'affiche. */
+.note, .zone-label {
+  font-family: "Bradley Hand", "Chalkboard SE", "Comic Sans MS", cursive;
+  color: #1d4ed8;
+}
+.note { font-size: 27px; }
+.zone-label { font-size: 24px; opacity: .85; }
+
+.arrow { text-align: center; font-size: 28px; line-height: .9; color: #8a97b5; }
+
+.legend { display: flex; gap: 24px; font-size: 22px; align-items: center; flex-wrap: wrap; }
+.leg { display: inline-flex; align-items: center; gap: 8px; }
+.leg i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #0f1e3d; display: inline-block; }
+.leg.critical i { background: #d8607a; }
+.leg.warning  i { background: #d99a2b; }
+.leg.info     i { background: #1d4ed8; }
+
+.chips { display: flex; gap: 20px; flex-wrap: wrap; }
+.chip {
+  display: flex; align-items: center; gap: 10px; font-size: 24px;
+  border: 2px solid #d7dced; border-radius: 12px; padding: 10px 16px;
+  box-shadow: 0 4px 12px -8px rgba(15, 30, 61, .4);
+}
+.chip-icon { display: inline-flex; color: #1d4ed8; }
+.chip-icon svg { height: 34px; width: auto; }
+
+/* Le radial : un centre, des etiquettes autour, reliees en pointille. C'est la composition
+   d'une affiche de reseau social, celle qui dit un ENTOURAGE plutot qu'une suite. */
+.radial { position: relative; margin: 0 auto; }
+.ring { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+        border: 2px dashed #d7dced; border-radius: 50%; }
+.radial .centre {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  text-align: center; max-width: 260px;
+}
+.radial .centre .label { font-size: 30px; font-weight: 700; }
+.radial .centre .sub { font-size: 22px; color: #33415c; }
+.radial .centre .prop { height: 96px; width: auto; }
+.radial .node {
+  position: absolute; transform: translate(-50%, -50%);
+  display: flex; align-items: center; gap: 10px;
+  background: #ffffff; border: 2px solid #1d4ed8; border-radius: 12px;
+  padding: 10px 18px; font-size: 25px; white-space: nowrap;
+  box-shadow: 0 5px 14px -9px rgba(15, 30, 61, .45);
+}
+.radial .node.rose { border-color: #d8607a; }
+.radial .node.green { border-color: #2f9e6b; }
+.radial .ring-label {
+  position: absolute; transform: translate(-50%, -50%);
+  font-family: "Bradley Hand", "Chalkboard SE", "Comic Sans MS", cursive;
+  font-size: 24px; color: #1d4ed8; white-space: nowrap;
+}

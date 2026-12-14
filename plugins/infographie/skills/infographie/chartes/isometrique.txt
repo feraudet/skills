@@ -1,0 +1,33 @@
+STYLE: flat isometric illustration, light grey-blue page, small isometric objects on floating tiles, four clean colours.
+
+PAGE: very light grey-blue #F5F7FA everywhere. No gradient, no texture, no horizon.
+
+TITLE: top left, one line, bold geometric sans in dark navy #1B2A4A.
+
+CARDS: each step is a thick square isometric tile seen from above at 30 degrees, like a small
+platform, flat coloured in white #FFFFFF with its visible sides in light grey #D9DEE7. On each
+tile stands ONE small flat isometric object that illustrates the step (a server, a magnifier,
+a document, a shield...), coloured with the palette below. The label sits BELOW the tile, on
+the page, in dark navy, never on the object.
+
+ARROWS: thick flat arrows in blue #2F80ED, drawn along the isometric axes, lying on the ground
+plane between tiles. Every arrow starts at one tile and ends touching the next. No arrow
+crosses a tile or a label.
+
+BOTTOM: a wide flat rounded rectangle in dark navy #1B2A4A holding the summary in white bold
+sans.
+
+PALETTE: page #F5F7FA, navy #1B2A4A, blue #2F80ED, teal #27C3A8, orange #FF9F43 (small
+highlights only), white and light grey for tile faces. Nothing else.
+
+TYPE: a bold geometric sans, dark navy on the light page.
+
+No photorealism, no textures, no soft blur, no people, no robot, no mascot, no city, no
+trees, no clouds.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

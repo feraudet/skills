@@ -1,0 +1,36 @@
+STYLE: sober dark technical deck, charcoal page, off-white text, one restrained green accent.
+
+PAGE: flat charcoal #1C1C1E everywhere. No gradient, no vignette, no texture, no glow.
+
+TITLE: top left, one line, semibold sans in off-white #F2F2F7.
+
+CARDS: rounded rectangles filled slightly lighter charcoal #2C2C2E, no stroke, no shadow. Each
+holds a thin-stroke line icon in off-white #F2F2F7, a semibold label in #F2F2F7 and a note in
+light grey #AEAEB2. Numbers are small, in green #30D158.
+
+ARROWS: thin grey #636366 arrows with a small solid head. Every arrow starts on the edge of one
+card and ends touching the edge of another. No arrow crosses a card or a label.
+
+ACCENT: green #30D158, used ONLY for the numbers and a thin left bar on the bottom banner.
+Nothing else is green.
+
+BOTTOM: a full-width rounded rectangle in #2C2C2E with a thin green bar on its left edge,
+holding the summary in off-white.
+
+PALETTE: charcoal #1C1C1E, card #2C2C2E, off-white #F2F2F7, light grey #AEAEB2, grey #636366,
+green #30D158. Nothing else.
+
+TYPE: a modern system-style sans. Light text on dark, never dark text.
+
+No photorealism, no 3D, no neon, no gradients, no white background anywhere.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

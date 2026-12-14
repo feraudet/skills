@@ -1,0 +1,19 @@
+{
+  "name": "infographie",
+  "description": "Generates and edits infographics and slide decks through image generation (Azure MAI or OpenAI), a hybrid path with exact SVG text, or a YAML engine with no model.",
+  "version": "1.0.0",
+  "author": {
+    "name": "feraudet",
+    "url": "https://github.com/feraudet"
+  },
+  "homepage": "https://skills.feraudet.com/en/infographie/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": [
+    "infographic",
+    "image-generation",
+    "svg",
+    "slides",
+    "visual-identity"
+  ]
+}

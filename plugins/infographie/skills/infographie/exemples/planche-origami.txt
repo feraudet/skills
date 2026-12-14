@@ -1,0 +1,18 @@
+A sheet of TEN separate origami objects, arranged in a strict grid of FIVE columns and TWO rows, each object centred in its own cell with generous empty space around it, nothing touching the cell edges or another object. Fully transparent background.
+
+Row 1, left to right:
+  1. a paper folder folded from coral #FF7A59 paper, seen from the front, tab on the top left
+  2. the same folder folded from teal #1FA2A6 paper
+  3. the same folder folded from mustard #F2B134 paper
+  4. the same folder folded from indigo #4F5BD5 paper
+  5. the same folder folded from pale grey #C9CED6 paper, surrounded by a thin dark dashed outline
+Row 2, left to right:
+  6. a tall vertical origami ARROW pointing DOWN, folded from one strip of dark slate #243447 paper: a straight shaft folded lengthwise with a visible central crease, a single pointed head at the BOTTOM made of two folded flaps. Only one head.
+  7. a large question mark folded from dark slate #243447 paper, crisp facets
+  8. a sheet of white paper with its top right corner folded down, like a document
+  9. a small gear folded from light grey paper, crisp facets
+  10. a small pennant flag folded from dark slate #243447 paper, pointing right
+
+STYLE: origami, real folded paper with crisp facets, one side of every fold lighter and the other darker as light falls on it, a very soft shadow directly under each object. Same light direction for all ten objects, from the top left. No photorealistic table, no hands, no background of any kind.
+
+ABSOLUTELY NO TEXT: no letters, no words, no numbers, no labels, no captions, no watermark, no signature anywhere on the sheet. The objects carry no writing at all.

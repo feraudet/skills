@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; background: #0F1316; color: #A9B4C0; font-family: "IBM Plex Mono", Menlo, monospace; }
+  body { display: grid; place-items: center; overflow: hidden; }
+  img { max-width: 100vw; max-height: 100vh; width: auto; height: auto; display: block; }
+  .step { position: fixed; right: 14px; bottom: 10px; font-size: 12px; opacity: 0.35; }
+  .step.hidden { display: none; }
+</style>
+</head>
+<body>
+<img id="slide" alt="">
+<div class="step" id="step"></div>
+<script>
+(function () {
+  'use strict';
+  const FILES = __FILES_JSON__;
+  let i = 0;
+  const img = document.getElementById('slide');
+  const step = document.getElementById('step');
+  FILES.forEach((f) => { const p = new Image(); p.src = f; });
+  function show() {
+    img.src = FILES[i];
+    step.textContent = (i + 1) + ' / ' + FILES.length;
+    try { location.hash = String(i + 1); } catch (_) {}
+  }
+  const h = parseInt(location.hash.slice(1), 10);
+  if (h >= 1 && h <= FILES.length) i = h - 1;
+  show();
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'ArrowRight' || ev.key === 'PageDown' || ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); if (i < FILES.length - 1) { i++; show(); } }
+    else if (ev.key === 'ArrowLeft' || ev.key === 'PageUp' || ev.key === 'Backspace') { ev.preventDefault(); if (i > 0) { i--; show(); } }
+    else if (ev.key === 'Home') { i = 0; show(); }
+    else if (ev.key === 'End') { i = FILES.length - 1; show(); }
+    else if (ev.key === 'f' || ev.key === 'F') { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {}); }
+    else if (ev.key === 'n' || ev.key === 'N') { step.classList.toggle('hidden'); }
+  });
+  document.addEventListener('click', (ev) => { if (ev.clientX > window.innerWidth / 2) { if (i < FILES.length - 1) { i++; show(); } } else if (i > 0) { i--; show(); } });
+})();
+</script>
+</body>
+</html>

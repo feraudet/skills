@@ -1,0 +1,33 @@
+STYLE: soft watercolour illustration, grainy paper, pale washes, fine black ink lines, clean hand lettering.
+
+PAGE: cold-pressed white watercolour paper #FBFAF7 with a light visible grain. No stains, no
+paint splashes outside the shapes, no torn edges, no tape.
+
+TITLE: top centre, one line, clean hand lettering in dark ink #2B2B2B, with a soft watercolour
+wash stroke in sage #9DBF9E under it.
+
+CARDS: soft rounded shapes painted as pale watercolour washes, alternating sage #9DBF9E, dusty
+blue #8FB3D9 and warm sand #E8C99B, with gentle blooms and soft edges, and a fine black ink
+outline drawn slightly loosely over them. Each holds a small ink-and-wash icon and a label in
+clean dark ink handwriting. Numbers are written in ink inside a small wash circle.
+
+ARROWS: fine black ink arrows, gently curved, with a small open head. Every arrow starts on the
+edge of one shape and ends touching the edge of another. No arrow crosses a shape or a label.
+
+BOTTOM: a wide wash band in dusty blue holding the summary in dark ink handwriting.
+
+PALETTE: paper #FBFAF7, ink #2B2B2B, sage #9DBF9E, dusty blue #8FB3D9, warm sand #E8C99B.
+Nothing else.
+
+TYPE: neat, legible hand lettering in dark ink, never cursive, never in colour. Every label
+must be crisp even where it sits on a wash.
+
+No photorealism, no 3D, no digital gradients, no flowers, no leaves, no people, no robot, no
+mascot.
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent. Do not
+invent extra text, no lorem ipsum, no margin notes. The only text on the image is the text
+listed above.

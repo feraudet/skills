@@ -1,0 +1,10 @@
+{
+  "name": "anti-vibecode",
+  "description": "Finds and fixes the 43 signs of an AI-made website, with a pattern scanner and a visual review checklist.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/anti-vibecode/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["design", "web", "audit", "frontend", "accessibility", "tailwind"]
+}

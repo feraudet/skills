@@ -1,0 +1,10 @@
+{
+  "name": "serena",
+  "description": "Three skills for Serena: installation diagnosis, first pass on a project and memory maintenance.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/serena/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["serena", "mcp", "lsp", "memories", "diagnostics", "code"]
+}

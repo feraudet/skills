@@ -1,0 +1,70 @@
+/* Theme "blueprint" : plan technique, trait fin, fond bleu, monospace.
+   Meme YAML que le theme notebook. Rien du contenu ne change, seul le CSS. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0E3A5C; color: #DCEBF7;
+       font-family: "IBM Plex Mono", "SF Mono", Menlo, monospace;
+       background-image: linear-gradient(#ffffff10 1px, transparent 1px),
+                         linear-gradient(90deg, #ffffff10 1px, transparent 1px);
+       background-size: 32px 32px; }
+.sheet { width: var(--w); padding: 40px 44px; display: flex; flex-direction: column; gap: 24px; }
+
+h1 { font-size: 44px; font-weight: 400; letter-spacing: 6px; text-transform: uppercase;
+     align-self: center; padding-bottom: 10px; border-bottom: 1px solid #7FB4D8; }
+
+.columns { display: flex; gap: 28px; align-items: stretch; }
+.columns > * { flex: 1; }
+
+.panel { border: 1px solid #7FB4D8; display: flex; flex-direction: column; background: #0E3A5Ccc; }
+.panel-head { font-size: 22px; letter-spacing: 3px; text-transform: uppercase;
+              padding: 10px 18px; border-bottom: 1px solid #7FB4D8; color: #0E3A5C; }
+.panel-head.lavender { background: #B9C7E8; }
+.panel-head.green    { background: #A8CFA0; }
+.panel-head.amber    { background: #E8C36A; }
+.panel-head.rose     { background: #E0AFAF; }
+.panel-head.neutral  { background: #9FB6C6; }
+.panel-body { padding: 18px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+
+.card { display: flex; align-items: center; gap: 14px; font-size: 22px;
+        border: 1px solid #7FB4D8; padding: 10px 16px; }
+.card.dashed { border-style: dashed; }
+.num { width: 30px; height: 30px; border: 1px solid #7FB4D8; display: inline-flex;
+       align-items: center; justify-content: center; font-size: 16px; flex: none; }
+.icon { margin-left: auto; font-size: 20px; filter: grayscale(1) brightness(2); }
+
+.gate { display: flex; align-items: center; gap: 14px; margin: 2px 0; }
+.gate::before, .gate::after { content: ""; flex: 1; border-top: 1px dashed #7FB4D8; }
+.gate span { font-size: 18px; letter-spacing: 3px; text-transform: uppercase; white-space: nowrap; }
+
+/* Ce qu'on ne sait pas. Sur un plan technique, une lacune se marque comme une cote
+   manquante : encadree, interrompue, et jamais confondue avec un composant. */
+.inconnu { display: flex; align-items: center; gap: 12px; margin: 4px 0; padding: 12px 16px;
+           border: 2px dashed rgba(255,255,255,.45); }
+.inconnu .marque { flex: none; width: 34px; height: 34px; border: 2px solid rgba(255,255,255,.45);
+                   display: flex; align-items: center; justify-content: center;
+                   font-size: 24px; opacity: .8; }
+.inconnu .label { font-size: 24px; opacity: .8; }
+
+.zone-label { font-size: 16px; letter-spacing: 3px; text-transform: uppercase; color: #7FB4D8; }
+.note { font-size: 18px; color: #7FB4D8; }
+.arrow { text-align: center; font-size: 22px; color: #7FB4D8; line-height: .9; }
+
+.legend { display: flex; gap: 22px; font-size: 17px; align-items: center; flex-wrap: wrap; letter-spacing: 2px; }
+.leg { display: inline-flex; align-items: center; gap: 8px; }
+.leg i { width: 12px; height: 12px; border: 1px solid #DCEBF7; display: inline-block; }
+.leg.critical i { background: #E4695C; }
+.leg.warning  i { background: #E8C36A; }
+.leg.info     i { background: #7FB4D8; }
+
+.chips { display: flex; gap: 18px; }
+.chip { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 10px;
+        border: 1px solid #7FB4D8; padding: 14px 6px; }
+.chip-icon { width: 34px; height: 34px; border: 1px solid #DCEBF7; }
+.chip-icon.terraform  { background: #7B42BC; }
+.chip-icon.python     { background: linear-gradient(135deg,#3572A5 50%,#FFD43B 50%); }
+.chip-icon.typescript { background: #3178C6; }
+.chip-icon.java       { background: #E76F00; }
+.chip-icon.csharp     { background: #68217A; }
+.chip-label { font-size: 17px; letter-spacing: 2px; }
+
+.banner { align-self: center; border: 1px solid #E8C36A; color: #E8C36A;
+          padding: 12px 40px; font-size: 26px; letter-spacing: 4px; text-transform: uppercase; }

@@ -1,0 +1,34 @@
+STYLE: 16-bit retro video game pixel art, visible pixels, limited palette, dark blue background.
+
+PAGE: flat dark blue #1B1E3C everywhere.
+
+TITLE: top left, one line, in a crisp, large pixel font in yellow #FFD447, with a one-pixel
+dark shadow. Accented letters must be drawn correctly.
+
+CARDS: each step is a pixel-art dialog window with a double pixel border in white #F4F4F4 and
+a fill of #2E3470, holding a small pixel-art object sprite that illustrates the step, the label
+in white pixel font and the note in light cyan #8BE9FD pixel font. Numbers are in yellow.
+
+ARROWS: chunky pixel arrows in yellow #FFD447, each touching both windows.
+
+BOTTOM: a wide pixel dialog window with a red #FF5D5D border, holding the summary in white
+pixel font.
+
+PALETTE: dark blue #1B1E3C, window #2E3470, white #F4F4F4, yellow #FFD447, cyan #8BE9FD, red
+#FF5D5D. Nothing else.
+
+TYPE: a crisp, readable pixel font, large enough that every accented letter is clear.
+
+No smooth vector shapes, no gradients, no anti-aliasing, no game HUD, no score, no lives, no
+hearts.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

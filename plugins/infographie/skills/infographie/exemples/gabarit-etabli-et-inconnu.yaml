@@ -1,0 +1,31 @@
+# Gabarit : ce qui tient d'un cote, ce qu'on ne sait pas de l'autre.
+#
+# La forme la plus utile quand on cadre un chantier : elle oblige a nommer les inconnues
+# au lieu de les laisser dans le flou d'un paragraphe. Le bloc `inconnu` est fait pour ca,
+# et c'est la seule construction du moteur qui dit une absence.
+#
+#   python3 engine/render.py exemples/gabarit-etabli-et-inconnu.yaml --theme notebook --out sortie.png
+#
+title: Le poste de salle
+width: 1200
+banner: Ce qui tient, et ce qui reste a mesurer
+
+blocks:
+  - type: columns
+    of:
+      - type: panel
+        title: Ce qui est etabli
+        accent: green
+        items:
+          - {card: Le poste joue une salle, n: 1}
+          - {card: La latence est compensee, n: 2, arrow: true}
+          - gate: si le wifi tombe
+          - {card: La visite continue, n: 3, arrow: true}
+      - type: panel
+        title: Ce qu on ne sait pas
+        accent: lavender
+        items:
+          - inconnu: Latence reelle de l enceinte
+          - inconnu: Cadence DMX sur un Pi 5
+          - inconnu: Bruit du ventilateur en salle
+          - note: Trois mesures qu aucune conception ne remplace.

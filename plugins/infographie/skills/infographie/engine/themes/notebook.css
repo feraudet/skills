@@ -1,0 +1,136 @@
+/* Theme "notebook" : le trait dessine a la main, en CSS pur.
+   Aucune image, aucun appel modele, donc gratuit, instantane et deterministe. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #FDF6E3; font-family: "Bradley Hand", "Chalkboard SE", "Comic Sans MS", cursive; color: #2f2b26; }
+.sheet { width: var(--w); padding: 34px 40px; display: flex; flex-direction: column; gap: 22px; }
+
+h1 { font-size: 62px; text-align: center; letter-spacing: .5px; padding-bottom: 6px;
+     border-bottom: 5px solid #2f2b26; align-self: center; }
+
+.columns { display: flex; gap: 26px; align-items: stretch; }
+.columns > * { flex: 1; }
+
+.panel { border: 4px solid #2f2b26; border-radius: 22px; overflow: hidden;
+         display: flex; flex-direction: column; background: #FFFCF2; }
+.panel-head { font-size: 34px; padding: 10px 20px; border-bottom: 4px solid #2f2b26;
+              display: flex; align-items: center; gap: 14px; }
+/* Un composant de planche dans le bandeau: hauteur fixe pour que quatre panneaux
+   alignent leurs titres, quelle que soit la forme decoupee. */
+.panel-head .prop { height: 56px; width: auto; flex: none; }
+.chip .prop { height: 64px; width: auto; }
+.panel-head.lavender { background: #DCD3EC; }
+.panel-head.green    { background: #CBDDC0; }
+.panel-head.amber    { background: #F6D591; }
+.panel-head.rose     { background: #EED2D2; }
+.panel-head.neutral  { background: #E7E2D6; }
+.panel-body { padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+
+.card { display: flex; align-items: center; gap: 12px; font-size: 30px;
+        border: 3px solid #2f2b26; border-radius: 999px; padding: 8px 20px; background: #FFFDF7; }
+.card.dashed { border-style: dashed; }
+.num { display: inline-flex; align-items: center; justify-content: center;
+       width: 38px; height: 38px; border: 3px solid #2f2b26; border-radius: 50%; font-size: 24px; flex: none; }
+.icon { margin-left: auto; font-size: 26px; }
+
+/* La porte : une ligne pointillee qui porte son mot. Le seul dispositif conditionnel qui
+   ait fonctionne du premier coup en generation, repris ici a l'identique. */
+.gate { display: flex; align-items: center; gap: 14px; margin: 4px 0; }
+.gate::before, .gate::after { content: ""; flex: 1; border-top: 3px dashed #2f2b26; }
+.gate span { font-size: 26px; white-space: nowrap; }
+
+/* Ce qu'on ne sait pas : trait interrompu et point d'interrogation cercle.
+   Volontairement moins appuye qu'une carte : c'est une lacune, pas une etape. */
+.inconnu { display: flex; align-items: center; gap: 14px; margin: 4px 0; padding: 14px 18px;
+           border: 3px dashed #8a8178; border-radius: 10px; opacity: .9; }
+.inconnu .marque { flex: none; width: 40px; height: 40px; border: 3px solid #8a8178;
+                   border-radius: 50%; display: flex; align-items: center; justify-content: center;
+                   font-size: 28px; font-weight: 700; color: #8a8178; }
+.inconnu .label { font-size: 26px; color: #5c554d; }
+
+.zone-label { font-size: 24px; opacity: .75; }
+.note { font-size: 26px; opacity: .8; }
+.arrow { text-align: center; font-size: 30px; line-height: .9; }
+
+.legend { display: flex; gap: 20px; font-size: 24px; align-items: center; flex-wrap: wrap; }
+.leg { display: inline-flex; align-items: center; gap: 8px; }
+.leg i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #2f2b26; display: inline-block; }
+.leg.critical i { background: #E4695C; }
+.leg.warning  i { background: #F2C14E; }
+.leg.info     i { background: #7FA8CC; }
+
+.chips { display: flex; gap: 16px; justify-content: space-between; }
+.chip { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px;
+        border: 3px solid #2f2b26; border-radius: 16px; padding: 12px 6px; background: #FFFDF7; }
+.chip-icon { width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; }
+.chip-icon svg { width: 100%; height: 100%; }
+/* La FORME vient du vrai logo (simple-icons, monochrome), la couleur de la marque est
+   posee ici. Un carre de couleur ne trompe personne. */
+.chip-icon.terraform  { color: #7B42BC; }
+.chip-icon.python     { color: #3572A5; }
+.chip-icon.typescript { color: #3178C6; }
+.chip-icon.openjdk    { color: #E76F00; }
+.chip-icon.csharp     { color: #68217A; }
+.chip-label { font-size: 24px; }
+
+.banner { align-self: center; background: #F6D591; border: 4px solid #2f2b26; border-radius: 999px;
+          padding: 12px 46px; font-size: 38px; }
+
+/* --- Disposition radiale : un centre, des anneaux de noeuds autour --- */
+.radial { position: relative; align-self: center; }
+/* Les anneaux sont des reperes vides: c'est le script du theme qui les trace au trait
+   croque. Sans script, ils restent invisibles plutot que de dessiner un cercle parfait
+   qui jurerait avec le reste. */
+.ring { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+/* Les tailles viennent du YAML, posees en style inline par le moteur. */
+
+.centre { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+          display: flex; flex-direction: column; align-items: center; gap: 2px;
+          text-align: center; width: 230px; }
+.centre .prop { height: 92px; width: auto; }
+.centre-label { font-size: 32px; }
+.centre-sub { font-size: 19px; opacity: .75; }
+
+.node { position: absolute; transform: translate(-50%, -50%);
+        display: flex; flex-direction: column; align-items: center; gap: 6px;
+        background: #FFFDF7; border: 3px solid #2f2b26; border-radius: 999px;
+        padding: 10px 22px; font-size: 26px; white-space: nowrap; text-align: center; }
+.node .prop { height: 56px; width: auto; }
+.node.green    { background: #CBDDC0; }
+.node.rose     { background: #EED2D2; }
+.node.amber    { background: #F6D591; }
+.node.lavender { background: #DCD3EC; }
+
+/* Le libelle d'un anneau: il dit ce que l'anneau garde. Sans lui, trois cercles
+   concentriques ne se distinguent pas. */
+.ring-label { position: absolute; transform: translate(-50%, -50%);
+              font-size: 21px; opacity: .8; background: #FDF6E3;
+              padding: 2px 10px; white-space: nowrap; }
+
+/* Les fleches d'un anneau oriente. Posees SOUS les pastilles (z-index) parce qu'un arc
+   raccourci reste plus long que le vide entre deux noeuds des que le texte s'allonge. */
+.radial-arrows { position: absolute; left: 0; top: 0; z-index: 0; }
+.radial-arrows path { fill: none; stroke: #2f2b26; stroke-width: 3.5; stroke-linecap: round; }
+.radial-arrows marker path { fill: #2f2b26; stroke: none; }
+.radial .node, .radial .centre, .radial .ring-label { z-index: 1; }
+
+/* Les trois places d'une image generee, dans un rendu du moteur. Elles existent pour que
+   les deux voies se completent au lieu de se remplacer: la generation fournit le dessin,
+   le moteur garde le texte exact et la mise en page calculee. */
+
+/* Une illustration A COTE du texte. Largeur bornee en pourcentage et non en pixels: le
+   panneau ne connait pas sa largeur, elle depend du nombre de colonnes qui l'entourent. */
+.panel-avec-illus { display: flex; align-items: center; gap: 18px; }
+.panel-avec-illus .panel-body { flex: 1 1 auto; min-width: 0; }
+.illus { flex: 0 0 auto; width: 22%; max-width: 260px; height: auto; }
+
+/* Un filigrane. `pointer-events: none` et une opacite basse: le texte passe devant, et
+   c'est le seul reglage qui compte. */
+.panel { position: relative; }
+.fond { position: absolute; inset: 0; width: 100%; height: 100%;
+        object-fit: cover; opacity: .10; pointer-events: none; z-index: 0; }
+.panel-head, .panel-body, .panel-avec-illus { position: relative; z-index: 1; }
+
+/* Une bande pleine largeur, sans cadre: elle respire entre deux panneaux, elle n'est pas
+   un panneau de plus. */
+.bande-hote { display: flex; justify-content: center; overflow: hidden; }
+.bande { width: 100%; height: auto; object-fit: contain; }

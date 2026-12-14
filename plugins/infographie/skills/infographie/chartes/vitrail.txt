@@ -1,0 +1,35 @@
+STYLE: stained glass window, jewel-tone glass pieces outlined by thick black lead lines, light shining through.
+
+PAGE: the whole image is a stained glass panel: jewel-tone glass pieces separated by thick
+black #1A1A1A lead lines, with light shining through and subtle glass texture. The background
+glass around the content is in deep blue #1F3C88 and violet #5B2A86 pieces.
+
+TITLE: top, one line, in a large pale glass banner piece #F5E6B8 with black lettering, framed
+by lead lines. The text is painted clearly on the glass, fully legible.
+
+CARDS: each step is a larger pale glass medallion #F5E6B8, framed by thick lead, holding a
+simple icon made of coloured glass pieces (ruby #B8242A, emerald #1E8C5A, amber #E3A018) and
+the label and note painted in black on the pale glass. Numbers are painted in a small ruby
+glass circle.
+
+ARROWS: arrows formed by amber glass pieces with lead outlines, each touching both medallions.
+
+BOTTOM: a long pale glass banner holding the summary painted in black.
+
+PALETTE: lead black #1A1A1A, blue #1F3C88, violet #5B2A86, pale glass #F5E6B8, ruby #B8242A,
+emerald #1E8C5A, amber #E3A018. Nothing else.
+
+TYPE: a clear serif painted in black on pale glass only, never on dark glass.
+
+No religious figures, no saints, no church, no window frame, no photorealism.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

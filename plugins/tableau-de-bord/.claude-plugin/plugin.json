@@ -1,0 +1,10 @@
+{
+  "name": "tableau-de-bord",
+  "description": "Dashboard of a repo published as private claude.ai Artifacts (spec progress, documents, activity feed), with optional client and live views, updated on demand by /tdb.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/tableau-de-bord/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["dashboard", "artifacts", "specs", "openspec", "project tracking", "claude.ai"]
+}

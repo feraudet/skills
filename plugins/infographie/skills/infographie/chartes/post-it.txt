@@ -1,0 +1,34 @@
+STYLE: sticky notes on a whiteboard, square coloured notes written with a black felt pen.
+
+PAGE: a clean white whiteboard #F8F9FA, flat, with faint marker ghosting. No frame, no tray,
+no markers, no hands.
+
+TITLE: top left, one line, written with a thick dark blue #1E3A8A whiteboard marker, neat.
+
+CARDS: each step is a square sticky note, slightly rotated by one or two degrees, with a soft
+shadow at its lower edge, in yellow #FFE66D, pink #FF8FAB, blue #8ECAE6 or green #B5E48C. The
+label and note are handwritten on it with a black #111111 felt pen, neat and fully legible.
+Numbers are written in a hand-drawn circle at the top left of the note.
+
+ARROWS: hand-drawn arrows in dark blue marker, each starting at one note and touching the next.
+
+BOTTOM: a long strip made of a row of yellow sticky notes side by side, or a single wide note,
+holding the summary in black felt pen.
+
+PALETTE: white board #F8F9FA, yellow #FFE66D, pink #FF8FAB, blue #8ECAE6, green #B5E48C, black
+#111111, marker blue #1E3A8A. Nothing else.
+
+TYPE: neat, legible felt-pen handwriting, never cursive.
+
+No photorealism, no room, no pins, no tape, no doodles beyond those asked for.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

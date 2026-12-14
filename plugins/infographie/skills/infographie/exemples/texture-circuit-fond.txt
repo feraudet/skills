@@ -1,0 +1,3 @@
+A flat, straight-on, top-down photograph of a bare printed circuit board that fills the ENTIRE frame edge to edge. Deep green solder mask #0B3D2E with a subtle satin sheen. A dense network of thin copper traces #C98A3A running horizontally, vertically and at 45 degree bends, many parallel traces in bundles, with round plated vias, small rectangular solder pads and a few rows of tiny pads, like a real motherboard. The traces are spread evenly over the whole board.
+NO chips, NO integrated circuits, NO components, NO connectors, NO capacitors, NO resistors: only traces, vias and pads.
+ABSOLUTELY NO TEXT: no letters, no numbers, no silkscreen labels, no logo, no watermark.

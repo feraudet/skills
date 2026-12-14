@@ -1,0 +1,10 @@
+{
+  "name": "ux-humain",
+  "description": "Walks through a mobile app screen by screen as three constrained personas, records each friction point with its evidence and proposes ranked fixes.",
+  "version": "1.0.0",
+  "author": { "name": "feraudet", "url": "https://github.com/feraudet" },
+  "homepage": "https://skills.feraudet.com/en/ux-humain/",
+  "repository": "https://github.com/feraudet/skills",
+  "license": "MIT",
+  "keywords": ["ux", "mobile", "personas", "accessibility", "flutter", "review"]
+}

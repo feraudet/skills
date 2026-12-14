@@ -1,0 +1,35 @@
+STYLE: engineer's graph-paper notebook, graphite pencil sketch, hand annotations and dimension lines.
+
+PAGE: a flat sheet of pale graph paper #FAFAF5 with a fine light blue #C9DDF0 square grid.
+No spiral binding, no notebook edge, no desk.
+
+TITLE: top left, one line, neat block handwriting in dark graphite #2F2F2F, underlined twice.
+
+CARDS: each step is a box drawn freehand in graphite pencil, slightly imperfect, with light
+pencil hatching in one corner, holding a small pencil sketch of an object and the label in neat
+graphite block handwriting. Numbers sit in a hand-drawn circle.
+
+ARROWS: graphite pencil arrows drawn freehand, each starting on the edge of one box and
+touching the next.
+
+ACCENT: a red pencil #C0392B, used ONLY to circle one key word and for the outline of the
+bottom box.
+
+BOTTOM: a wide box outlined in red pencil, holding the summary in graphite handwriting.
+
+PALETTE: paper #FAFAF5, grid #C9DDF0, graphite #2F2F2F, red pencil #C0392B. Nothing else.
+
+TYPE: neat engineer's block handwriting, legible, never cursive.
+
+No photorealism, no 3D, no pencil or ruler shown, no eraser marks, no coffee stains.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes. The only text on the
+image is the text listed above.

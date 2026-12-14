@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITRE__</title>
+<style>
+__CSS_COMMUN__
+__CSS_MARKDOWN__
+</style>
+<!-- Rendu des fichiers OpenSpec : versions figées, empreintes SRI de cdnjs. Sans eux, le texte brut s'affiche. -->
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/marked/18.1.0/lib/marked.umd.min.js" integrity="sha512-vyMZJAex6630R9bwuWSFTqe36izDPqqG2Poyh/bSPvgUSQiMhsVrwXtbYGpg4TSFfWJvXKuQ3cddFwv+hA7Psw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.4.16/purify.min.js" integrity="sha512-flQmhkXNRQ3iUfvtdCobtpMjCb6kE+zLnTiAulAQJ3WykVfy84JvCMOo6vhwWXHTXjR25h9Zj+LyGFRWKjRoag==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+<div class="wrap" id="app"><p class="muted">Chargement du tableau de bord…</p></div>
+
+<script id="donnees" type="application/json">__DONNEES__</script>
+<script>
+(function () {
+  const D = JSON.parse(document.getElementById('donnees').textContent);
+__JS_COMMUN__
+  const B = D.en_bref, R = D.reperes;
+  const lien = (url, txt) => urlSure(url) ? `<a href="${esc(urlSure(url))}" target="_blank" rel="noopener">${esc(txt)}</a>` : esc(txt);
+
+  // Liens vers le repo, quand il est sur une forge connue.
+  const FORGE = R.url_repo && /^https:\/\/(github\.com|gitlab\.com)\//.test(R.url_repo) ? R.url_repo : null;
+  const fichier = chemin => FORGE && B.branche !== '(aucune)' ? `${FORGE}/blob/${encodeURIComponent(B.branche)}/${chemin.split('/').map(encodeURIComponent).join('/')}` : null;
+  const pr = n => FORGE ? `${FORGE}/pull/${n}` : null;
+  const brut = chemin => FORGE && B.branche !== '(aucune)' ? `${FORGE}/raw/${encodeURIComponent(B.branche)}/${chemin.split('/').map(encodeURIComponent).join('/')}` : null;
+  const NOM_FORGE = FORGE && FORGE.startsWith('https://gitlab.com/') ? 'voir sur GitLab' : 'voir sur GitHub';
+__JS_MARKDOWN__
+
+  // Fichiers OpenSpec rendus dans la page : les liens spec, design, plan et tâches d'un change y mènent.
+  const MD = D.markdown || [];
+  const INDEX_MD = new Map(MD.map((f, i) => [f.chemin, i]));
+  const lienMd = (chemin, txt) => INDEX_MD.has(chemin) ? `<a href="#md-${INDEX_MD.get(chemin)}" data-md="${INDEX_MD.get(chemin)}">${esc(txt)}</a>` : lien(fichier(chemin), txt);
+  let numero = 0;
+  const num = () => String(++numero).padStart(2, '0');
+
+  // ---------- Bandeau ----------
+  const head = `
+  <header class="head">
+    <div><div class="label">Tableau de bord</div><h1>${esc(B.projet)}</h1></div>
+    <div class="stamp">Généré le <span class="mono">${esc(R.genere)}</span><br>branche <span class="mono">${esc(B.branche)}</span></div>
+  </header>`;
+  // Une section vide (corps null) ou écartée par `sections` du yaml n'est ni dans la page ni dans le sommaire.
+  const TOC = { bref: 'En bref', specs: 'Avancement', openspec: 'OpenSpec', fait: 'Ce qui a été fait', documents: 'Documents', cours: 'En cours', avenir: 'À venir', points: 'Points ouverts', reperes: 'Repères' };
+  const posees = [];
+  const poser = (id, titre, corps) => {
+    if (corps == null || (D.sections && !D.sections.includes(id))) return;
+    add(id, num(), titre, corps);
+    posees.push([id, TOC[id] || titre]);
+  };
+
+  // ---------- 01 En bref ----------
+  const dc = B.dernier_commit;
+  poser('bref', 'En bref',`<div class="kpis">
+    <div class="kpi focus"><span class="label">Specs livrées</span><span class="v">${B.livrees} / ${B.nb_specs}</span><span class="s">${D.specs.filter(s => s.etat === 'en cours').length} en cours${B.archivees ? `, ${B.archivees} archivée(s)` : ''}</span></div>
+    <div class="kpi"><span class="label">PR ouvertes</span><span class="v">${B.prs_ouvertes}</span><span class="s">${D.fil.filter(a => a.source === 'pr').length} mergées dans le fil</span></div>
+    <div class="kpi"><span class="label">Dernier commit</span><span class="v">${dc ? dfr(dc.date) : '-'}</span><span class="s">${dc ? esc(dc.sujet) : 'aucun commit'}</span></div>
+    <div class="kpi"><span class="label">Branche</span><span class="v">${esc(B.branche)}</span><span class="s">${D.en_cours.worktrees.length} autre(s) worktree(s)</span></div>
+  </div>`);
+
+  // ---------- Listes (clé listes du yaml, fichier JSON écrit par le projet) ----------
+  // Une ligne par élément, groupée par `groupe` dans l'ordre du fichier. Tout passe par esc().
+  const elementListe = e => `<li><span>${lien(e.lien, e.titre)}${e.meta ? `<br><span class="muted" style="font-size:13px">${esc(e.meta)}</span>` : ''}</span><span class="meta">${e.etat ? chip('mute', e.etat) : ''}</span></li>`;
+  for (const L of D.listes || []) {
+    const groupes = [...new Set(L.elements.map(e => e.groupe || ''))];
+    poser(L.id, L.titre, !L.elements.length ? null :
+      `${L.genere ? `<p class="muted">Mis à jour le <span class="mono">${esc(L.genere)}</span>, ${L.elements.length} élément(s).</p>` : ''}
+      ${groupes.map(g => `<div class="famille">${g ? `<h3>${esc(g)} <span class="mono">${L.elements.filter(e => (e.groupe || '') === g).length}</span></h3>` : ''}<ul class="lignes">${L.elements.filter(e => (e.groupe || '') === g).map(elementListe).join('')}</ul></div>`).join('')}`);
+  }
+
+  // ---------- 02 Avancement par spécification ----------
+  // Suivi OpenSpec : une barre par groupe de tasks.md, validité et capacités. Tout passe par esc().
+  const VALIDITE = { ok: ['ok', 'valide'], ko: ['crit', 'invalide'], 'non vérifié': ['mute', 'non vérifié'] };
+  // Deux lignes étiquetées : « Spec » (trois étapes de maturité) et « Code » (barre : vérifié, codé à vérifier, à faire).
+  const CB = (ok, txt) => `<span class="cb ${ok ? 'on' : 'off'}" role="checkbox" aria-checked="${ok ? 'true' : 'false'}">${esc(txt)}</span>`;
+  // Sans marqueur <!-- maturite: ... -->, le dire : trois cases grises laissaient croire que rien n'était fait.
+  const ligneSpec = m => `<div class="lg"><span class="k">Spec</span><span class="v">${m ? CB(m.specifie, 'spécifiée') + CB(m.planifie, 'planifiée') + CB(m.relu, m.relu && m.date ? 'relue le ' + dfr(m.date) : 'relue') : '<span class="muted">maturité non renseignée</span>'}</span></div>`;
+  // Les quatre nombres qui font la somme : « 43 tâches : 39 vérifiées · 2 codées, à vérifier · 2 à faire ».
+  const texteCode = (f, c, tot) => `${tot} tâches : ${f} vérifiées` + (c ? ` · ${c} codées, à vérifier` : '') + (tot - f - c > 0 ? ` · ${tot - f - c} à faire` : '');
+  const barre = (f, c, tot, titre) => `<div class="bar" role="img" aria-label="${esc(titre)} : ${texteCode(f, c, tot)}"><span style="width:${100 * f / tot}%"></span>${c ? `<span class="code" style="width:${100 * c / tot}%"></span>` : ''}</div>`;
+  const ligneCode = (f, c, tot, titre) => `<div class="lg"><span class="k">Code</span><span class="v">${barre(f, c, tot, titre)}<span class="n">${texteCode(f, c, tot)}</span></span></div>`;
+  const suiviOpenSpec = s => {
+    const g = s.groupes || [], c = s.capacites || [], v = s.validite;
+    if (s.etat === 'archivée' || (!g.length && !c.length && !v)) return '';
+    const groupes = g.map(x => `<div class="grp"><span class="gt">${esc(x.titre)}</span>${ligneSpec(x.maturite)}${ligneCode(x.faites, x.code || 0, x.nb, x.titre)}</div>`).join('');
+    const valide = v ? chip(...VALIDITE[v.etat] || ['mute', v.etat]) + (v.erreur ? `<span class="muted mono">${esc(v.erreur)}</span>` : '') : '';
+    const caps = c.length ? `<span class="muted">${c.length} capacité(s)</span>${c.map(x => `<span class="cap mono">${esc(x.nom)} <span class="muted">${x.requirements} exigence(s), ${x.scenarios} scénario(s)</span></span>`).join('')}` : '';
+    return `<div class="suivi">${groupes}${(valide || caps) ? `<div class="caps">${valide}${caps}</div>` : ''}</div>`;
+  };
+  const specLigne = s => {
+    // Fichier rendu dans la section « Spec OpenSpec » : le lien y mène ; sinon, vers la forge.
+    const liens = [lienMd(s.fichier, 'spec')];
+    if (s.design) liens.push(lienMd(s.design, 'design'));
+    if (s.plan) liens.push(lienMd(s.plan, 'plan'));
+    if (s.suivi) liens.push(lienMd(s.suivi, 'tâches'));
+    if (s.pr) liens.push(lien(pr(s.pr), 'PR #' + s.pr));
+    const os = s.fichier.startsWith('openspec/'), archive = s.etat === 'archivée';
+    const mesure = archive ? `<div class="lg"><span class="k">Spec</span><span class="v"><span class="n">spec archivée (${s.date ? dfr(s.date) : 'date inconnue'}) · ${esc(s.nom)}</span></span></div>`
+      : os ? `${ligneSpec(s.maturite)}${s.nb ? ligneCode(s.faites, s.code || 0, s.nb, s.titre) : ''}`
+      : `<span class="n">${s.nb ? `${s.faites}/${s.nb}` : `${pct(s)} %`}</span><div class="bar" role="img" aria-label="${pct(s)} %"><span style="width:${pct(s)}%"></span></div>`;
+    return `<div class="spec"><span class="t">${esc(s.titre)}</span>${chip(ETAT[s.etat] || 'mute', s.etat)}
+      ${mesure}
+      <div class="liens">${s.date ? `<span class="mono">${dfr(s.date)}</span>` : ''}${liens.join('')}</div>${suiviOpenSpec(s)}</div>`;
+  };
+  poser('specs', 'Avancement par spécification', D.specs.length ? `<div class="specs">${D.specs.map(specLigne).join('')}</div>` : null);
+
+  // ---------- Spec OpenSpec ----------
+  // Un <details> replié par fichier ; le markdown n'est rendu qu'à la première ouverture.
+  const octets = t => new TextEncoder().encode(t).length;
+  const noteTronque = f => !f.tronque ? '' : f.texte
+    ? `<p class="note warn">Fichier tronqué : ${tailleLisible(octets(f.texte))} affichés sur ${tailleLisible(f.taille)} (plafond de 1 Mo par fichier et 5 Mo pour la page).</p>`
+    : `<p class="note warn">Fichier non inclus : la page a atteint son plafond de 5 Mo.</p>`;
+  const mdFichier = f => {
+    const i = INDEX_MD.get(f.chemin), forge = fichier(f.chemin);
+    return `<details class="md" id="md-${i}" data-i="${i}"><summary><span class="mono">${esc(f.chemin)}</span><span class="muted">${tailleLisible(f.taille)}${f.tronque ? ' · tronqué' : ''}</span></summary>
+      ${forge ? `<div class="md-pied">${lien(forge, NOM_FORGE)}</div>` : ''}${noteTronque(f)}<div class="md-corps"></div></details>`;
+  };
+  const GROUPES_MD = [...new Set(MD.map(f => f.change))];
+  if (MD.length) poser('openspec', 'Spec OpenSpec',`
+    <div class="md-filtre"><input type="search" placeholder="Chercher dans les fichiers" aria-label="Chercher dans les fichiers OpenSpec"><span class="n">${MD.length} fichier(s)</span></div>
+    ${GROUPES_MD.map(c => `<div class="md-groupe"><h3>${c ? esc(c) : 'Specs en vigueur'}</h3>${MD.filter(f => f.change === c).map(mdFichier).join('')}</div>`).join('')}`);
+
+  // ---------- 03 Ce qui a été fait ----------
+  const FIL = D.fil;
+  const lienFil = a => {
+    if (!urlSure(a.lien)) return '<span></span>';
+    const txt = a.source === 'commit' ? a.lien.split('/').pop().slice(0, 7) : a.source === 'pr' ? '#' + a.lien.split('/').pop() : 'lien';
+    return `<a class="l" href="${esc(urlSure(a.lien))}" target="_blank" rel="noopener" title="${esc(a.lien)}">${esc(txt)}</a>`;
+  };
+  const filItem = a => `<li style="--dom:${couleur(a.domaine)}" data-dom="${esc(a.domaine)}"><span class="d">${dfr(a.date)}</span><span class="dom">${esc(a.domaine)}</span><span class="t">${esc(a.titre)}${a.public ? ' ' + chip('info', 'public') : ''}</span>${lienFil(a)}</li>`;
+  poser('fait', 'Ce qui a été fait',FIL.length ? `
+    ${filtresDuFil(FIL)}
+    <ul class="fil">${FIL.map(filItem).join('')}</ul>
+    <button type="button" class="fil-plus" hidden></button>` : null);
+
+  // ---------- 04 Documents ----------
+  const FAMILLES = [['doc', 'Docs du repo'], ['artifact', 'Artifacts'], ['livrable', 'Livrables'], ['capture', 'Captures et rapports']];
+  const docLigne = d => `<li><span>${lien(d.url || (d.chemin && fichier(d.chemin)), d.titre)}${d.chemin && d.chemin !== d.titre ? `<br><span class="muted mono" style="font-size:12px">${esc(d.chemin)}</span>` : ''}</span><span class="meta">${d.public ? chip('info', 'public') : ''}${dfr(d.date)}</span></li>`;
+  poser('documents', 'Documents',D.documents.length ? `<div class="grid2">${FAMILLES.map(([f, t]) => {
+    const docs = D.documents.filter(d => d.famille === f);
+    return `<div class="famille"><h3>${t} <span class="mono">${docs.length}</span></h3>${docs.length ? `<ul class="lignes">${docs.map(docLigne).join('')}</ul>` : vide('Aucun.')}</div>`;
+  }).join('')}</div>` : null);
+
+  // ---------- 05 En cours ----------
+  const C = D.en_cours;
+  const CI = { 'ok': 'ok', 'en cours': 'info', 'échec': 'crit' };
+  // Vide quand il n'y a ni autre worktree, ni PR ouverte, ni plan en cours (la branche est dans l'en-tête).
+  poser('cours', 'En cours', !(C.worktrees.length || C.prs.length || C.taches.length) ? null : `<div class="grid2">
+    <div class="famille"><h3>Branche et worktrees</h3><ul class="lignes">
+      <li><span class="mono">${esc(C.branche)}</span><span class="meta">courante</span></li>
+      ${C.worktrees.map(w => `<li><span class="mono">${esc(w)}</span><span class="meta">worktree</span></li>`).join('')}
+    </ul></div>
+    <div class="famille"><h3>PR ouvertes</h3>${C.prs.length ? `<ul class="lignes">${C.prs.map(p => `<li><span>${lien(p.url, '#' + p.numero + ' ' + p.titre)}<br><span class="muted mono" style="font-size:12px">${esc(p.branche)}</span></span><span class="meta">${p.ci ? chip(CI[p.ci] || 'mute', 'CI ' + p.ci) : chip('mute', 'sans CI')}</span></li>`).join('')}</ul>` : vide('Aucune PR ouverte.')}</div>
+  </div>
+  <div class="famille"><h3>Plans non terminés</h3>${C.taches.length ? `<ul class="lignes">${C.taches.map(t => `<li><span>${esc(t.titre)}<br><span class="muted mono" style="font-size:12px">${lienMd(t.plan, t.plan)}</span></span><span class="meta">${t.nb - t.faites} à faire sur ${t.nb}</span></li>`).join('')}</ul>` : vide('Aucune tâche de plan en attente.')}</div>`);
+
+  // ---------- À venir (clé a_venir du yaml) ----------
+  const AV = D.a_venir || [];
+  if (AV.length) poser('avenir', 'À venir',`<ul class="lignes">${AV.map(p => `<li><span>${lien(p.lien, p.titre)}${p.resume ? `<br><span class="muted" style="font-size:13px">${esc(p.resume)}</span>` : ''}</span><span class="meta">${p.public ? chip('info', 'public') : ''}${chip('mute', p.etat)}</span></li>`).join('')}</ul>`);
+
+  // ---------- 06 Points ouverts ----------
+  poser('points', 'Points ouverts', D.points_ouverts.length ? `<ul class="lignes">${D.points_ouverts.map(p => `<li><span>${esc(p.texte)}</span><span class="meta">${esc(p.source)}</span></li>`).join('')}</ul>` : null);
+
+  // ---------- 07 Repères ----------
+  poser('reperes', 'Repères', `
+    ${R.avertissements.map(a => `<p class="note warn">${esc(a)}</p>`).join('')}
+    <dl class="kv">
+      <dt>Repo</dt><dd>${R.url_repo ? lien(R.url_repo, R.url_repo) : '<span class="muted">aucun remote</span>'}</dd>
+      <dt>Vue interne</dt><dd>${R.url_interne ? lien(R.url_interne, R.url_interne) : '<span class="muted">pas encore publiée</span>'}</dd>
+      ${R.vue_client === false ? '' : `<dt>Vue client</dt><dd>${R.url_client ? lien(R.url_client, R.url_client) : '<span class="muted">pas encore publiée</span>'}</dd>`}
+      ${R.live ? `<dt>Vue live</dt><dd>${lien(R.live.url, R.live.titre)}<br><span class="muted" style="font-size:13px">${R.live.sources.map(s => esc(s)).join(', ')}</span></dd>` : ''}
+      <dt>Commandes</dt><dd>${R.commandes.map(c => `<code>${esc(c)}</code>`).join(', ')}</dd>
+      <dt>Généré le</dt><dd class="mono">${esc(R.genere)}</dd>
+    </dl>`);
+
+  const toc = `<nav class="toc" aria-label="Sections">${posees.map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join('')}</nav>`;
+  document.getElementById('app').innerHTML = head + toc + sections.join('') +
+    '<footer class="foot">Page reconstruite à chaque commit par le skill /tableau-de-bord.</footer>';
+
+  brancherFiltre();
+  brancherNavigation();
+  brancherMarkdown();
+
+  function brancherMarkdown() {
+    const rendus = new Set();
+    function rendre(det) {
+      const i = Number(det.dataset.i), f = MD[i], corps = det.querySelector('.md-corps');
+      if (rendus.has(i) || !f) return;
+      // Scripts du CDN pas encore chargés : attendre la fin du chargement, puis rendre (ou repli brut).
+      if (!(window.marked && window.DOMPurify) && document.readyState !== 'complete') {
+        corps.innerHTML = '<p class="muted">Chargement du rendu…</p>';
+        window.addEventListener('load', () => rendre(det), { once: true });
+        return;
+      }
+      rendus.add(i);
+      corps.innerHTML = f.texte ? rendreMd(f.texte, f.chemin, fichier, brut) : '';
+    }
+    document.querySelectorAll('details.md').forEach(det => det.addEventListener('toggle', () => { if (det.open) rendre(det); }));
+
+    // Liens spec, design, plan, tâches : ouvrir le fichier dans la page plutôt que sur la forge.
+    document.addEventListener('click', e => {
+      const a = e.target.closest && e.target.closest('a[data-md]');
+      const det = a && document.getElementById('md-' + a.dataset.md);
+      if (!det) return;
+      e.preventDefault();
+      det.hidden = false;
+      det.closest('.md-groupe').hidden = false;
+      det.open = true;
+      rendre(det);
+      det.scrollIntoView({ block: 'start' });
+      det.querySelector('summary').focus({ preventScroll: true });
+    });
+
+    // Filtre : garde les fichiers dont le texte contient la recherche (sans casse).
+    const champ = document.querySelector('.md-filtre input'), compte = document.querySelector('.md-filtre .n');
+    if (!champ) return;
+    const bas = MD.map(f => (f.chemin + '\n' + f.texte).toLowerCase());
+    champ.addEventListener('input', () => {
+      const q = champ.value.trim().toLowerCase();
+      let vus = 0;
+      document.querySelectorAll('.md-groupe').forEach(g => {
+        let visibles = 0;
+        g.querySelectorAll('details.md').forEach(det => {
+          const ok = !q || bas[Number(det.dataset.i)].includes(q);
+          det.hidden = !ok;
+          if (ok) visibles++;
+        });
+        g.hidden = !visibles;
+        vus += visibles;
+      });
+      compte.textContent = q ? `${vus} sur ${MD.length} fichier(s)` : `${MD.length} fichier(s)`;
+    });
+  }
+})();
+</script>
+</body>
+</html>

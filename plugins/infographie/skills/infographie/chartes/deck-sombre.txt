@@ -1,0 +1,34 @@
+PAGE: the background fills the entire image with a very dark desaturated blue-purple,
+almost black, hex #1E1E2C. No gradient, no texture, no vignette, no border.
+
+PANEL: one large rounded rectangle sits on that background, filled a slightly lighter dark
+blue-purple, hex #29283D, with generous rounded corners and NO stroke and NO shadow. It is
+inset from the page edges. All the content lives inside it, except the title line.
+
+TITLE LINE, above the panel, on the page background, left aligned, in one line: the first
+word in magenta #E91E63, immediately followed by a white "/", then the rest in white.
+
+ICON COLOUR: every icon is drawn in LIGHT GREY #E2E2E2 with a THICK single-weight stroke,
+bold and confident, never hairlines.
+
+INNER CARDS: rounded rectangles filled a touch lighter than the panel, with no stroke,
+holding one large flat line icon drawn in light grey #E2E2E2 with a thick single-weight
+stroke, and one short label in light grey #E2E2E2.
+
+PALETTE: magenta-pink #E91E63 is the accent, used SPARINGLY: the title word and the bottom
+banner, nothing else. Light grey #E2E2E2 carries the icons and the text on the dark panel.
+Keeping the accent off the content is what makes it mean something when it appears.
+
+TYPE: a heavy geometric sans with rounded terminals, the kind used in modern product decks.
+Titles bold, labels medium weight. Body labels are light grey on the dark panel and must
+stay clearly legible; never set dark text on the dark panel.
+
+BOTTOM BANNER: a solid magenta #E91E63 band with rounded corners across the width of the
+panel, its text in the very dark page colour #1E1E2C so it reads as a highlight.
+
+No photorealism, no 3D, no gradient meshes, no paper texture, no white background anywhere.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+TEXT: Spell every label EXACTLY as written above. Do not invent extra text, no lorem ipsum,
+no watermark, no signature, no page number, no logo, no handwritten annotation, no margin
+note. The only text on the image is the text listed above.

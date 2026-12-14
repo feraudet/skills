@@ -1,0 +1,37 @@
+STYLE: radar screen, phosphor green on black, circular sweep, faint range rings.
+
+PAGE: near-black #050A06 everywhere. On the right side of the image, partly behind the content,
+a large faint radar disc: thin concentric range rings and cross hairs in dark green #0F3A1C,
+with one soft sweep wedge fading from #1F7A3A to transparent. Keep it faint so the text stays
+readable.
+
+TITLE: top left, one line, bold monospace in phosphor green #39FF7A.
+
+CARDS: each step is a rounded rectangle with a thin phosphor green #39FF7A border and no fill,
+holding a simple line icon in green, the label in green bold monospace and the note in dimmer
+green #1FB85A. Each card has a small bright dot #39FF7A in its top left corner, like a radar
+echo. Numbers sit next to that dot.
+
+ARROWS: thin dashed green lines with a small head, each touching both cards.
+
+BOTTOM: a full-width rectangle with a green border and a very dark green fill #0B2412, holding
+the summary in green bold monospace.
+
+PALETTE: black #050A06, phosphor green #39FF7A, dim green #1FB85A, dark green #0F3A1C, sweep
+green #1F7A3A. Nothing else.
+
+TYPE: a monospace face everywhere, green on black, never any other colour for text.
+
+No photorealism, no 3D, no aircraft, no ships, no map, no scan lines, no glow halo.
+
+No company logo of any kind, no brand mark, no date, no footer, no header strip, no page
+number, no signature, no watermark, no people, no faces, no characters, no robot, no mascot,
+no hooded hacker, no skull.
+NO sparkles, NO stars, NO twinkles, NO decorative glints anywhere on the image.
+
+LAYOUT: follow the layout described in the content above. This charte sets the look, never
+the number or the order of the elements.
+
+TEXT: spell every label EXACTLY as written above, keeping every French accent and the exact
+letter case. Do not invent extra text, no lorem ipsum, no margin notes, no fake code, no fake
+IP addresses, no fake log lines. The only text on the image is the text listed above.
