@@ -1,6 +1,6 @@
 ---
 title: "prez"
-description: "Prépare une présentation orale courte : des slides générées en image, leurs notes d'orateur et un atelier HTML pour les relire et les projeter."
+description: "Prépare des slides en image, leurs notes d'orateur et un atelier HTML."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/prez/README.fr.md */}
@@ -18,21 +18,6 @@ Le skill `/prez` prépare une présentation orale de 3 à 6 slides. Chaque slide
 
 Une slide se régénère seule, sans refaire les autres.
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install prez --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install prez@feraudet
-```
-
 ## Prérequis
 
 - Le plugin `infographie`.
@@ -43,9 +28,3 @@ En deux étapes :
 ## Limites
 
 - Les boutons et les textes d'aide de la page d'atelier HTML (`templates/atelier.html`) sont en français. Les slides et les notes d'orateur suivent la langue choisie au départ.
-
-## Skill du plugin
-
-- **`/prez`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/prez/skills/prez/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/prez)

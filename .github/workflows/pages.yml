@@ -26,7 +26,11 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
-      - name: Catalogue à jour
+      - name: Tests des scripts
+        run: |
+          node --test scripts/
+          python3 -I -m unittest discover -s scripts -p '*_test.py'
+      - name: Catalogue à jour (accroches et illustrations comprises)
         run: node scripts/build-catalog.mjs --check
       - name: Données personnelles génériques
         run: bash scripts/check-public.sh

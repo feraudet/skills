@@ -1,6 +1,6 @@
 ---
 title: "ip-risk-analysis"
-description: "Évalue les risques de propriété intellectuelle d'un nom de projet, de produit ou de marque par recherches web, puis écrit un rapport risques-ip.md avec niveaux de risque, sources et options."
+description: "Évalue les risques de propriété intellectuelle d'un nom, sources à l'appui."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/ip-risk-analysis/README.fr.md */}
@@ -15,21 +15,6 @@ Le skill `/ip-risk-analysis` évalue le risque de conflit de marque pour un nom 
 
 Un fichier `risques-ip.md` avec un niveau de risque par marque proche, les sources et 3 ou 4 options.
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install ip-risk-analysis --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install ip-risk-analysis@feraudet
-```
-
 ## Prérequis
 
 - Les outils `WebSearch` et `AskUserQuestion` de Claude Code.
@@ -37,9 +22,3 @@ En deux étapes :
 ## Limites
 
 - C'est une analyse préliminaire, qui ne remplace pas un avocat.
-
-## Skill du plugin
-
-- **`/ip-risk-analysis`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/ip-risk-analysis/skills/ip-risk-analysis/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/ip-risk-analysis)

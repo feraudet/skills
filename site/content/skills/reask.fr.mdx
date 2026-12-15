@@ -1,6 +1,6 @@
 ---
 title: "reask"
-description: "Annule une réponse donnée à une question AskUserQuestion, repose la même question et défait ce que l'ancienne réponse a déclenché si le choix change."
+description: "Repose une question AskUserQuestion et défait ce que l'ancienne réponse a déclenché."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/reask/README.fr.md */}
@@ -21,21 +21,6 @@ Avant de reposer la question, il arrête le travail lancé sur l'ancienne répon
 - Si la nouvelle réponse est la même, rien n'est défait.
 - Sinon, le skill défait seul le local réversible, demande avant tout revert, et ne touche jamais seul aux actions externes.
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install reask --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install reask@feraudet
-```
-
 ## Prérequis
 
 - Claude Code avec les outils `AskUserQuestion`, `TaskStop` et `SendMessage`.
@@ -44,9 +29,3 @@ En deux étapes :
 ## Limites
 
 - Le filtre `jq` lit le transcript de session, dont le format dépend de la version de Claude Code.
-
-## Skill du plugin
-
-- **`/reask`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/reask/skills/reask/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/reask)

@@ -1,0 +1,70 @@
+{
+  "reask": {
+    "en": "Cancels your last answer, asks again and undoes what it triggered.",
+    "fr": "Repose une question AskUserQuestion et défait ce que l'ancienne réponse a déclenché."
+  },
+  "wrong-window": {
+    "en": "Forwards a message sent in the wrong session to the right one.",
+    "fr": "Transmet à la bonne session un message envoyé dans la mauvaise."
+  },
+  "go-to-home": {
+    "en": "Pauses all local sessions before you leave, restarts them on return.",
+    "fr": "Met en pause vos sessions Claude Code, puis les relance au retour."
+  },
+  "parallel": {
+    "en": "Runs independent tasks in waves, one subagent and one worktree per stream.",
+    "fr": "Lance en parallèle les tâches indépendantes, un subagent et un worktree chacune."
+  },
+  "optimize": {
+    "en": "Measures where your time went, ranks the losses, applies chosen fixes.",
+    "fr": "Mesure où passe le temps d'un travail récent et applique vos remèdes."
+  },
+  "autonomous": {
+    "en": "Lists what Claude needs to finish alone, then clears the blockers.",
+    "fr": "Liste ce qui manque à Claude pour finir seul l'objectif en cours."
+  },
+  "anti-vibecode": {
+    "en": "Finds and fixes the 43 signs of an AI-made website.",
+    "fr": "Repère et corrige les 43 signes d'un site fait par l'IA."
+  },
+  "serena": {
+    "en": "Diagnoses Serena, runs its first project pass and maintains its memories.",
+    "fr": "Diagnostique Serena, lance le premier passage et entretient les mémoires."
+  },
+  "ux-humain": {
+    "en": "Tests your mobile app as three constrained personas and ranks fixes.",
+    "fr": "Parcourt une app mobile comme trois personas et relève chaque friction."
+  },
+  "deck-explorable": {
+    "en": "Builds an HTML deck you present with arrows and explore by clicking.",
+    "fr": "Construit un deck HTML à présenter aux flèches et explorer au clic."
+  },
+  "prez": {
+    "en": "Prepares a short talk: image slides, speaker notes and an HTML workshop.",
+    "fr": "Prépare des slides en image, leurs notes d'orateur et un atelier HTML."
+  },
+  "visuel": {
+    "en": "Turns an idea into an image with eight shortcuts, flowchart to storyboard.",
+    "fr": "Transforme une idée en flowchart, timeline, storyboard ou BD."
+  },
+  "infographie": {
+    "en": "Generates and edits infographics and slide decks, with or without a model.",
+    "fr": "Génère et retouche des infographies et des jeux de slides."
+  },
+  "to-pdf": {
+    "en": "Converts Markdown, HTML or text to PDF in the style you choose.",
+    "fr": "Convertit un fichier Markdown, HTML ou texte en PDF stylé."
+  },
+  "legal-doc": {
+    "en": "Turns Markdown into legal-style HTML, ready to print to PDF.",
+    "fr": "Transforme un Markdown en HTML de style juridique, prêt à imprimer."
+  },
+  "ip-risk-analysis": {
+    "en": "Checks a project, product or brand name for intellectual property risks.",
+    "fr": "Évalue les risques de propriété intellectuelle d'un nom, sources à l'appui."
+  },
+  "tableau-de-bord": {
+    "en": "Publishes a repo dashboard as private claude.ai Artifacts, updated by /tdb.",
+    "fr": "Publie l'avancement d'un repo en Artifacts privés, mis à jour par /tdb."
+  }
+}

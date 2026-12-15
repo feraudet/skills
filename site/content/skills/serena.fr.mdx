@@ -1,6 +1,6 @@
 ---
 title: "serena"
-description: "Trois skills pour Serena : diagnostic de l'installation, premier passage sur un projet et entretien des mémoires."
+description: "Diagnostique Serena, lance le premier passage et entretient les mémoires."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/serena/README.fr.md */}
@@ -19,31 +19,8 @@ Trois skills pour Serena, le serveur MCP d'outils sémantiques de code : `/seren
 - `/serena-onboard` : l'index, l'activation, l'initialisation des mémoires et l'onboarding. Il ne garde en mémoire que ce qui coûte cher à redécouvrir.
 - `/serena-memories` : des mémoires à jour. Il vérifie les références, confronte chaque mémoire au code, puis corrige, supprime ou renomme.
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install serena --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install serena@feraudet
-```
-
 ## Prérequis
 
 - Serena (`uv tool install -p 3.13 serena-agent`), enregistré comme MCP dans Claude Code sous le nom `serena`.
 - `uv`, `git` et `jq`.
 - Le serveur de langage du projet.
-
-## Skills du plugin
-
-- **`/serena-doctor`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/serena/skills/serena-doctor/SKILL.md))
-- **`/serena-memories`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/serena/skills/serena-memories/SKILL.md))
-- **`/serena-onboard`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/serena/skills/serena-onboard/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/serena)

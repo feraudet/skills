@@ -1,6 +1,6 @@
 ---
 title: "autonomous"
-description: "Liste ce qui manque à Claude (autorisations, secrets, connexions, décisions) pour finir l'objectif en cours seul, fait lever ces blocages en une fois et enregistre les autorisations accordées."
+description: "Liste ce qui manque à Claude pour finir seul l'objectif en cours."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/autonomous/README.fr.md */}
@@ -19,27 +19,6 @@ Le skill `/autonomous` liste ce qui bloquera Claude avant la fin de l'objectif e
 - L'étape jusqu'à laquelle Claude peut aller seul.
 - Les réponses, enregistrées dans le plan ou la memory du projet. La valeur d'un secret n'est jamais enregistrée.
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install autonomous --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install autonomous@feraudet
-```
-
 ## Prérequis
 
 - Aucun outil obligatoire.
-
-## Skill du plugin
-
-- **`/autonomous`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/autonomous/skills/autonomous/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/autonomous)

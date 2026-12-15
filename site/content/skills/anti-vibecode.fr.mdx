@@ -1,6 +1,6 @@
 ---
 title: "anti-vibecode"
-description: "Repère et corrige les 43 signes d'un site web fait par l'IA, avec un scanner de motifs et une grille de relecture visuelle."
+description: "Repère et corrige les 43 signes d'un site fait par l'IA."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/anti-vibecode/README.fr.md */}
@@ -22,21 +22,6 @@ La liste de signes est inspirée d'une source publique, créditée dans le skill
 
 Un scanner Python repère seul 36 signes dans le code. Les autres se jugent sur la page rendue (320 px, zoom 200 %, focus, contraste, mouvement réduit).
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install anti-vibecode --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install anti-vibecode@feraudet
-```
-
 ## Prérequis
 
 - Python 3, sans dépendance.
@@ -45,9 +30,3 @@ En deux étapes :
 ## Limites
 
 - Le scanner `scripts/scan.py` affiche ses messages et les noms des signes en français. Claude les traduit dans son rapport quand l'utilisateur parle une autre langue.
-
-## Skill du plugin
-
-- **`/anti-vibecode`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/anti-vibecode/skills/anti-vibecode/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/anti-vibecode)

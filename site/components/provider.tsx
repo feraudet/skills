@@ -37,6 +37,7 @@ const translations = i18n
     'Show Sidebar(sidebar)': 'Afficher le menu',
     'Hide Sidebar(sidebar)': 'Masquer le menu',
     'Toggle Menu(home layout header)(aria-label)': 'Menu',
+    'Choose a language(language switcher)': 'Choisir la langue',
     'Toggle Theme(theme switcher)(aria-label)': 'Changer de thème',
     'Light(theme switcher)(aria-label)': 'Clair',
     'Dark(theme switcher)(aria-label)': 'Sombre',
@@ -52,7 +53,13 @@ const translations = i18n
 
 export function Provider({ lang, children }: { lang: string; children: ReactNode }) {
   return (
-    <RootProvider search={{ SearchDialog }} i18n={i18nProvider(translations, lang)}>
+    <RootProvider
+      search={{ SearchDialog }}
+      i18n={i18nProvider(translations, lang)}
+      // Dark mode follows the system: next-themes sets the .dark class that Fumadocs' dark: styles and code
+      // blocks need, and there is no theme switch (themeSwitch disabled in lib/layout.shared.tsx).
+      theme={{ defaultTheme: 'system', enableSystem: true }}
+    >
       {children}
     </RootProvider>
   );

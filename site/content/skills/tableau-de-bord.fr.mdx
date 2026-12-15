@@ -1,6 +1,6 @@
 ---
 title: "tableau-de-bord"
-description: "Tableau de bord d'un repo publié en Artifacts privés claude.ai (avancement des specs, documents, fil des actions), avec vue client et vue live en option, mis à jour à la demande par /tdb."
+description: "Publie l'avancement d'un repo en Artifacts privés, mis à jour par /tdb."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/tableau-de-bord/README.fr.md */}
@@ -19,21 +19,6 @@ Le skill `/tableau-de-bord` publie le tableau de bord d'un repo en Artifact clau
 - En option, une vue client, filtrée par une liste blanche et par un contrôle des fuites (chemins, mails, hash, URL du repo, mots interdits).
 - En option, une vue live : chiffres lus en direct dans un connecteur claude.ai, en lecture seule.
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install tableau-de-bord --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install tableau-de-bord@feraudet
-```
-
 ## Prérequis
 
 - Claude Code connecté à claude.ai avec les Artifacts, et `ArtifactData` pour la vue live.
@@ -46,10 +31,3 @@ En deux étapes :
 - Hors claude.ai, il ne fait rien.
 - La vue live dépend du type d'Artifact Dashboard, en bêta.
 - Les pages du tableau de bord sont en français (templates de page et scripts Python : noms des sections, domaines par défaut, titre de la page). Les messages et les questions du skill suivent la langue de l'utilisateur.
-
-## Skills du plugin
-
-- **`/tableau-de-bord`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/tableau-de-bord/skills/tableau-de-bord/SKILL.md))
-- **`/tdb`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/tableau-de-bord/skills/tdb/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/tableau-de-bord)

@@ -1,6 +1,6 @@
 ---
 title: "optimize"
-description: "Mesure où est passé le temps d'un travail récent (commits, tests, CI, sous-agents, attentes), classe les postes par minutes perdues et applique les remèdes choisis."
+description: "Mesure où passe le temps d'un travail récent et applique vos remèdes."
 ---
 
 {/* Page générée par scripts/build-catalog.mjs : modifier plugins/optimize/README.fr.md */}
@@ -17,21 +17,6 @@ Le skill `/optimize` mesure où est passé le temps d'un travail récent : un ch
 - Des remèdes chiffrés.
 - Les remèdes retenus, écrits dans la memory ou la config du repo.
 
-## Installer
-
-En une étape (Claude Code 2.1.275 ou plus récent) :
-
-```text
-/plugin install optimize --marketplace feraudet/skills
-```
-
-En deux étapes :
-
-```text
-/plugin marketplace add feraudet/skills
-/plugin install optimize@feraudet
-```
-
 ## Prérequis
 
 - `git`.
@@ -40,9 +25,3 @@ En deux étapes :
 ## Limites
 
 - Les remèdes sur les tests visent surtout pytest.
-
-## Skill du plugin
-
-- **`/optimize`** ([SKILL.md](https://github.com/feraudet/skills/blob/main/plugins/optimize/skills/optimize/SKILL.md))
-
-[Code source du plugin](https://github.com/feraudet/skills/tree/main/plugins/optimize)

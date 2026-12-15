@@ -1,5 +1,5 @@
-import { source } from '@/lib/source';
-import { DocsLayout } from 'fumadocs-ui/layouts/docs';
+import { HomeLayout } from 'fumadocs-ui/layouts/home';
+import { SiteFooter } from '@/components/site-footer';
 import { baseOptions } from '@/lib/layout.shared';
 import type { ReactNode } from 'react';
 
@@ -12,8 +12,9 @@ export default async function Layout({
 }) {
   const { lang } = await params;
   return (
-    <DocsLayout tree={source.getPageTree(lang)} {...baseOptions(lang)}>
+    <HomeLayout {...baseOptions(lang)}>
       {children}
-    </DocsLayout>
+      <SiteFooter lang={lang} />
+    </HomeLayout>
   );
 }

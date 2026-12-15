@@ -1,0 +1,369 @@
+{
+  "categories": [
+    {
+      "id": "parallel-sessions",
+      "label": {
+        "en": "Parallel sessions",
+        "fr": "Sessions parallèles"
+      },
+      "plugins": [
+        "reask",
+        "wrong-window",
+        "go-to-home",
+        "parallel",
+        "optimize",
+        "autonomous"
+      ]
+    },
+    {
+      "id": "quality",
+      "label": {
+        "en": "Quality",
+        "fr": "Qualité"
+      },
+      "plugins": [
+        "anti-vibecode",
+        "serena",
+        "ux-humain"
+      ]
+    },
+    {
+      "id": "visual",
+      "label": {
+        "en": "Visual",
+        "fr": "Visuel"
+      },
+      "plugins": [
+        "deck-explorable",
+        "prez",
+        "visuel",
+        "infographie"
+      ]
+    },
+    {
+      "id": "documents",
+      "label": {
+        "en": "Documents",
+        "fr": "Documents"
+      },
+      "plugins": [
+        "to-pdf",
+        "legal-doc",
+        "ip-risk-analysis",
+        "tableau-de-bord"
+      ]
+    }
+  ],
+  "plugins": {
+    "reask": {
+      "tagline": {
+        "en": "Cancels your last answer, asks again and undoes what it triggered.",
+        "fr": "Repose une question AskUserQuestion et défait ce que l'ancienne réponse a déclenché."
+      },
+      "description": {
+        "en": "Cancels an answer given to an AskUserQuestion question, asks the same question again and undoes what the old answer triggered if the choice changes.",
+        "fr": "Annule une réponse donnée à une question AskUserQuestion, repose la même question et défait ce que l'ancienne réponse a déclenché si le choix change."
+      },
+      "category": "parallel-sessions",
+      "image": "/img/reask.webp",
+      "skills": [
+        "reask"
+      ],
+      "version": "1.0.0",
+      "prev": null,
+      "next": "wrong-window"
+    },
+    "wrong-window": {
+      "tagline": {
+        "en": "Forwards a message sent in the wrong session to the right one.",
+        "fr": "Transmet à la bonne session un message envoyé dans la mauvaise."
+      },
+      "description": {
+        "en": "Finds a message sent in the wrong Claude Code session, forwards it to the right session with SendMessage, then forgets it and resumes the current task.",
+        "fr": "Retrouve un message envoyé dans la mauvaise session Claude Code, le transmet à la bonne session par SendMessage, puis l'oublie et reprend la tâche en cours."
+      },
+      "category": "parallel-sessions",
+      "image": "/img/wrong-window.webp",
+      "skills": [
+        "wrong-window"
+      ],
+      "version": "1.0.0",
+      "prev": "reask",
+      "next": "go-to-home"
+    },
+    "go-to-home": {
+      "tagline": {
+        "en": "Pauses all local sessions before you leave, restarts them on return.",
+        "fr": "Met en pause vos sessions Claude Code, puis les relance au retour."
+      },
+      "description": {
+        "en": "Cleanly pauses all the local Claude Code sessions before the laptop is closed (/go-to-home), then restarts them at their resume point on return (/back-to-home).",
+        "fr": "Met en pause proprement toutes les sessions Claude Code locales avant la fermeture du laptop (/go-to-home), puis les relance à leur point de reprise au retour (/back-to-home)."
+      },
+      "category": "parallel-sessions",
+      "image": "/img/go-to-home.webp",
+      "skills": [
+        "back-to-home",
+        "go-to-home"
+      ],
+      "version": "1.0.0",
+      "prev": "wrong-window",
+      "next": "parallel"
+    },
+    "parallel": {
+      "tagline": {
+        "en": "Runs independent tasks in waves, one subagent and one worktree per stream.",
+        "fr": "Lance en parallèle les tâches indépendantes, un subagent et un worktree chacune."
+      },
+      "description": {
+        "en": "Lists the current and upcoming tasks, works out their dependencies and starts all the independent streams in waves, one subagent and one worktree per stream.",
+        "fr": "Inventorie les tâches en cours et à venir, calcule leurs dépendances et lance en vagues tous les flux indépendants, un sous-agent et un worktree par flux."
+      },
+      "category": "parallel-sessions",
+      "image": "/img/parallel.webp",
+      "skills": [
+        "parallel"
+      ],
+      "version": "1.0.0",
+      "prev": "go-to-home",
+      "next": "optimize"
+    },
+    "optimize": {
+      "tagline": {
+        "en": "Measures where your time went, ranks the losses, applies chosen fixes.",
+        "fr": "Mesure où passe le temps d'un travail récent et applique vos remèdes."
+      },
+      "description": {
+        "en": "Measures where the time of a recent piece of work went (commits, tests, CI, subagents, waits), ranks the items by minutes lost and applies the chosen fixes.",
+        "fr": "Mesure où est passé le temps d'un travail récent (commits, tests, CI, sous-agents, attentes), classe les postes par minutes perdues et applique les remèdes choisis."
+      },
+      "category": "parallel-sessions",
+      "image": "/img/optimize.webp",
+      "skills": [
+        "optimize"
+      ],
+      "version": "1.0.0",
+      "prev": "parallel",
+      "next": "autonomous"
+    },
+    "autonomous": {
+      "tagline": {
+        "en": "Lists what Claude needs to finish alone, then clears the blockers.",
+        "fr": "Liste ce qui manque à Claude pour finir seul l'objectif en cours."
+      },
+      "description": {
+        "en": "Lists what Claude is missing (permissions, secrets, connections, decisions) to finish the current goal alone, has these blockers cleared at once and records the permissions granted.",
+        "fr": "Liste ce qui manque à Claude (autorisations, secrets, connexions, décisions) pour finir l'objectif en cours seul, fait lever ces blocages en une fois et enregistre les autorisations accordées."
+      },
+      "category": "parallel-sessions",
+      "image": "/img/autonomous.webp",
+      "skills": [
+        "autonomous"
+      ],
+      "version": "1.0.0",
+      "prev": "optimize",
+      "next": "anti-vibecode"
+    },
+    "anti-vibecode": {
+      "tagline": {
+        "en": "Finds and fixes the 43 signs of an AI-made website.",
+        "fr": "Repère et corrige les 43 signes d'un site fait par l'IA."
+      },
+      "description": {
+        "en": "Finds and fixes the 43 signs of an AI-made website, with a pattern scanner and a visual review checklist.",
+        "fr": "Repère et corrige les 43 signes d'un site web fait par l'IA, avec un scanner de motifs et une grille de relecture visuelle."
+      },
+      "category": "quality",
+      "image": "/img/anti-vibecode.webp",
+      "skills": [
+        "anti-vibecode"
+      ],
+      "version": "1.0.0",
+      "prev": "autonomous",
+      "next": "serena"
+    },
+    "serena": {
+      "tagline": {
+        "en": "Diagnoses Serena, runs its first project pass and maintains its memories.",
+        "fr": "Diagnostique Serena, lance le premier passage et entretient les mémoires."
+      },
+      "description": {
+        "en": "Three skills for Serena: installation diagnosis, first pass on a project and memory maintenance.",
+        "fr": "Trois skills pour Serena : diagnostic de l'installation, premier passage sur un projet et entretien des mémoires."
+      },
+      "category": "quality",
+      "image": "/img/serena.webp",
+      "skills": [
+        "serena-doctor",
+        "serena-memories",
+        "serena-onboard"
+      ],
+      "version": "1.0.0",
+      "prev": "anti-vibecode",
+      "next": "ux-humain"
+    },
+    "ux-humain": {
+      "tagline": {
+        "en": "Tests your mobile app as three constrained personas and ranks fixes.",
+        "fr": "Parcourt une app mobile comme trois personas et relève chaque friction."
+      },
+      "description": {
+        "en": "Walks through a mobile app screen by screen as three constrained personas, records each friction point with its evidence and proposes ranked fixes.",
+        "fr": "Parcourt une app mobile écran par écran à la place de trois personas contraints, relève chaque friction avec sa preuve et propose des corrections classées."
+      },
+      "category": "quality",
+      "image": "/img/ux-humain.webp",
+      "skills": [
+        "ux-humain"
+      ],
+      "version": "1.0.0",
+      "prev": "serena",
+      "next": "deck-explorable"
+    },
+    "deck-explorable": {
+      "tagline": {
+        "en": "Builds an HTML deck you present with arrows and explore by clicking.",
+        "fr": "Construit un deck HTML à présenter aux flèches et explorer au clic."
+      },
+      "description": {
+        "en": "Builds a self-contained HTML deck that you present with the arrow keys and explore by clicking into detail pages, with a breadcrumb and a plan.",
+        "fr": "Construit un deck HTML autonome qu'on présente aux flèches et qu'on explore en cliquant sur des pages de détail, avec fil d'Ariane et plan."
+      },
+      "category": "visual",
+      "image": "/img/deck-explorable.webp",
+      "skills": [
+        "deck-explorable"
+      ],
+      "version": "1.0.0",
+      "prev": "ux-humain",
+      "next": "prez"
+    },
+    "prez": {
+      "tagline": {
+        "en": "Prepares a short talk: image slides, speaker notes and an HTML workshop.",
+        "fr": "Prépare des slides en image, leurs notes d'orateur et un atelier HTML."
+      },
+      "description": {
+        "en": "Prepares a short spoken presentation: slides generated as images, their speaker notes and an HTML workshop to review and project them.",
+        "fr": "Prépare une présentation orale courte : des slides générées en image, leurs notes d'orateur et un atelier HTML pour les relire et les projeter."
+      },
+      "category": "visual",
+      "image": "/img/prez.webp",
+      "skills": [
+        "prez"
+      ],
+      "version": "1.0.0",
+      "prev": "deck-explorable",
+      "next": "visuel"
+    },
+    "visuel": {
+      "tagline": {
+        "en": "Turns an idea into an image with eight shortcuts, flowchart to storyboard.",
+        "fr": "Transforme une idée en flowchart, timeline, storyboard ou BD."
+      },
+      "description": {
+        "en": "Eight shortcuts that make an idea visible through image generation (flowchart, blueprint, timeline, before/after, annotation, storyboard, comic strip, prompt upgrade).",
+        "fr": "Huit raccourcis qui rendent une idée visible (flowchart, blueprint, timeline, avant/après, annotation, storyboard, BD, amélioration de prompt) par génération d'image."
+      },
+      "category": "visual",
+      "image": "/img/visuel.webp",
+      "skills": [
+        "visuel"
+      ],
+      "version": "1.0.0",
+      "prev": "prez",
+      "next": "infographie"
+    },
+    "infographie": {
+      "tagline": {
+        "en": "Generates and edits infographics and slide decks, with or without a model.",
+        "fr": "Génère et retouche des infographies et des jeux de slides."
+      },
+      "description": {
+        "en": "Generates and edits infographics and slide decks through image generation (Azure MAI or OpenAI), a hybrid path with exact SVG text, or a YAML engine with no model.",
+        "fr": "Génère et retouche des infographies et des jeux de slides : génération d'image (Azure MAI ou OpenAI), voie hybride au texte SVG exact, ou moteur YAML sans modèle."
+      },
+      "category": "visual",
+      "image": "/img/infographie.webp",
+      "skills": [
+        "infographie"
+      ],
+      "version": "1.0.0",
+      "prev": "visuel",
+      "next": "to-pdf"
+    },
+    "to-pdf": {
+      "tagline": {
+        "en": "Converts Markdown, HTML or text to PDF in the style you choose.",
+        "fr": "Convertit un fichier Markdown, HTML ou texte en PDF stylé."
+      },
+      "description": {
+        "en": "Converts a Markdown, HTML or text file to PDF in a chosen style (professional, technical, minimal, report) and keeps the preferences per file.",
+        "fr": "Convertit un fichier Markdown, HTML ou texte en PDF avec un style au choix (professionnel, technique, minimal, rapport) et garde les préférences par fichier."
+      },
+      "category": "documents",
+      "image": "/img/to-pdf.webp",
+      "skills": [
+        "to-pdf"
+      ],
+      "version": "1.0.0",
+      "prev": "infographie",
+      "next": "legal-doc"
+    },
+    "legal-doc": {
+      "tagline": {
+        "en": "Turns Markdown into legal-style HTML, ready to print to PDF.",
+        "fr": "Transforme un Markdown en HTML de style juridique, prêt à imprimer."
+      },
+      "description": {
+        "en": "Turns a Markdown document into legal-style HTML (centered A4, numbered table of contents, Times New Roman) ready to print to PDF from the browser.",
+        "fr": "Transforme un document Markdown en HTML de style juridique (A4 centré, table des matières numérotée, Times New Roman) prêt à imprimer en PDF depuis le navigateur."
+      },
+      "category": "documents",
+      "image": "/img/legal-doc.webp",
+      "skills": [
+        "legal-doc"
+      ],
+      "version": "1.0.0",
+      "prev": "to-pdf",
+      "next": "ip-risk-analysis"
+    },
+    "ip-risk-analysis": {
+      "tagline": {
+        "en": "Checks a project, product or brand name for intellectual property risks.",
+        "fr": "Évalue les risques de propriété intellectuelle d'un nom, sources à l'appui."
+      },
+      "description": {
+        "en": "Assesses the intellectual property risks of a project, product or brand name through web searches, then writes a risques-ip.md report with risk levels, sources and options.",
+        "fr": "Évalue les risques de propriété intellectuelle d'un nom de projet, de produit ou de marque par recherches web, puis écrit un rapport risques-ip.md avec niveaux de risque, sources et options."
+      },
+      "category": "documents",
+      "image": "/img/ip-risk-analysis.webp",
+      "skills": [
+        "ip-risk-analysis"
+      ],
+      "version": "1.0.0",
+      "prev": "legal-doc",
+      "next": "tableau-de-bord"
+    },
+    "tableau-de-bord": {
+      "tagline": {
+        "en": "Publishes a repo dashboard as private claude.ai Artifacts, updated by /tdb.",
+        "fr": "Publie l'avancement d'un repo en Artifacts privés, mis à jour par /tdb."
+      },
+      "description": {
+        "en": "Dashboard of a repo published as private claude.ai Artifacts (spec progress, documents, activity feed), with optional client and live views, updated on demand by /tdb.",
+        "fr": "Tableau de bord d'un repo publié en Artifacts privés claude.ai (avancement des specs, documents, fil des actions), avec vue client et vue live en option, mis à jour à la demande par /tdb."
+      },
+      "category": "documents",
+      "image": "/img/tableau-de-bord.webp",
+      "skills": [
+        "tableau-de-bord",
+        "tdb"
+      ],
+      "version": "1.0.0",
+      "prev": "ip-risk-analysis",
+      "next": null
+    }
+  }
+}

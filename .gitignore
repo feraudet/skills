@@ -6,3 +6,6 @@ out/
 .playwright-mcp/
 __pycache__/
 *.pyc
+# Documents de travail privés (design, plans) : jamais publiés
+docs/superpowers/
+scripts/illustrations/raw/
