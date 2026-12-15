@@ -28,7 +28,8 @@ jobs:
           node-version: 24
       - name: Tests des scripts
         run: |
-          node --test scripts/
+          # Explicit pattern: Node 24 does not accept a directory as an argument of --test
+          node --test scripts/*.test.mjs
           python3 -I -m unittest discover -s scripts -p '*_test.py'
       - name: Catalogue à jour (accroches et illustrations comprises)
         run: node scripts/build-catalog.mjs --check
