@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { asLang } from '@/lib/catalog';
 import { repoUrl } from '@/lib/shared';
 import { uiText } from '@/lib/ui-text';
+import { ManageCookies } from '@/components/consent';
 
 export function SiteFooter({ lang }: { lang: string }) {
   const l = asLang(lang);
@@ -19,6 +20,7 @@ export function SiteFooter({ lang }: { lang: string }) {
         <Link href={`/${l}/privacy/`} className="hover:underline">
           {t.privacy}
         </Link>
+        <ManageCookies label={t.cookiesManage} />
       </div>
     </footer>
   );

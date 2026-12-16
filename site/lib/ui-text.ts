@@ -18,6 +18,13 @@ export const uiText: Record<Lang, Record<string, string>> = {
     license: 'MIT license',
     installThen: 'Then install a plugin from the list below.',
     firstTime: 'First time? Add the marketplace first:',
+    cookiesLabel: 'Cookie consent',
+    cookiesText:
+      'This site uses Google Analytics to count visits and page views, only if you accept. Until then, nothing is sent to Google.',
+    cookiesMore: 'Read the details',
+    cookiesAccept: 'Accept',
+    cookiesRefuse: 'Refuse',
+    cookiesManage: 'Cookies',
   },
   fr: {
     copy: 'Copier',
@@ -35,5 +42,12 @@ export const uiText: Record<Lang, Record<string, string>> = {
     license: 'Licence MIT',
     installThen: 'Installe ensuite un plugin de la liste ci-dessous.',
     firstTime: 'Première fois ? Ajoute d’abord la marketplace :',
+    cookiesLabel: 'Choix des cookies',
+    cookiesText:
+      'Ce site compte les visites et les pages vues avec Google Analytics, seulement si tu acceptes. Sans ton accord, rien ne part chez Google.',
+    cookiesMore: 'Voir le détail',
+    cookiesAccept: 'Accepter',
+    cookiesRefuse: 'Refuser',
+    cookiesManage: 'Cookies',
   },
 };
