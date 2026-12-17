@@ -1,0 +1,225 @@
+# feraudet/skills
+
+> Open source (MIT) Claude Code marketplace "feraudet": 17 plugins and 21 skills that Cyril Feraudet, a DevOps engineer, uses every day for parallel sessions, quality, visuals and documents.
+
+## Install
+- Add the marketplace once: `/plugin marketplace add feraudet/skills`
+- Then install a plugin: `/plugin install <plugin>@feraudet`
+- Source code (MIT license): https://github.com/feraudet/skills
+- Website: https://skills.feraudet.com/en/
+
+## Parallel sessions
+
+### reask
+
+Cancels an answer given to an AskUserQuestion question, asks the same question again and undoes what the old answer triggered if the choice changes.
+
+- Page: https://skills.feraudet.com/en/reask/
+- Install: `/plugin install reask@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [reask](https://github.com/feraudet/skills/blob/main/plugins/reask/skills/reask/SKILL.md): Cancels a decision the user made by answering an AskUserQuestion question in this session, then asks them the same question or questions again. Stops the work started on the old answer and undoes what must be undone if the new answer changes. Use when "/reask", « repose-moi la question », « je change d'avis », « annule mon choix », « je me suis trompé de réponse », "ask me again", "I changed my mind", "cancel my choice", "I picked the wrong answer".
+
+### wrong-window
+
+Finds a message sent in the wrong Claude Code session, forwards it to the right session with SendMessage, then forgets it and resumes the current task.
+
+- Page: https://skills.feraudet.com/en/wrong-window/
+- Install: `/plugin install wrong-window@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [wrong-window](https://github.com/feraudet/skills/blob/main/plugins/wrong-window/skills/wrong-window/SKILL.md): Handles a message that the user sent in the wrong Claude Code session - finds the message, lists the sessions that can receive it, forwards it to the chosen one, then forgets it and resumes the current task. Use when "/wrong-window", « wrong window », « mauvaise fenêtre », « mauvaise session », « pas pour toi », « je me suis trompé de session », "wrong session", "not for you", "I sent this to the wrong session".
+
+### go-to-home
+
+Cleanly pauses all the local Claude Code sessions before the laptop is closed (/go-to-home), then restarts them at their resume point on return (/back-to-home).
+
+- Page: https://skills.feraudet.com/en/go-to-home/
+- Install: `/plugin install go-to-home@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [back-to-home](https://github.com/feraudet/skills/blob/main/plugins/go-to-home/skills/back-to-home/SKILL.md): Tells the Claude Code sessions paused by /go-to-home that the user is back, so they resume their task at their resume point after checking the real state. Use when "/back-to-home", « je suis de retour », « reprenez », « on reprend », "I'm back", "resume", "let's resume".
+- [go-to-home](https://github.com/feraudet/skills/blob/main/plugins/go-to-home/skills/go-to-home/SKILL.md): Tells all the Claude Code sessions of the laptop that the user is going home, now or at a given time, so they pause their task cleanly before that time. Collects their resume point, then says when the laptop can be closed. Use when "/go-to-home", "/go-to-home 18h30", « je rentre chez moi », « je ferme le laptop », « mettez-vous en pause », "I'm going home", "I'm closing the laptop", "pause yourselves".
+
+### parallel
+
+Lists the current and upcoming tasks, works out their dependencies and starts all the independent streams in waves, one subagent and one worktree per stream.
+
+- Page: https://skills.feraudet.com/en/parallel/
+- Install: `/plugin install parallel@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [parallel](https://github.com/feraudet/skills/blob/main/plugins/parallel/skills/parallel/SKILL.md): Takes the current and upcoming tasks (conversation, tasks.md, OpenSpec changes, agents, worktrees), finds what depends on nothing else, and runs as much work as possible in parallel (one subagent and one worktree per stream), wave by wave to the end. Use when "/parallel", "parallélise", "lance tout en parallèle", "avance sur tout en même temps", "qu'est-ce qu'on peut faire en parallèle", "parallelize", "run everything in parallel", "move forward on everything at once", "what can we do in parallel".
+
+### optimize
+
+Measures where the time of a recent piece of work went (commits, tests, CI, subagents, waits), ranks the items by minutes lost and applies the chosen fixes.
+
+- Page: https://skills.feraudet.com/en/optimize/
+- Install: `/plugin install optimize@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [optimize](https://github.com/feraudet/skills/blob/main/plugins/optimize/skills/optimize/SKILL.md): Measures where the time of a recent piece of work went (a change, a PR or a session, with its tests, subagents, reviews, waits, restarts), ranks the items by minutes lost, proposes costed fixes and applies the ones the user chooses (memory, briefs, CLAUDE.md, test config). Use when "/optimize", « pourquoi c'est si long », « où est passé le temps », « ça traîne », « accélère les changes », « optimise le workflow », "why is it so slow", "where did the time go", "it drags on", "speed up the changes", "optimize the workflow".
+
+### autonomous
+
+Lists what Claude is missing (permissions, secrets, connections, decisions) to finish the current goal alone, has these blockers cleared at once and records the permissions granted.
+
+- Page: https://skills.feraudet.com/en/autonomous/
+- Install: `/plugin install autonomous@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [autonomous](https://github.com/feraudet/skills/blob/main/plugins/autonomous/skills/autonomous/SKILL.md): Says what Claude is missing (permissions, secrets, connections, decisions) to finish the current goal without going back to the user, proposes to clear each blocker at once, then records the permissions granted. Use when "/autonomous", "que te manque-t-il pour continuer seul", "de quoi as-tu besoin pour avancer en autonomie", "qu'est-ce qui te bloque", "what do you need to go on alone", "what do you need to move forward on your own", "what is blocking you".
+
+## Quality
+
+### anti-vibecode
+
+Finds and fixes the 43 signs of an AI-made website, with a pattern scanner and a visual review checklist.
+
+- Page: https://skills.feraudet.com/en/anti-vibecode/
+- Install: `/plugin install anti-vibecode@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [anti-vibecode](https://github.com/feraudet/skills/blob/main/plugins/anti-vibecode/skills/anti-vibecode/SKILL.md): Finds and fixes the 43 signs of an AI-made website (purple gradient, indigo buttons, bento grid, frosted glass, "AI" sparkles, inflated counters, no legal notice...) while building, redoing or reviewing a site. Use when "/anti-vibecode", "ça fait IA", "vibecodé", "audit du site", "relis le design du site", "looks AI-made", "vibecoded", "site audit", "review the site design", or before delivering a web page.
+
+### serena
+
+Three skills for Serena: installation diagnosis, first pass on a project and memory maintenance.
+
+- Page: https://skills.feraudet.com/en/serena/
+- Install: `/plugin install serena@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [serena-doctor](https://github.com/feraudet/skills/blob/main/plugins/serena/skills/serena-doctor/SKILL.md): Diagnoses a Serena installation: MCP registration, hooks, language server, active project, cache. Use when "serena ne marche pas", "diagnostic serena", "serena doctor", "no active project", "serena doesn't work", "serena is broken", "diagnose serena", "/serena-doctor".
+- [serena-memories](https://github.com/feraudet/skills/blob/main/plugins/serena/skills/serena-memories/SKILL.md): Maintains the Serena memories of a project: reference integrity, detection of stale memories, pruning and renaming. Use when "mémoires serena", "serena memories", "nettoyer les mémoires", "mémoires périmées", "clean up the memories", "stale memories", "/serena-memories".
+- [serena-onboard](https://github.com/feraudet/skills/blob/main/plugins/serena/skills/serena-onboard/SKILL.md): Runs the first Serena pass on a project: activation, indexing, then writing the memories with a quality bar. Use when "onboarding serena", "serena onboard", "initialiser serena", "mémoires serena", "initialize serena", "serena memories setup", "/serena-onboard".
+
+### ux-humain
+
+Walks through a mobile app screen by screen as three constrained personas, records each friction point with its evidence and proposes ranked fixes.
+
+- Page: https://skills.feraudet.com/en/ux-humain/
+- Install: `/plugin install ux-humain@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [ux-humain](https://github.com/feraudet/skills/blob/main/plugins/ux-humain/skills/ux-humain/SKILL.md): Puts itself in the place of real people (personas with their constraints) to walk through a mobile app screen by screen, record each friction point and propose ranked fixes. Use when "/ux-humain", "mets-toi à la place d'un utilisateur", "améliore l'UX de l'app", "review UX mobile", "parcours utilisateur", "est-ce que c'est simple à utiliser", "put yourself in a user's shoes", "improve the app UX", "mobile UX review", "user journey", "is it easy to use".
+
+## Visual
+
+### deck-explorable
+
+Builds a self-contained HTML deck that you present with the arrow keys and explore by clicking into detail pages, with a breadcrumb and a plan.
+
+- Page: https://skills.feraudet.com/en/deck-explorable/
+- Install: `/plugin install deck-explorable@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [deck-explorable](https://github.com/feraudet/skills/blob/main/plugins/deck-explorable/skills/deck-explorable/SKILL.md): Build and publish a deck that you present with the arrow keys and explore by clicking into detail pages (main thread, details, breadcrumb, plan), as one self-contained HTML file, ready to publish as a private artifact. Use when "/deck-explorable", « deck à explorer », « deck explorable », « deck multidimensionnel », « ajoute un détail au deck », "explorable deck", "deck to explore", "multidimensional deck", "add a detail to the deck".
+
+### prez
+
+Prepares a short spoken presentation: slides generated as images, their speaker notes and an HTML workshop to review and project them.
+
+- Page: https://skills.feraudet.com/en/prez/
+- Install: `/plugin install prez@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [prez](https://github.com/feraudet/skills/blob/main/plugins/prez/skills/prez/SKILL.md): Use when the user has to present a topic out loud and wants slides generated as images (Azure MAI or OpenAI, through the infographie skill) with speaker notes beside them, or when they ask for "une prez", "des slides pour présenter", "un atelier de slides", "a prez", "slides to present", "a slides workshop", "/prez".
+
+### visuel
+
+Eight shortcuts that make an idea visible through image generation (flowchart, blueprint, timeline, before/after, annotation, storyboard, comic strip, prompt upgrade).
+
+- Page: https://skills.feraudet.com/en/visuel/
+- Install: `/plugin install visuel@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [visuel](https://github.com/feraudet/skills/blob/main/plugins/visuel/skills/visuel/SKILL.md): Eight shortcuts that make an idea visible (flowchart, blueprint, timeline, beforeafter, annotated, storyboard, comicstrip, promptupgrade), drawn by an images API (OpenAI or Azure MAI, through the script of the infographie skill) with a style guide that stays stable from one time to the next. Use when "/visuel", "/visuel help", « fais-moi un schéma », « rends ça visible », "make me a diagram", "make it visible".
+
+### infographie
+
+Generates and edits infographics and slide decks through image generation (Azure MAI or OpenAI), a hybrid path with exact SVG text, or a YAML engine with no model.
+
+- Page: https://skills.feraudet.com/en/infographie/
+- Install: `/plugin install infographie@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [infographie](https://github.com/feraudet/skills/blob/main/plugins/infographie/skills/infographie/SKILL.md): Generates and edits infographics and slide decks, through image generation (Azure MAI or OpenAI), through a hybrid path (generated components, exact SVG text) or through a YAML engine with no model, with a visual charte that stays stable from one time to the next. Use when "/infographie", « génère une infographie », « fais-moi un schéma illustré », « diagramme en image », « illustration explicative », « modifie cette image », "generate an infographic", "make me an illustrated diagram", "diagram as an image", "explanatory illustration", "edit this image".
+
+## Documents
+
+### to-pdf
+
+Converts a Markdown, HTML or text file to PDF in a chosen style (professional, technical, minimal, report) and keeps the preferences per file.
+
+- Page: https://skills.feraudet.com/en/to-pdf/
+- Install: `/plugin install to-pdf@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [to-pdf](https://github.com/feraudet/skills/blob/main/plugins/to-pdf/skills/to-pdf/SKILL.md): Converts a file (Markdown, HTML, text) to PDF with customizable styles. Use when "convertir en pdf", "générer pdf", "exporter pdf", "to pdf", "convert to pdf", "generate pdf", "export pdf", "/to-pdf".
+
+### legal-doc
+
+Turns a Markdown document into legal-style HTML (centered A4, numbered table of contents, Times New Roman) ready to print to PDF from the browser.
+
+- Page: https://skills.feraudet.com/en/legal-doc/
+- Install: `/plugin install legal-doc@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [legal-doc](https://github.com/feraudet/skills/blob/main/plugins/legal-doc/skills/legal-doc/SKILL.md): Convert markdown documents to professional legal-style HTML ready for PDF generation. Use when user requests "legal document", "formal document", "PDF from markdown", "professional document styling", or mentions legal/official document formatting.
+
+### ip-risk-analysis
+
+Assesses the intellectual property risks of a project, product or brand name through web searches, then writes a risques-ip.md report with risk levels, sources and options.
+
+- Page: https://skills.feraudet.com/en/ip-risk-analysis/
+- Install: `/plugin install ip-risk-analysis@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [ip-risk-analysis](https://github.com/feraudet/skills/blob/main/plugins/ip-risk-analysis/skills/ip-risk-analysis/SKILL.md): Analyzes the intellectual property risks of a project, product or brand name. Use when "analyse ip", "risques marque", "propriété intellectuelle", "risques juridiques nom", "ip analysis", "trademark risks", "intellectual property", "legal risks of a name", "/ip-risk-analysis".
+
+### tableau-de-bord
+
+Dashboard of a repo published as private claude.ai Artifacts (spec progress, documents, activity feed), with optional client and live views, updated on demand by /tdb.
+
+- Page: https://skills.feraudet.com/en/tableau-de-bord/
+- Install: `/plugin install tableau-de-bord@feraudet`
+- Version: 1.0.0
+
+Skills:
+
+- [tableau-de-bord](https://github.com/feraudet/skills/blob/main/plugins/tableau-de-bord/skills/tableau-de-bord/SKILL.md): Dashboard of a Claude Code project, published as private claude.ai Artifacts: an internal view for the user, plus an optional client view to share and a live view (numbers read live). Shows spec progress, documents and the activity feed, rebuilt on demand with /tdb. Use when "/tableau-de-bord", "tableau de bord du projet", "dashboard projet", "project dashboard".
+- [tdb](https://github.com/feraudet/skills/blob/main/plugins/tableau-de-bord/skills/tdb/SKILL.md): Updates the dashboard of the current repo (generates the pages, sends the data, republishes what changed). Only way to update it, there is no hook. Use when "/tdb".

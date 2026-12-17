@@ -4,6 +4,7 @@
 //   - the site pages in English and French: site/content/skills/<plugin>.mdx, <plugin>.fr.mdx, meta.json, meta.fr.json
 //   - the redirects from the old URLs without a language: site/public/index.html, site/public/<plugin>/index.html
 //   - the gallery data of the showcase site: site/lib/catalog.generated.json
+//   - the files for AI agents (https://llmstxt.org): site/public/llms.txt, site/public/llms-full.txt
 // Fails when a plugin has no tagline (scripts/i18n/taglines.json) or no illustration (site/public/img/<plugin>.webp).
 // Usage: node scripts/build-catalog.mjs [--check]
 //   --check: fails if a generated file is not up to date (for the CI).
@@ -11,6 +12,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { stripInstallSection, validateTaglines, missingImages, countErrors } from './lib/catalog.mjs';
+import { buildLlmsTxt, buildLlmsFullTxt } from './lib/llms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const owner = 'feraudet';
@@ -207,7 +209,34 @@ outputs.set(
   ) + '\n',
 );
 
-// 4. Redirects from the old URLs (site without a language prefix) to the default language
+// 4. Files for AI agents, in English: summary of the marketplace, then the details of every plugin and skill
+const llmsSite = {
+  title: `${owner}/${repo}`,
+  // {plugins} and {skills} receive the real counts.
+  summary:
+    'Open source (MIT) Claude Code marketplace "feraudet": {plugins} plugins and {skills} skills that Cyril Feraudet, a DevOps engineer, uses every day for parallel sessions, quality, visuals and documents.',
+  siteUrl,
+  repoUrl,
+  marketplace: marketplaceName,
+};
+const llmsCategories = categories
+  .map((c) => ({ label: c.en, plugins: c.plugins.filter((n) => names.includes(n)) }))
+  .filter((c) => c.plugins.length);
+const llmsPlugins = Object.fromEntries(
+  plugins.map((p) => [
+    p.name,
+    {
+      tagline: taglines[p.name].en,
+      description: p.description.en,
+      version: p.manifest.version,
+      skills: p.skills.map((s) => ({ name: s.name ?? s.dir, dir: s.dir, description: s.description ?? '' })),
+    },
+  ]),
+);
+outputs.set('site/public/llms.txt', buildLlmsTxt(llmsSite, llmsCategories, llmsPlugins));
+outputs.set('site/public/llms-full.txt', buildLlmsFullTxt(llmsSite, llmsCategories, llmsPlugins));
+
+// 5. Redirects from the old URLs (site without a language prefix) to the default language
 const redirect = (path) => {
   const target = `/${defaultLanguage}/${path}`;
   return [

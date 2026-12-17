@@ -1,0 +1,35 @@
+# feraudet/skills
+
+> Open source (MIT) Claude Code marketplace "feraudet": 17 plugins and 21 skills that Cyril Feraudet, a DevOps engineer, uses every day for parallel sessions, quality, visuals and documents.
+
+## Install
+- Add the marketplace once: `/plugin marketplace add feraudet/skills`
+- Then install a plugin: `/plugin install <plugin>@feraudet`
+- Source code (MIT license): https://github.com/feraudet/skills
+- Website: https://skills.feraudet.com/en/
+- Details of every plugin and skill: https://skills.feraudet.com/llms-full.txt
+
+## Parallel sessions
+- [reask](https://skills.feraudet.com/en/reask/): Cancels your last answer, asks again and undoes what it triggered.
+- [wrong-window](https://skills.feraudet.com/en/wrong-window/): Forwards a message sent in the wrong session to the right one.
+- [go-to-home](https://skills.feraudet.com/en/go-to-home/): Pauses all local sessions before you leave, restarts them on return.
+- [parallel](https://skills.feraudet.com/en/parallel/): Runs independent tasks in waves, one subagent and one worktree per stream.
+- [optimize](https://skills.feraudet.com/en/optimize/): Measures where your time went, ranks the losses, applies chosen fixes.
+- [autonomous](https://skills.feraudet.com/en/autonomous/): Lists what Claude needs to finish alone, then clears the blockers.
+
+## Quality
+- [anti-vibecode](https://skills.feraudet.com/en/anti-vibecode/): Finds and fixes the 43 signs of an AI-made website.
+- [serena](https://skills.feraudet.com/en/serena/): Diagnoses Serena, runs its first project pass and maintains its memories.
+- [ux-humain](https://skills.feraudet.com/en/ux-humain/): Tests your mobile app as three constrained personas and ranks fixes.
+
+## Visual
+- [deck-explorable](https://skills.feraudet.com/en/deck-explorable/): Builds an HTML deck you present with arrows and explore by clicking.
+- [prez](https://skills.feraudet.com/en/prez/): Prepares a short talk: image slides, speaker notes and an HTML workshop.
+- [visuel](https://skills.feraudet.com/en/visuel/): Turns an idea into an image with eight shortcuts, flowchart to storyboard.
+- [infographie](https://skills.feraudet.com/en/infographie/): Generates and edits infographics and slide decks, with or without a model.
+
+## Documents
+- [to-pdf](https://skills.feraudet.com/en/to-pdf/): Converts Markdown, HTML or text to PDF in the style you choose.
+- [legal-doc](https://skills.feraudet.com/en/legal-doc/): Turns Markdown into legal-style HTML, ready to print to PDF.
+- [ip-risk-analysis](https://skills.feraudet.com/en/ip-risk-analysis/): Checks a project, product or brand name for intellectual property risks.
+- [tableau-de-bord](https://skills.feraudet.com/en/tableau-de-bord/): Publishes a repo dashboard as private claude.ai Artifacts, updated by /tdb.
